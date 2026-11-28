@@ -1,5 +1,5 @@
 {
-  "today": "2026-11-28",
+  "today": "2026-11-29",
   "todayCount": 0,
   "todayBig": [],
   "reactions": {
@@ -222,10 +222,13 @@
       "date": "2026-11-30",
       "label": "30/11",
       "dow": "ב׳",
-      "count": 2,
+      "count": 5,
       "tickers": [
         "RBRK",
-        "CHA"
+        "VFS",
+        "CHA",
+        "DRVN",
+        "HUBG"
       ]
     },
     {
@@ -276,7 +279,7 @@
       "date": "2026-11-30",
       "dow": "שני",
       "label": "30.11",
-      "total": 2,
+      "total": 5,
       "companies": [
         {
           "ticker": "RBRK",
@@ -285,10 +288,28 @@
           "logo": "data/earnings/logos/RBRK.png"
         },
         {
+          "ticker": "VFS",
+          "name": "VinFast Auto Ltd.",
+          "when": "",
+          "logo": "data/earnings/logos/VFS.png"
+        },
+        {
           "ticker": "CHA",
           "name": "Chagee Holdings Limited Unsponsored ADR",
           "when": "before",
           "logo": "data/earnings/logos/CHA.png"
+        },
+        {
+          "ticker": "DRVN",
+          "name": "Driven Brands Holdings, Inc.",
+          "when": "",
+          "logo": "data/earnings/logos/DRVN.png"
+        },
+        {
+          "ticker": "HUBG",
+          "name": "Hub Group, Inc. Class A",
+          "when": "",
+          "logo": "data/earnings/logos/HUBG.png"
         }
       ]
     },
@@ -550,7 +571,10 @@
   ],
   "window": {
     "RBRK": "2026-11-30",
+    "VFS": "2026-11-30",
     "CHA": "2026-11-30",
+    "DRVN": "2026-11-30",
+    "HUBG": "2026-11-30",
     "MRVL": "2026-12-01",
     "OKTA": "2026-12-01",
     "NTAP": "2026-12-01",
@@ -611,7 +635,7 @@
     "REX": "2026-12-03"
   },
   "_meta": {
-    "updatedAt": "28/11/2026 23:46",
+    "updatedAt": "29/11/2026 00:01",
     "source": "tradingview"
   }
 }
