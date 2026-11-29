@@ -1,7 +1,13 @@
 {
-  "today": "2026-11-29",
-  "todayCount": 0,
-  "todayBig": [],
+  "today": "2026-11-30",
+  "todayCount": 5,
+  "todayBig": [
+    {
+      "ticker": "RBRK",
+      "name": "Rubrik, Inc. Class A",
+      "capB": 23.4
+    }
+  ],
   "reactions": {
     "days": [
       {
@@ -215,22 +221,40 @@
       }
     ]
   },
-  "reporting": [],
+  "reporting": [
+    {
+      "ticker": "RBRK",
+      "name": "Rubrik, Inc. Class A",
+      "when": "after",
+      "logo": "data/earnings/logos/RBRK.png"
+    },
+    {
+      "ticker": "VFS",
+      "name": "VinFast Auto Ltd.",
+      "when": "",
+      "logo": "data/earnings/logos/VFS.png"
+    },
+    {
+      "ticker": "CHA",
+      "name": "Chagee Holdings Limited Unsponsored ADR",
+      "when": "before",
+      "logo": "data/earnings/logos/CHA.png"
+    },
+    {
+      "ticker": "DRVN",
+      "name": "Driven Brands Holdings, Inc.",
+      "when": "",
+      "logo": "data/earnings/logos/DRVN.png"
+    },
+    {
+      "ticker": "HUBG",
+      "name": "Hub Group, Inc. Class A",
+      "when": "",
+      "logo": "data/earnings/logos/HUBG.png"
+    }
+  ],
   "more": 0,
   "upcoming": [
-    {
-      "date": "2026-11-30",
-      "label": "30/11",
-      "dow": "ב׳",
-      "count": 5,
-      "tickers": [
-        "RBRK",
-        "VFS",
-        "CHA",
-        "DRVN",
-        "HUBG"
-      ]
-    },
     {
       "date": "2026-12-01",
       "label": "1/12",
@@ -615,8 +639,8 @@
     "ULTA": "2026-12-03",
     "IOT": "2026-12-03",
     "DOCU": "2026-12-03",
-    "BF.A": "2026-12-03",
     "BF.B": "2026-12-03",
+    "BF.A": "2026-12-03",
     "HRL": "2026-12-03",
     "GWRE": "2026-12-03",
     "COO": "2026-12-03",
@@ -632,10 +656,11 @@
     "RH": "2026-12-03",
     "IDT": "2026-12-03",
     "PD": "2026-12-03",
-    "REX": "2026-12-03"
+    "REX": "2026-12-03",
+    "TOL": "2026-12-07"
   },
   "_meta": {
-    "updatedAt": "29/11/2026 23:46",
+    "updatedAt": "30/11/2026 00:01",
     "source": "tradingview"
   }
 }
