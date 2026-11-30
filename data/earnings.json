@@ -5,7 +5,7 @@
     {
       "ticker": "RBRK",
       "name": "Rubrik, Inc. Class A",
-      "capB": 24.6
+      "capB": 24.3
     }
   ],
   "reactions": {
@@ -273,14 +273,14 @@
       "date": "2026-12-02",
       "label": "2/12",
       "dow": "ד׳",
-      "count": 18,
+      "count": 19,
       "tickers": [
         "CRM",
         "BMO",
         "BNS",
         "SNOW",
-        "FIVE",
-        "DCI"
+        "NTSK",
+        "FIVE"
       ]
     },
     {
@@ -389,16 +389,16 @@
           "logo": "data/earnings/logos/CRDO.png"
         },
         {
-          "ticker": "GTLB",
-          "name": "Gitlab, Inc. Class A",
-          "when": "after",
-          "logo": "data/earnings/logos/GTLB.png"
-        },
-        {
           "ticker": "HQY",
           "name": "HealthEquity Inc",
           "when": "after",
           "logo": "data/earnings/logos/HQY.png"
+        },
+        {
+          "ticker": "GTLB",
+          "name": "Gitlab, Inc. Class A",
+          "when": "after",
+          "logo": "data/earnings/logos/GTLB.png"
         },
         {
           "ticker": "NIO",
@@ -425,7 +425,7 @@
       "date": "2026-12-02",
       "dow": "רביעי",
       "label": "2.12",
-      "total": 18,
+      "total": 19,
       "companies": [
         {
           "ticker": "CRM",
@@ -450,6 +450,12 @@
           "name": "Snowflake, Inc.",
           "when": "after",
           "logo": "data/earnings/logos/SNOW.png"
+        },
+        {
+          "ticker": "NTSK",
+          "name": "Netskope, Inc. Class A",
+          "when": "before",
+          "logo": "data/earnings/logos/NTSK.png"
         },
         {
           "ticker": "FIVE",
@@ -492,12 +498,6 @@
           "name": "Twenty One Capital, Inc. Class A",
           "when": "",
           "logo": "data/earnings/logos/XXI.png"
-        },
-        {
-          "ticker": "BLBD",
-          "name": "Blue Bird Corporation",
-          "when": "after",
-          "logo": "data/earnings/logos/BLBD.png"
         }
       ]
     },
@@ -606,8 +606,8 @@
     "MDB": "2026-12-01",
     "TCOM": "2026-12-01",
     "CRDO": "2026-12-01",
-    "GTLB": "2026-12-01",
     "HQY": "2026-12-01",
+    "GTLB": "2026-12-01",
     "NIO": "2026-12-01",
     "BOX": "2026-12-01",
     "NCNO": "2026-12-01",
@@ -617,6 +617,7 @@
     "BMO": "2026-12-02",
     "BNS": "2026-12-02",
     "SNOW": "2026-12-02",
+    "NTSK": "2026-12-02",
     "FIVE": "2026-12-02",
     "DCI": "2026-12-02",
     "DSGX": "2026-12-02",
@@ -661,7 +662,7 @@
     "TOL": "2026-12-07"
   },
   "_meta": {
-    "updatedAt": "30/11/2026 20:46",
+    "updatedAt": "30/11/2026 21:02",
     "source": "tradingview"
   }
 }
