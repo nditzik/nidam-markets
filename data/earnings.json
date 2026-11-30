@@ -5,7 +5,7 @@
     {
       "ticker": "RBRK",
       "name": "Rubrik, Inc. Class A",
-      "capB": 23.8
+      "capB": 24.3
     }
   ],
   "reactions": {
@@ -134,15 +134,15 @@
             "baseDate": "2026-11-24"
           },
           {
-            "ticker": "HPQ",
-            "name": "HP Inc.",
-            "when": "after",
+            "ticker": "DLTR",
+            "name": "Dollar Tree, Inc.",
+            "when": "before",
             "status": "final",
-            "logo": "data/earnings/logos/HPQ.png",
-            "chg": 11.49,
-            "price": 31.15,
-            "reactDate": "2026-11-25",
-            "baseDate": "2026-11-24"
+            "logo": "data/earnings/logos/DLTR.png",
+            "chg": 11.18,
+            "price": 154.65,
+            "reactDate": "2026-11-24",
+            "baseDate": "2026-11-23"
           }
         ]
       },
@@ -414,10 +414,10 @@
           "logo": "data/earnings/logos/BOX.png"
         },
         {
-          "ticker": "NCNO",
-          "name": "nCino Inc",
+          "ticker": "ASAN",
+          "name": "Asana, Inc. Class A",
           "when": "after",
-          "logo": "data/earnings/logos/NCNO.png"
+          "logo": "data/earnings/logos/ASAN.png"
         }
       ]
     },
@@ -610,8 +610,8 @@
     "GTLB": "2026-12-01",
     "NIO": "2026-12-01",
     "BOX": "2026-12-01",
-    "NCNO": "2026-12-01",
     "ASAN": "2026-12-01",
+    "NCNO": "2026-12-01",
     "VSTS": "2026-12-01",
     "CRM": "2026-12-02",
     "BMO": "2026-12-02",
@@ -661,7 +661,7 @@
     "TOL": "2026-12-07"
   },
   "_meta": {
-    "updatedAt": "30/11/2026 17:31",
+    "updatedAt": "30/11/2026 17:46",
     "source": "tradingview"
   }
 }
