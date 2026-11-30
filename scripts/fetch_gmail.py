@@ -121,6 +121,13 @@ def _after_heading(html, *labels):
 def headlines_of(html):
     """4 הידיעות הראשיות. המיילים משנים מבנה בין ימים (h2/ul, divים מעוצבים, סמנים
     באנגלית) — לכן החילוץ עמיד-מבנה: כותרת הסעיף בעברית + הרשימה/הכותרות הקרובות."""
+    # 30.11.2026: בפורמט החדש כל תבליט נגמר בקישור <span class="src"><a>מקור</a></span> —
+    # בבית זה יצא כמילה "מקור" תלויה בסוף כל ידיעה.
+    html = re.sub(r'<span[^>]*class="src"[^>]*>.*?</span>', "", html, flags=re.S | re.I)
+    return [re.sub(r"\s*מקור\s*$", "", h).strip() for h in _headlines_of(html)]
+
+
+def _headlines_of(html):
     out = []
 
     # --- "חדש מאז ..." (כל ניסוח) → תבליטי ה-<ul> הראשון שאחרי הכותרת ---
