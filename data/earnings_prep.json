@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "updatedAt": "28/11/2026 07:16",
+  "updatedAt": "30/11/2026 05:46",
   "aheadDays": 14,
   "ver": 3,
   "source": "TradingView (מועדים) · Yahoo Finance (אנליסטים, אופציות, נרות)"
@@ -11,7 +11,7 @@
    "name": "Copart, Inc.",
    "date": "2026-12-01",
    "when": "before",
-   "daysTo": 3,
+   "daysTo": 2,
    "report": {
     "file": "data/reports/CPRT__2026-09-10.html",
     "date": "2026-09-10",
@@ -481,7 +481,7 @@
      "spy": -4.5
     }
    },
-   "analystsAt": "2026-11-28T00:01+00:00",
+   "analystsAt": "2026-11-30T00:01+00:00",
    "yahooDate": "2026-12-01",
    "options": {
     "asOf": "27/11 22:46",
@@ -501,7 +501,7 @@
    "name": "lululemon athletica inc.",
    "date": "2026-12-08",
    "when": "after",
-   "daysTo": 10,
+   "daysTo": 9,
    "report": {
     "file": "data/reports/LULU__2026-09-03.html",
     "date": "2026-09-03",
@@ -638,15 +638,11 @@
     }
    ],
    "price": {
-    "close": 107.44,
-    "date": "2026-11-25",
+    "close": 108.01,
+    "date": "2026-11-27",
     "high52": 215.88,
-    "ma50": 102.01,
+    "ma50": 102.18,
     "series": [
-     [
-      "2026-08-05",
-      123.51
-     ],
      [
       "2026-08-06",
       124.73
@@ -962,16 +958,20 @@
      [
       "2026-11-25",
       107.44
+     ],
+     [
+      "2026-11-27",
+      108.01
      ]
     ],
-    "off52": -50.2,
+    "off52": -50.0,
     "since": {
      "from": "2026-09-03",
-     "chg": -11.8,
-     "spy": -7.3
+     "chg": -11.3,
+     "spy": -5.8
     }
    },
-   "analystsAt": "2026-11-28T01:16+00:00",
+   "analystsAt": "2026-11-30T01:16+00:00",
    "yahooDate": "2026-12-08",
    "options": {
     "asOf": "27/11 22:46",
@@ -991,7 +991,7 @@
    "name": "Broadcom Inc.",
    "date": "2026-12-09",
    "when": "after",
-   "daysTo": 11,
+   "daysTo": 10,
    "report": {
     "file": "data/reports/AVGO__2026-09-03.html",
     "date": "2026-09-03",
@@ -1461,7 +1461,7 @@
      "spy": -4.8
     }
    },
-   "analystsAt": "2026-11-27T23:31+00:00",
+   "analystsAt": "2026-11-29T23:33+00:00",
    "yahooDate": "2026-12-09",
    "options": {
     "asOf": "27/11 22:46",
@@ -1489,17 +1489,17 @@
    "when": null
   },
   {
+   "sym": "MU",
+   "date": "2026-12-17",
+   "when": "after"
+  },
+  {
    "sym": "ACN",
    "date": "2026-12-17",
    "when": "before"
   },
   {
    "sym": "NKE",
-   "date": "2026-12-17",
-   "when": "after"
-  },
-  {
-   "sym": "MU",
    "date": "2026-12-17",
    "when": "after"
   },
@@ -1514,12 +1514,12 @@
    "when": null
   },
   {
-   "sym": "NFLX",
+   "sym": "MSFT",
    "date": "2027-01-26",
    "when": null
   },
   {
-   "sym": "MSFT",
+   "sym": "NFLX",
    "date": "2027-01-26",
    "when": null
   },
