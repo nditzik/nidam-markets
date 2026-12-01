@@ -48,15 +48,19 @@
             "ticker": "RBRK",
             "name": "Rubrik, Inc. Class A",
             "when": "after",
-            "status": "na",
+            "status": "pending",
             "logo": "data/earnings/logos/RBRK.png"
           },
           {
             "ticker": "CHA",
             "name": "Chagee Holdings Limited Unsponsored ADR",
             "when": "before",
-            "status": "na",
-            "logo": "data/earnings/logos/CHA.png"
+            "status": "final",
+            "logo": "data/earnings/logos/CHA.png",
+            "chg": 2.15,
+            "price": 10.95,
+            "reactDate": "2026-11-30",
+            "baseDate": "2026-11-27"
           }
         ]
       },
@@ -68,37 +72,57 @@
             "ticker": "DE",
             "name": "Deere & Company",
             "when": "before",
-            "status": "na",
-            "logo": "data/earnings/logos/DE.png"
+            "status": "final",
+            "logo": "data/earnings/logos/DE.png",
+            "chg": 4.44,
+            "price": 641.02,
+            "reactDate": "2026-11-25",
+            "baseDate": "2026-11-24"
           },
           {
             "ticker": "LI",
             "name": "Li Auto, Inc. Sponsored ADR Class A",
             "when": "before",
-            "status": "na",
+            "status": "final",
             "logo": "data/earnings/logos/LI.png",
-            "logoBg": "dark"
+            "logoBg": "dark",
+            "chg": 11.03,
+            "price": 11.88,
+            "reactDate": "2026-11-25",
+            "baseDate": "2026-11-24"
           },
           {
             "ticker": "BZ",
             "name": "Kanzhun Ltd. Sponsored ADR",
             "when": "before",
-            "status": "na",
-            "logo": "data/earnings/logos/BZ.png"
+            "status": "final",
+            "logo": "data/earnings/logos/BZ.png",
+            "chg": 12.56,
+            "price": 14.34,
+            "reactDate": "2026-11-25",
+            "baseDate": "2026-11-24"
           },
           {
             "ticker": "BMA",
             "name": "Banco Macro SA Sponsored ADR Class B",
             "when": "after",
-            "status": "na",
-            "logo": "data/earnings/logos/BMA.png"
+            "status": "final",
+            "logo": "data/earnings/logos/BMA.png",
+            "chg": 4.03,
+            "price": 52.38,
+            "reactDate": "2026-11-27",
+            "baseDate": "2026-11-25"
           },
           {
             "ticker": "GDS",
             "name": "GDS Holdings Ltd. Sponsored ADR Class A",
             "when": "before",
-            "status": "na",
-            "logo": "data/earnings/logos/GDS.png"
+            "status": "final",
+            "logo": "data/earnings/logos/GDS.png",
+            "chg": 0.07,
+            "price": 13.8,
+            "reactDate": "2026-11-25",
+            "baseDate": "2026-11-24"
           }
         ]
       },
@@ -110,45 +134,69 @@
             "ticker": "DELL",
             "name": "Dell Technologies, Inc. Class C",
             "when": "after",
-            "status": "na",
-            "logo": "data/earnings/logos/DELL.png"
+            "status": "final",
+            "logo": "data/earnings/logos/DELL.png",
+            "chg": 0.6,
+            "price": 297.06,
+            "reactDate": "2026-11-25",
+            "baseDate": "2026-11-24"
           },
           {
             "ticker": "ADI",
             "name": "Analog Devices, Inc.",
             "when": "before",
-            "status": "na",
+            "status": "final",
             "logo": "data/earnings/logos/ADI.png",
-            "logoBg": "dark"
+            "logoBg": "dark",
+            "chg": -17.37,
+            "price": 312.95,
+            "reactDate": "2026-11-24",
+            "baseDate": "2026-11-23"
           },
           {
             "ticker": "MDT",
             "name": "Medtronic Plc",
             "when": "before",
-            "status": "na",
-            "logo": "data/earnings/logos/MDT.png"
+            "status": "final",
+            "logo": "data/earnings/logos/MDT.png",
+            "chg": -4.56,
+            "price": 96.13,
+            "reactDate": "2026-11-24",
+            "baseDate": "2026-11-23"
           },
           {
             "ticker": "ADSK",
             "name": "Autodesk, Inc.",
             "when": "after",
-            "status": "na",
+            "status": "final",
             "logo": "data/earnings/logos/ADSK.png",
-            "logoBg": "dark"
+            "logoBg": "dark",
+            "chg": -3.48,
+            "price": 246.79,
+            "reactDate": "2026-11-25",
+            "baseDate": "2026-11-24"
           },
           {
             "ticker": "WDAY",
             "name": "Workday, Inc. Class A",
             "when": "after",
-            "status": "na",
-            "logo": "data/earnings/logos/WDAY.png"
+            "status": "final",
+            "logo": "data/earnings/logos/WDAY.png",
+            "chg": 0.68,
+            "price": 180.44,
+            "reactDate": "2026-11-25",
+            "baseDate": "2026-11-24"
           },
           {
             "ticker": "HPQ",
             "name": "HP Inc.",
             "when": "after",
-            "status": "na",
-            "logo": "data/earnings/logos/HPQ.png"
+            "status": "final",
+            "logo": "data/earnings/logos/HPQ.png",
+            "chg": 11.49,
+            "price": 31.15,
+            "reactDate": "2026-11-25",
+            "baseDate": "2026-11-24"
           }
         ]
       }
@@ -634,7 +682,7 @@
     "GIII": "2026-12-08"
   },
   "_meta": {
-    "updatedAt": "01/12/2026 13:16",
+    "updatedAt": "01/12/2026 13:31",
     "source": "tradingview"
   }
 }
