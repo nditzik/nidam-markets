@@ -1,45 +1,85 @@
 {
-  "today": "2026-12-01",
-  "todayCount": 14,
+  "today": "2026-12-02",
+  "todayCount": 18,
   "todayBig": [
     {
-      "ticker": "MRVL",
-      "name": "Marvell Technology, Inc.",
-      "capB": 134.9
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "capB": 160.1
     },
     {
-      "ticker": "OKTA",
-      "name": "Okta, Inc. Class A",
-      "capB": 36.1
+      "ticker": "BMO",
+      "name": "Bank of Montreal",
+      "capB": 108.1
     },
     {
-      "ticker": "NTAP",
-      "name": "NetApp, Inc.",
-      "capB": 35.3
+      "ticker": "SNOW",
+      "name": "Snowflake, Inc.",
+      "capB": 105.7
     },
     {
-      "ticker": "CPRT",
-      "name": "Copart, Inc.",
-      "capB": 28.0
-    },
-    {
-      "ticker": "TCOM",
-      "name": "Trip.com Group Ltd. Sponsored ADR",
-      "capB": 27.3
-    },
-    {
-      "ticker": "MDB",
-      "name": "MongoDB, Inc. Class A",
-      "capB": 27.1
-    },
-    {
-      "ticker": "CRDO",
-      "name": "Credo Technology Group Holding Ltd.",
-      "capB": 22.0
+      "ticker": "BNS",
+      "name": "Bank of Nova Scotia",
+      "capB": 103.7
     }
   ],
   "reactions": {
     "days": [
+      {
+        "date": "2026-12-01",
+        "label": "1.12",
+        "items": [
+          {
+            "ticker": "MRVL",
+            "name": "Marvell Technology, Inc.",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/MRVL.png",
+            "logoBg": "dark"
+          },
+          {
+            "ticker": "OKTA",
+            "name": "Okta, Inc. Class A",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/OKTA.png",
+            "logoBg": "dark"
+          },
+          {
+            "ticker": "NTAP",
+            "name": "NetApp, Inc.",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/NTAP.png",
+            "logoBg": "dark"
+          },
+          {
+            "ticker": "CPRT",
+            "name": "Copart, Inc.",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/CPRT.png",
+            "chg": -5.38,
+            "price": 30.23,
+            "reactDate": "2026-12-01",
+            "baseDate": "2026-11-30"
+          },
+          {
+            "ticker": "TCOM",
+            "name": "Trip.com Group Ltd. Sponsored ADR",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/TCOM.png"
+          },
+          {
+            "ticker": "MDB",
+            "name": "MongoDB, Inc. Class A",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/MDB.png"
+          }
+        ]
+      },
       {
         "date": "2026-11-30",
         "label": "30.11",
@@ -129,177 +169,85 @@
             "baseDate": "2026-11-24"
           }
         ]
-      },
-      {
-        "date": "2026-11-24",
-        "label": "24.11",
-        "items": [
-          {
-            "ticker": "DELL",
-            "name": "Dell Technologies, Inc. Class C",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/DELL.png",
-            "chg": 0.6,
-            "price": 297.06,
-            "reactDate": "2026-11-25",
-            "baseDate": "2026-11-24"
-          },
-          {
-            "ticker": "ADI",
-            "name": "Analog Devices, Inc.",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/ADI.png",
-            "logoBg": "dark",
-            "chg": -17.37,
-            "price": 312.95,
-            "reactDate": "2026-11-24",
-            "baseDate": "2026-11-23"
-          },
-          {
-            "ticker": "MDT",
-            "name": "Medtronic Plc",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/MDT.png",
-            "chg": -4.56,
-            "price": 96.13,
-            "reactDate": "2026-11-24",
-            "baseDate": "2026-11-23"
-          },
-          {
-            "ticker": "ADSK",
-            "name": "Autodesk, Inc.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/ADSK.png",
-            "logoBg": "dark",
-            "chg": -3.48,
-            "price": 246.79,
-            "reactDate": "2026-11-25",
-            "baseDate": "2026-11-24"
-          },
-          {
-            "ticker": "WDAY",
-            "name": "Workday, Inc. Class A",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/WDAY.png",
-            "chg": 0.68,
-            "price": 180.44,
-            "reactDate": "2026-11-25",
-            "baseDate": "2026-11-24"
-          },
-          {
-            "ticker": "HPQ",
-            "name": "HP Inc.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/HPQ.png",
-            "chg": 11.49,
-            "price": 31.15,
-            "reactDate": "2026-11-25",
-            "baseDate": "2026-11-24"
-          }
-        ]
       }
     ]
   },
   "reporting": [
     {
-      "ticker": "MRVL",
-      "name": "Marvell Technology, Inc.",
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
       "when": "after",
-      "logo": "data/earnings/logos/MRVL.png",
-      "logoBg": "dark"
+      "logo": "data/earnings/logos/CRM.png"
     },
     {
-      "ticker": "OKTA",
-      "name": "Okta, Inc. Class A",
-      "when": "after",
-      "logo": "data/earnings/logos/OKTA.png",
-      "logoBg": "dark"
-    },
-    {
-      "ticker": "NTAP",
-      "name": "NetApp, Inc.",
-      "when": "after",
-      "logo": "data/earnings/logos/NTAP.png",
-      "logoBg": "dark"
-    },
-    {
-      "ticker": "CPRT",
-      "name": "Copart, Inc.",
+      "ticker": "BMO",
+      "name": "Bank of Montreal",
       "when": "before",
-      "logo": "data/earnings/logos/CPRT.png"
+      "logo": "data/earnings/logos/BMO.png"
     },
     {
-      "ticker": "TCOM",
-      "name": "Trip.com Group Ltd. Sponsored ADR",
+      "ticker": "SNOW",
+      "name": "Snowflake, Inc.",
       "when": "after",
-      "logo": "data/earnings/logos/TCOM.png"
+      "logo": "data/earnings/logos/SNOW.png"
     },
     {
-      "ticker": "MDB",
-      "name": "MongoDB, Inc. Class A",
-      "when": "after",
-      "logo": "data/earnings/logos/MDB.png"
-    },
-    {
-      "ticker": "CRDO",
-      "name": "Credo Technology Group Holding Ltd.",
-      "when": "after",
-      "logo": "data/earnings/logos/CRDO.png"
-    },
-    {
-      "ticker": "GTLB",
-      "name": "Gitlab, Inc. Class A",
-      "when": "after",
-      "logo": "data/earnings/logos/GTLB.png"
-    },
-    {
-      "ticker": "HQY",
-      "name": "HealthEquity Inc",
-      "when": "after",
-      "logo": "data/earnings/logos/HQY.png"
-    },
-    {
-      "ticker": "NIO",
-      "name": "NIO Inc. Sponsored ADR Class A",
+      "ticker": "BNS",
+      "name": "Bank of Nova Scotia",
       "when": "before",
-      "logo": "data/earnings/logos/NIO.png",
-      "logoBg": "dark"
+      "logo": "data/earnings/logos/BNS.png"
     },
     {
-      "ticker": "BOX",
-      "name": "Box, Inc. Class A",
+      "ticker": "FIVE",
+      "name": "Five Below, Inc.",
       "when": "after",
-      "logo": "data/earnings/logos/BOX.png"
+      "logo": "data/earnings/logos/FIVE.png"
     },
     {
-      "ticker": "ASAN",
-      "name": "Asana, Inc. Class A",
+      "ticker": "NTSK",
+      "name": "Netskope, Inc. Class A",
+      "when": "before",
+      "logo": "data/earnings/logos/NTSK.png"
+    },
+    {
+      "ticker": "DCI",
+      "name": "Donaldson Company, Inc.",
+      "when": "before",
+      "logo": "data/earnings/logos/DCI.png"
+    },
+    {
+      "ticker": "DSGX",
+      "name": "Descartes Systems Group Inc.",
       "when": "after",
-      "logo": "data/earnings/logos/ASAN.png"
+      "logo": "data/earnings/logos/DSGX.png"
+    },
+    {
+      "ticker": "M",
+      "name": "Macy's, Inc.",
+      "when": "before",
+      "logo": "data/earnings/logos/M.png"
+    },
+    {
+      "ticker": "SIG",
+      "name": "Signet Jewelers Limited",
+      "when": "before",
+      "logo": "data/earnings/logos/SIG.png"
+    },
+    {
+      "ticker": "AEO",
+      "name": "American Eagle Outfitters, Inc.",
+      "when": "after",
+      "logo": "data/earnings/logos/AEO.png"
+    },
+    {
+      "ticker": "XXI",
+      "name": "Twenty One Capital, Inc. Class A",
+      "when": "",
+      "logo": "data/earnings/logos/XXI.png"
     }
   ],
-  "more": 2,
+  "more": 6,
   "upcoming": [
-    {
-      "date": "2026-12-02",
-      "label": "2/12",
-      "dow": "ד׳",
-      "count": 18,
-      "tickers": [
-        "CRM",
-        "BMO",
-        "SNOW",
-        "BNS",
-        "FIVE",
-        "NTSK"
-      ]
-    },
     {
       "date": "2026-12-03",
       "label": "3/12",
@@ -611,20 +559,6 @@
     }
   ],
   "window": {
-    "MRVL": "2026-12-01",
-    "OKTA": "2026-12-01",
-    "NTAP": "2026-12-01",
-    "CPRT": "2026-12-01",
-    "TCOM": "2026-12-01",
-    "MDB": "2026-12-01",
-    "CRDO": "2026-12-01",
-    "GTLB": "2026-12-01",
-    "HQY": "2026-12-01",
-    "NIO": "2026-12-01",
-    "BOX": "2026-12-01",
-    "ASAN": "2026-12-01",
-    "NCNO": "2026-12-01",
-    "VSTS": "2026-12-01",
     "CRM": "2026-12-02",
     "BMO": "2026-12-02",
     "SNOW": "2026-12-02",
@@ -683,10 +617,21 @@
     "ASO": "2026-12-08",
     "BRC": "2026-12-08",
     "UNFI": "2026-12-08",
-    "GIII": "2026-12-08"
+    "GIII": "2026-12-08",
+    "AVGO": "2026-12-09",
+    "ADBE": "2026-12-09",
+    "GME": "2026-12-09",
+    "CHWY": "2026-12-09",
+    "CPB": "2026-12-09",
+    "MTN": "2026-12-09",
+    "KFY": "2026-12-09",
+    "THO": "2026-12-09",
+    "WLYB": "2026-12-09",
+    "WLY": "2026-12-09",
+    "PLAB": "2026-12-09"
   },
   "_meta": {
-    "updatedAt": "01/12/2026 23:46",
+    "updatedAt": "02/12/2026 00:01",
     "source": "tradingview"
   }
 }
