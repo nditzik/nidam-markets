@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "updatedAt": "01/12/2026 20:01",
+  "updatedAt": "01/12/2026 20:16",
   "aheadDays": 14,
   "ver": 3,
   "source": "TradingView (מועדים) · Yahoo Finance (אנליסטים, אופציות, נרות)"
@@ -484,14 +484,14 @@
    "analystsAt": "2026-12-01T13:31+00:00",
    "yahooDate": "2026-12-08",
    "options": {
-    "asOf": "01/12 20:01",
-    "price": 102.865,
+    "asOf": "01/12 20:16",
+    "price": 102.77,
     "exp": "2026-12-11",
     "strike": 103.0,
-    "pct": 11.2,
-    "earn": 9.54,
+    "pct": 11.26,
+    "earn": 9.67,
     "preExp": "2026-12-04",
-    "prePct": 3.84
+    "prePct": 3.78
    },
    "avgMove": 9.8,
    "hasNote": true
@@ -637,16 +637,14 @@
      "ptPrev": 400.0
     }
    ],
+   "yahooDate": "2026-12-09",
+   "analystsAt": "2026-12-01T18:16+00:00",
    "price": {
-    "close": 324.3,
-    "date": "2026-11-30",
+    "close": 344.28,
+    "date": "2026-12-01",
     "high52": 481.57,
-    "ma50": 339.19,
+    "ma50": 338.82,
     "series": [
-     [
-      "2026-08-07",
-      427.76
-     ],
      [
       "2026-08-10",
       422.4
@@ -962,26 +960,27 @@
      [
       "2026-11-30",
       324.3
+     ],
+     [
+      "2026-12-01",
+      344.28
      ]
     ],
-    "off52": -32.7,
+    "off52": -28.5,
     "since": {
      "from": "2026-09-02",
-     "chg": -11.7,
-     "spy": -4.2
+     "chg": -6.3
     }
    },
-   "analystsAt": "2026-12-01T12:02+00:00",
-   "yahooDate": "2026-12-09",
    "options": {
-    "asOf": "01/12 20:01",
-    "price": 344.65,
+    "asOf": "01/12 20:16",
+    "price": 344.2799,
     "exp": "2026-12-11",
     "strike": 345.0,
     "pct": 9.68,
-    "earn": 6.82,
+    "earn": 6.93,
     "preExp": "2026-12-07",
-    "prePct": 5.19
+    "prePct": 5.11
    },
    "avgMove": 7.9,
    "hasNote": false
@@ -1463,14 +1462,14 @@
    "analystsAt": "2026-12-01T17:31+00:00",
    "yahooDate": "2026-12-14",
    "options": {
-    "asOf": "01/12 20:01",
-    "price": 109.68,
+    "asOf": "01/12 20:16",
+    "price": 109.48,
     "exp": "2026-12-18",
-    "strike": 110.0,
-    "pct": 15.86,
-    "earn": 11.32,
+    "strike": 109.0,
+    "pct": 15.78,
+    "earn": 11.13,
     "preExp": "2026-12-11",
-    "prePct": 9.07
+    "prePct": 9.13
    },
    "avgMove": 7.6,
    "hasNote": false
@@ -1508,12 +1507,12 @@
    "when": null
   },
   {
-   "sym": "NFLX",
+   "sym": "MSFT",
    "date": "2027-01-26",
    "when": null
   },
   {
-   "sym": "MSFT",
+   "sym": "NFLX",
    "date": "2027-01-26",
    "when": null
   },
@@ -1533,9 +1532,9 @@
    "when": null
   },
   {
-   "sym": "GOOGL",
+   "sym": "MRK",
    "date": "2027-02-02",
-   "when": null
+   "when": "before"
   }
  ],
  "recent": [
