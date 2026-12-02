@@ -1,30 +1,110 @@
 {
-  "today": "2026-12-02",
-  "todayCount": 18,
+  "today": "2026-12-03",
+  "todayCount": 27,
   "todayBig": [
     {
-      "ticker": "CRM",
-      "name": "Salesforce, Inc.",
-      "capB": 158.3
+      "ticker": "RY",
+      "name": "Royal Bank of Canada",
+      "capB": 261.2
     },
     {
-      "ticker": "BMO",
-      "name": "Bank of Montreal",
-      "capB": 112.6
+      "ticker": "TD",
+      "name": "Toronto-Dominion Bank",
+      "capB": 198.2
     },
     {
-      "ticker": "SNOW",
-      "name": "Snowflake, Inc.",
-      "capB": 105.4
+      "ticker": "CM",
+      "name": "Canadian Imperial Bank of Commerce",
+      "capB": 95.6
     },
     {
-      "ticker": "BNS",
-      "name": "Bank of Nova Scotia",
-      "capB": 103.6
+      "ticker": "VEEV",
+      "name": "Veeva Systems Inc. Class A",
+      "capB": 44.1
+    },
+    {
+      "ticker": "KR",
+      "name": "Kroger Co.",
+      "capB": 39.5
+    },
+    {
+      "ticker": "DG",
+      "name": "Dollar General Corporation",
+      "capB": 29.4
+    },
+    {
+      "ticker": "ULTA",
+      "name": "Ulta Beauty Inc.",
+      "capB": 27.8
+    },
+    {
+      "ticker": "IOT",
+      "name": "Samsara, Inc. Class A",
+      "capB": 24.2
     }
   ],
   "reactions": {
     "days": [
+      {
+        "date": "2026-12-02",
+        "label": "2.12",
+        "items": [
+          {
+            "ticker": "CRM",
+            "name": "Salesforce, Inc.",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/CRM.png"
+          },
+          {
+            "ticker": "BMO",
+            "name": "Bank of Montreal",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/BMO.png",
+            "chg": 4.13,
+            "price": 162.81,
+            "reactDate": "2026-12-02",
+            "baseDate": "2026-12-01"
+          },
+          {
+            "ticker": "SNOW",
+            "name": "Snowflake, Inc.",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/SNOW.png"
+          },
+          {
+            "ticker": "BNS",
+            "name": "Bank of Nova Scotia",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/BNS.png",
+            "chg": -0.06,
+            "price": 84.16,
+            "reactDate": "2026-12-02",
+            "baseDate": "2026-12-01"
+          },
+          {
+            "ticker": "NTSK",
+            "name": "Netskope, Inc. Class A",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/NTSK.png",
+            "chg": 2.28,
+            "price": 28.32,
+            "reactDate": "2026-12-02",
+            "baseDate": "2026-12-01"
+          },
+          {
+            "ticker": "FIVE",
+            "name": "Five Below, Inc.",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/FIVE.png"
+          }
+        ]
+      },
       {
         "date": "2026-12-01",
         "label": "1.12",
@@ -127,162 +207,89 @@
             "baseDate": "2026-11-27"
           }
         ]
-      },
-      {
-        "date": "2026-11-25",
-        "label": "25.11",
-        "items": [
-          {
-            "ticker": "DE",
-            "name": "Deere & Company",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/DE.png",
-            "chg": 4.44,
-            "price": 641.02,
-            "reactDate": "2026-11-25",
-            "baseDate": "2026-11-24"
-          },
-          {
-            "ticker": "LI",
-            "name": "Li Auto, Inc. Sponsored ADR Class A",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/LI.png",
-            "logoBg": "dark",
-            "chg": 11.03,
-            "price": 11.88,
-            "reactDate": "2026-11-25",
-            "baseDate": "2026-11-24"
-          },
-          {
-            "ticker": "BZ",
-            "name": "Kanzhun Ltd. Sponsored ADR",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/BZ.png",
-            "chg": 12.56,
-            "price": 14.34,
-            "reactDate": "2026-11-25",
-            "baseDate": "2026-11-24"
-          },
-          {
-            "ticker": "BMA",
-            "name": "Banco Macro SA Sponsored ADR Class B",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/BMA.png",
-            "chg": 4.03,
-            "price": 52.38,
-            "reactDate": "2026-11-27",
-            "baseDate": "2026-11-25"
-          },
-          {
-            "ticker": "GDS",
-            "name": "GDS Holdings Ltd. Sponsored ADR Class A",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/GDS.png",
-            "chg": 0.07,
-            "price": 13.8,
-            "reactDate": "2026-11-25",
-            "baseDate": "2026-11-24"
-          }
-        ]
       }
     ]
   },
   "reporting": [
     {
-      "ticker": "CRM",
-      "name": "Salesforce, Inc.",
+      "ticker": "RY",
+      "name": "Royal Bank of Canada",
+      "when": "before",
+      "logo": "data/earnings/logos/RY.png"
+    },
+    {
+      "ticker": "TD",
+      "name": "Toronto-Dominion Bank",
+      "when": "before",
+      "logo": "data/earnings/logos/TD.png"
+    },
+    {
+      "ticker": "CM",
+      "name": "Canadian Imperial Bank of Commerce",
+      "when": "before",
+      "logo": "data/earnings/logos/CM.png"
+    },
+    {
+      "ticker": "VEEV",
+      "name": "Veeva Systems Inc. Class A",
       "when": "after",
-      "logo": "data/earnings/logos/CRM.png"
+      "logo": "data/earnings/logos/VEEV.png"
     },
     {
-      "ticker": "BMO",
-      "name": "Bank of Montreal",
+      "ticker": "KR",
+      "name": "Kroger Co.",
       "when": "before",
-      "logo": "data/earnings/logos/BMO.png"
+      "logo": "data/earnings/logos/KR.png",
+      "logoBg": "dark"
     },
     {
-      "ticker": "SNOW",
-      "name": "Snowflake, Inc.",
+      "ticker": "DG",
+      "name": "Dollar General Corporation",
+      "when": "before",
+      "logo": "data/earnings/logos/DG.png"
+    },
+    {
+      "ticker": "ULTA",
+      "name": "Ulta Beauty Inc.",
       "when": "after",
-      "logo": "data/earnings/logos/SNOW.png"
+      "logo": "data/earnings/logos/ULTA.png",
+      "logoBg": "dark"
     },
     {
-      "ticker": "BNS",
-      "name": "Bank of Nova Scotia",
-      "when": "before",
-      "logo": "data/earnings/logos/BNS.png"
-    },
-    {
-      "ticker": "NTSK",
-      "name": "Netskope, Inc. Class A",
-      "when": "before",
-      "logo": "data/earnings/logos/NTSK.png"
-    },
-    {
-      "ticker": "FIVE",
-      "name": "Five Below, Inc.",
+      "ticker": "IOT",
+      "name": "Samsara, Inc. Class A",
       "when": "after",
-      "logo": "data/earnings/logos/FIVE.png"
+      "logo": "data/earnings/logos/IOT.png",
+      "logoBg": "dark"
     },
     {
-      "ticker": "DCI",
-      "name": "Donaldson Company, Inc.",
-      "when": "before",
-      "logo": "data/earnings/logos/DCI.png"
-    },
-    {
-      "ticker": "DSGX",
-      "name": "Descartes Systems Group Inc.",
+      "ticker": "DOCU",
+      "name": "DocuSign, Inc.",
       "when": "after",
-      "logo": "data/earnings/logos/DSGX.png"
+      "logo": "data/earnings/logos/DOCU.png",
+      "logoBg": "dark"
     },
     {
-      "ticker": "M",
-      "name": "Macy's, Inc.",
+      "ticker": "BF.B",
+      "name": "Brown-Forman Corporation Class B",
       "when": "before",
-      "logo": "data/earnings/logos/M.png"
+      "logo": "data/earnings/logos/BF.B.png"
     },
     {
-      "ticker": "SIG",
-      "name": "Signet Jewelers Limited",
+      "ticker": "BF.A",
+      "name": "Brown-Forman Corporation Class A",
       "when": "before",
-      "logo": "data/earnings/logos/SIG.png"
+      "logo": "data/earnings/logos/BF.A.png"
     },
     {
-      "ticker": "AEO",
-      "name": "American Eagle Outfitters, Inc.",
+      "ticker": "GWRE",
+      "name": "Guidewire Software, Inc.",
       "when": "after",
-      "logo": "data/earnings/logos/AEO.png"
-    },
-    {
-      "ticker": "XXI",
-      "name": "Twenty One Capital, Inc. Class A",
-      "when": "",
-      "logo": "data/earnings/logos/XXI.png"
+      "logo": "data/earnings/logos/GWRE.png"
     }
   ],
-  "more": 6,
-  "upcoming": [
-    {
-      "date": "2026-12-03",
-      "label": "3/12",
-      "dow": "ה׳",
-      "count": 27,
-      "tickers": [
-        "RY",
-        "TD",
-        "CM",
-        "VEEV",
-        "KR",
-        "DG"
-      ]
-    }
-  ],
+  "more": 15,
+  "upcoming": [],
   "week": [
     {
       "date": "2026-11-30",
@@ -567,24 +574,6 @@
     }
   ],
   "window": {
-    "CRM": "2026-12-02",
-    "BMO": "2026-12-02",
-    "SNOW": "2026-12-02",
-    "BNS": "2026-12-02",
-    "NTSK": "2026-12-02",
-    "FIVE": "2026-12-02",
-    "DCI": "2026-12-02",
-    "DSGX": "2026-12-02",
-    "M": "2026-12-02",
-    "SIG": "2026-12-02",
-    "AEO": "2026-12-02",
-    "XXI": "2026-12-02",
-    "BLBD": "2026-12-02",
-    "AI": "2026-12-02",
-    "CBRL": "2026-12-02",
-    "CXM": "2026-12-02",
-    "AHG": "2026-12-02",
-    "FOIL": "2026-12-02",
     "RY": "2026-12-03",
     "TD": "2026-12-03",
     "CM": "2026-12-03",
@@ -636,10 +625,17 @@
     "CPB": "2026-12-09",
     "MTN": "2026-12-09",
     "THO": "2026-12-09",
-    "PLAB": "2026-12-09"
+    "PLAB": "2026-12-09",
+    "COST": "2026-12-10",
+    "CIEN": "2026-12-10",
+    "JBL": "2026-12-10",
+    "BIRK": "2026-12-10",
+    "PL": "2026-12-10",
+    "KMTS": "2026-12-10",
+    "VZLA": "2026-12-10"
   },
   "_meta": {
-    "updatedAt": "02/12/2026 23:46",
+    "updatedAt": "03/12/2026 00:01",
     "source": "tradingview"
   }
 }
