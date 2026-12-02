@@ -5,17 +5,17 @@
     {
       "ticker": "CRM",
       "name": "Salesforce, Inc.",
-      "capB": 160.9
+      "capB": 159.8
     },
     {
       "ticker": "BMO",
       "name": "Bank of Montreal",
-      "capB": 112.6
+      "capB": 112.7
     },
     {
       "ticker": "SNOW",
       "name": "Snowflake, Inc.",
-      "capB": 105.1
+      "capB": 106.0
     },
     {
       "ticker": "BNS",
@@ -33,11 +33,11 @@
             "ticker": "MRVL",
             "name": "Marvell Technology, Inc.",
             "when": "after",
-            "status": "live",
+            "status": "final",
             "logo": "data/earnings/logos/MRVL.png",
             "logoBg": "dark",
-            "chg": 0.03,
-            "price": 153.72,
+            "chg": 0.16,
+            "price": 153.92,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           },
@@ -45,11 +45,11 @@
             "ticker": "OKTA",
             "name": "Okta, Inc. Class A",
             "when": "after",
-            "status": "live",
+            "status": "final",
             "logo": "data/earnings/logos/OKTA.png",
             "logoBg": "dark",
-            "chg": 3.11,
-            "price": 212.69,
+            "chg": 1.97,
+            "price": 210.34,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           },
@@ -57,11 +57,11 @@
             "ticker": "NTAP",
             "name": "NetApp, Inc.",
             "when": "after",
-            "status": "live",
+            "status": "final",
             "logo": "data/earnings/logos/NTAP.png",
             "logoBg": "dark",
-            "chg": -7.64,
-            "price": 166.01,
+            "chg": -6.78,
+            "price": 167.55,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           },
@@ -80,10 +80,10 @@
             "ticker": "TCOM",
             "name": "Trip.com Group Ltd. Sponsored ADR",
             "when": "after",
-            "status": "live",
+            "status": "final",
             "logo": "data/earnings/logos/TCOM.png",
-            "chg": 0.61,
-            "price": 41.56,
+            "chg": 0.73,
+            "price": 41.61,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           },
@@ -91,10 +91,10 @@
             "ticker": "MDB",
             "name": "MongoDB, Inc. Class A",
             "when": "after",
-            "status": "live",
+            "status": "final",
             "logo": "data/earnings/logos/MDB.png",
-            "chg": -18.09,
-            "price": 275.21,
+            "chg": -19.38,
+            "price": 270.88,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           }
@@ -218,16 +218,16 @@
       "logo": "data/earnings/logos/BNS.png"
     },
     {
-      "ticker": "FIVE",
-      "name": "Five Below, Inc.",
-      "when": "after",
-      "logo": "data/earnings/logos/FIVE.png"
-    },
-    {
       "ticker": "NTSK",
       "name": "Netskope, Inc. Class A",
       "when": "before",
       "logo": "data/earnings/logos/NTSK.png"
+    },
+    {
+      "ticker": "FIVE",
+      "name": "Five Below, Inc.",
+      "when": "after",
+      "logo": "data/earnings/logos/FIVE.png"
     },
     {
       "ticker": "DCI",
@@ -387,10 +387,10 @@
           "logoBg": "dark"
         },
         {
-          "ticker": "ASAN",
-          "name": "Asana, Inc. Class A",
+          "ticker": "NCNO",
+          "name": "nCino Inc",
           "when": "after",
-          "logo": "data/earnings/logos/ASAN.png"
+          "logo": "data/earnings/logos/NCNO.png"
         }
       ]
     },
@@ -425,16 +425,16 @@
           "logo": "data/earnings/logos/BNS.png"
         },
         {
-          "ticker": "FIVE",
-          "name": "Five Below, Inc.",
-          "when": "after",
-          "logo": "data/earnings/logos/FIVE.png"
-        },
-        {
           "ticker": "NTSK",
           "name": "Netskope, Inc. Class A",
           "when": "before",
           "logo": "data/earnings/logos/NTSK.png"
+        },
+        {
+          "ticker": "FIVE",
+          "name": "Five Below, Inc.",
+          "when": "after",
+          "logo": "data/earnings/logos/FIVE.png"
         },
         {
           "ticker": "DCI",
@@ -571,8 +571,8 @@
     "BMO": "2026-12-02",
     "SNOW": "2026-12-02",
     "BNS": "2026-12-02",
-    "FIVE": "2026-12-02",
     "NTSK": "2026-12-02",
+    "FIVE": "2026-12-02",
     "DCI": "2026-12-02",
     "DSGX": "2026-12-02",
     "M": "2026-12-02",
@@ -602,8 +602,8 @@
     "S": "2026-12-03",
     "VSXY": "2026-12-03",
     "TTAN": "2026-12-03",
-    "SAIC": "2026-12-03",
     "PATH": "2026-12-03",
+    "SAIC": "2026-12-03",
     "AGX": "2026-12-03",
     "DOO": "2026-12-03",
     "PVH": "2026-12-03",
@@ -639,7 +639,7 @@
     "PLAB": "2026-12-09"
   },
   "_meta": {
-    "updatedAt": "02/12/2026 22:46",
+    "updatedAt": "02/12/2026 23:01",
     "source": "tradingview"
   }
 }
