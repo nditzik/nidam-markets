@@ -65,18 +65,18 @@
             "baseDate": "2026-11-30"
           },
           {
-            "ticker": "TCOM",
-            "name": "Trip.com Group Ltd. Sponsored ADR",
-            "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/TCOM.png"
-          },
-          {
             "ticker": "MDB",
             "name": "MongoDB, Inc. Class A",
             "when": "after",
             "status": "pending",
             "logo": "data/earnings/logos/MDB.png"
+          },
+          {
+            "ticker": "CRDO",
+            "name": "Credo Technology Group Holding Ltd.",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/CRDO.png"
           }
         ]
       },
@@ -268,19 +268,13 @@
       "date": "2026-11-30",
       "dow": "שני",
       "label": "30.11",
-      "total": 5,
+      "total": 3,
       "companies": [
         {
           "ticker": "RBRK",
           "name": "Rubrik, Inc. Class A",
           "when": "after",
           "logo": "data/earnings/logos/RBRK.png"
-        },
-        {
-          "ticker": "VFS",
-          "name": "VinFast Auto Ltd.",
-          "when": "",
-          "logo": "data/earnings/logos/VFS.png"
         },
         {
           "ticker": "CHA",
@@ -293,12 +287,6 @@
           "name": "Nordic American Tankers Limited",
           "when": "",
           "logo": "data/earnings/logos/NAT.png"
-        },
-        {
-          "ticker": "HUBG",
-          "name": "Hub Group, Inc. Class A",
-          "when": "",
-          "logo": "data/earnings/logos/HUBG.png"
         }
       ]
     },
@@ -306,7 +294,7 @@
       "date": "2026-12-01",
       "dow": "שלישי",
       "label": "1.12",
-      "total": 14,
+      "total": 13,
       "companies": [
         {
           "ticker": "MRVL",
@@ -334,12 +322,6 @@
           "name": "Copart, Inc.",
           "when": "before",
           "logo": "data/earnings/logos/CPRT.png"
-        },
-        {
-          "ticker": "TCOM",
-          "name": "Trip.com Group Ltd. Sponsored ADR",
-          "when": "after",
-          "logo": "data/earnings/logos/TCOM.png"
         },
         {
           "ticker": "MDB",
@@ -383,6 +365,12 @@
           "name": "Asana, Inc. Class A",
           "when": "after",
           "logo": "data/earnings/logos/ASAN.png"
+        },
+        {
+          "ticker": "NCNO",
+          "name": "nCino Inc",
+          "when": "after",
+          "logo": "data/earnings/logos/NCNO.png"
         }
       ]
     },
@@ -631,7 +619,7 @@
     "PLAB": "2026-12-09"
   },
   "_meta": {
-    "updatedAt": "02/12/2026 02:01",
+    "updatedAt": "02/12/2026 02:16",
     "source": "tradingview"
   }
 }
