@@ -57,8 +57,12 @@
             "ticker": "CPRT",
             "name": "Copart, Inc.",
             "when": "before",
-            "status": "pending",
-            "logo": "data/earnings/logos/CPRT.png"
+            "status": "final",
+            "logo": "data/earnings/logos/CPRT.png",
+            "chg": -5.38,
+            "price": 30.23,
+            "reactDate": "2026-12-01",
+            "baseDate": "2026-11-30"
           },
           {
             "ticker": "TCOM",
@@ -84,8 +88,12 @@
             "ticker": "RBRK",
             "name": "Rubrik, Inc. Class A",
             "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/RBRK.png"
+            "status": "final",
+            "logo": "data/earnings/logos/RBRK.png",
+            "chg": -13.6,
+            "price": 100.85,
+            "reactDate": "2026-12-01",
+            "baseDate": "2026-11-30"
           },
           {
             "ticker": "CHA",
@@ -611,7 +619,7 @@
     "PLAB": "2026-12-09"
   },
   "_meta": {
-    "updatedAt": "02/12/2026 04:31",
+    "updatedAt": "02/12/2026 04:46",
     "source": "tradingview"
   }
 }
