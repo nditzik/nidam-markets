@@ -13,14 +13,14 @@
       "capB": 111.9
     },
     {
-      "ticker": "SNOW",
-      "name": "Snowflake, Inc.",
-      "capB": 105.5
-    },
-    {
       "ticker": "BNS",
       "name": "Bank of Nova Scotia",
-      "capB": 103.9
+      "capB": 103.8
+    },
+    {
+      "ticker": "SNOW",
+      "name": "Snowflake, Inc.",
+      "capB": 103.7
     }
   ],
   "reactions": {
@@ -36,8 +36,8 @@
             "status": "live",
             "logo": "data/earnings/logos/MRVL.png",
             "logoBg": "dark",
-            "chg": -0.46,
-            "price": 152.97,
+            "chg": -0.45,
+            "price": 152.98,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           },
@@ -48,8 +48,8 @@
             "status": "live",
             "logo": "data/earnings/logos/OKTA.png",
             "logoBg": "dark",
-            "chg": 3.09,
-            "price": 212.66,
+            "chg": 2.16,
+            "price": 210.74,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           },
@@ -60,8 +60,8 @@
             "status": "live",
             "logo": "data/earnings/logos/NTAP.png",
             "logoBg": "dark",
-            "chg": -7.09,
-            "price": 166.99,
+            "chg": -7.47,
+            "price": 166.31,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           },
@@ -82,8 +82,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/TCOM.png",
-            "chg": 1.05,
-            "price": 41.74,
+            "chg": 0.87,
+            "price": 41.67,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           },
@@ -93,8 +93,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/MDB.png",
-            "chg": -16.65,
-            "price": 280.05,
+            "chg": -17.18,
+            "price": 278.27,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           }
@@ -206,16 +206,16 @@
       "logo": "data/earnings/logos/BMO.png"
     },
     {
-      "ticker": "SNOW",
-      "name": "Snowflake, Inc.",
-      "when": "after",
-      "logo": "data/earnings/logos/SNOW.png"
-    },
-    {
       "ticker": "BNS",
       "name": "Bank of Nova Scotia",
       "when": "before",
       "logo": "data/earnings/logos/BNS.png"
+    },
+    {
+      "ticker": "SNOW",
+      "name": "Snowflake, Inc.",
+      "when": "after",
+      "logo": "data/earnings/logos/SNOW.png"
     },
     {
       "ticker": "FIVE",
@@ -413,16 +413,16 @@
           "logo": "data/earnings/logos/BMO.png"
         },
         {
-          "ticker": "SNOW",
-          "name": "Snowflake, Inc.",
-          "when": "after",
-          "logo": "data/earnings/logos/SNOW.png"
-        },
-        {
           "ticker": "BNS",
           "name": "Bank of Nova Scotia",
           "when": "before",
           "logo": "data/earnings/logos/BNS.png"
+        },
+        {
+          "ticker": "SNOW",
+          "name": "Snowflake, Inc.",
+          "when": "after",
+          "logo": "data/earnings/logos/SNOW.png"
         },
         {
           "ticker": "FIVE",
@@ -569,8 +569,8 @@
   "window": {
     "CRM": "2026-12-02",
     "BMO": "2026-12-02",
-    "SNOW": "2026-12-02",
     "BNS": "2026-12-02",
+    "SNOW": "2026-12-02",
     "FIVE": "2026-12-02",
     "NTSK": "2026-12-02",
     "DCI": "2026-12-02",
@@ -639,7 +639,7 @@
     "PLAB": "2026-12-09"
   },
   "_meta": {
-    "updatedAt": "02/12/2026 21:16",
+    "updatedAt": "02/12/2026 21:31",
     "source": "tradingview"
   }
 }

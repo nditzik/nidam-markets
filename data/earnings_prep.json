@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "updatedAt": "02/12/2026 21:16",
+  "updatedAt": "02/12/2026 21:31",
   "aheadDays": 14,
   "ver": 3,
   "source": "TradingView (מועדים) · Yahoo Finance (אנליסטים, אופציות, נרות)"
@@ -484,14 +484,14 @@
    "analystsAt": "2026-12-02T13:46+00:00",
    "yahooDate": "2026-12-08",
    "options": {
-    "asOf": "02/12 21:16",
-    "price": 104.345,
+    "asOf": "02/12 21:31",
+    "price": 104.52,
     "exp": "2026-12-11",
-    "strike": 104.0,
-    "pct": 10.83,
-    "earn": 9.49,
+    "strike": 105.0,
+    "pct": 10.76,
+    "earn": 9.33,
     "preExp": "2026-12-04",
-    "prePct": 3.01
+    "prePct": 3.09
    },
    "avgMove": 9.8,
    "hasNote": true
@@ -973,14 +973,14 @@
    "analystsAt": "2026-12-02T18:16+00:00",
    "yahooDate": "2026-12-09",
    "options": {
-    "asOf": "02/12 21:16",
-    "price": 343.085,
+    "asOf": "02/12 21:31",
+    "price": 342.82,
     "exp": "2026-12-11",
     "strike": 345.0,
-    "pct": 10.03,
-    "earn": 7.5,
+    "pct": 10.02,
+    "earn": 7.54,
     "preExp": "2026-12-07",
-    "prePct": 4.71
+    "prePct": 4.67
    },
    "avgMove": 7.9,
    "hasNote": true
@@ -1462,14 +1462,14 @@
    "analystsAt": "2026-12-02T17:31+00:00",
    "yahooDate": "2026-12-14",
    "options": {
-    "asOf": "02/12 21:16",
-    "price": 108.065,
+    "asOf": "02/12 21:31",
+    "price": 107.845,
     "exp": "2026-12-18",
     "strike": 108.0,
-    "pct": 15.66,
-    "earn": 11.59,
+    "pct": 15.86,
+    "earn": 11.79,
     "preExp": "2026-12-11",
-    "prePct": 8.4
+    "prePct": 8.46
    },
    "avgMove": 7.6,
    "hasNote": false
@@ -1951,20 +1951,25 @@
    "analystsAt": "2026-12-02T17:02+00:00",
    "yahooDate": "2026-12-15",
    "options": {
-    "asOf": "02/12 21:16",
-    "price": 79.31,
+    "asOf": "02/12 21:31",
+    "price": 79.4,
     "exp": "2026-12-18",
     "strike": 80.0,
-    "pct": 8.7,
-    "earn": 4.95,
+    "pct": 8.69,
+    "earn": 5.12,
     "preExp": "2026-12-11",
-    "prePct": 5.71
+    "prePct": 5.6
    },
    "avgMove": 3.8,
    "hasNote": false
   }
  ],
  "later": [
+  {
+   "sym": "ACN",
+   "date": "2026-12-17",
+   "when": "before"
+  },
   {
    "sym": "NKE",
    "date": "2026-12-17",
@@ -1974,11 +1979,6 @@
    "sym": "MU",
    "date": "2026-12-17",
    "when": "after"
-  },
-  {
-   "sym": "ACN",
-   "date": "2026-12-17",
-   "when": "before"
   },
   {
    "sym": "JPM",
@@ -1991,12 +1991,12 @@
    "when": null
   },
   {
-   "sym": "NFLX",
+   "sym": "MSFT",
    "date": "2027-01-26",
    "when": null
   },
   {
-   "sym": "MSFT",
+   "sym": "NFLX",
    "date": "2027-01-26",
    "when": null
   },
@@ -2021,7 +2021,7 @@
    "when": "before"
   },
   {
-   "sym": "GOOGL",
+   "sym": "AMD",
    "date": "2027-02-02",
    "when": null
   }
