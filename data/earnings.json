@@ -61,18 +61,18 @@
             "logo": "data/earnings/logos/CPRT.png"
           },
           {
+            "ticker": "TCOM",
+            "name": "Trip.com Group Ltd. Sponsored ADR",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/TCOM.png"
+          },
+          {
             "ticker": "MDB",
             "name": "MongoDB, Inc. Class A",
             "when": "after",
             "status": "pending",
             "logo": "data/earnings/logos/MDB.png"
-          },
-          {
-            "ticker": "CRDO",
-            "name": "Credo Technology Group Holding Ltd.",
-            "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/CRDO.png"
           }
         ]
       },
@@ -286,7 +286,7 @@
       "date": "2026-12-01",
       "dow": "שלישי",
       "label": "1.12",
-      "total": 13,
+      "total": 14,
       "companies": [
         {
           "ticker": "MRVL",
@@ -314,6 +314,12 @@
           "name": "Copart, Inc.",
           "when": "before",
           "logo": "data/earnings/logos/CPRT.png"
+        },
+        {
+          "ticker": "TCOM",
+          "name": "Trip.com Group Ltd. Sponsored ADR",
+          "when": "after",
+          "logo": "data/earnings/logos/TCOM.png"
         },
         {
           "ticker": "MDB",
@@ -357,12 +363,6 @@
           "name": "Asana, Inc. Class A",
           "when": "after",
           "logo": "data/earnings/logos/ASAN.png"
-        },
-        {
-          "ticker": "NCNO",
-          "name": "nCino Inc",
-          "when": "after",
-          "logo": "data/earnings/logos/NCNO.png"
         }
       ]
     },
@@ -611,7 +611,7 @@
     "PLAB": "2026-12-09"
   },
   "_meta": {
-    "updatedAt": "02/12/2026 03:01",
+    "updatedAt": "02/12/2026 03:16",
     "source": "tradingview"
   }
 }
