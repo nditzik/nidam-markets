@@ -5,22 +5,22 @@
     {
       "ticker": "CRM",
       "name": "Salesforce, Inc.",
-      "capB": 159.0
+      "capB": 159.2
     },
     {
       "ticker": "BMO",
       "name": "Bank of Montreal",
-      "capB": 111.6
+      "capB": 111.4
     },
     {
       "ticker": "SNOW",
       "name": "Snowflake, Inc.",
-      "capB": 104.5
+      "capB": 103.6
     },
     {
       "ticker": "BNS",
       "name": "Bank of Nova Scotia",
-      "capB": 103.2
+      "capB": 103.3
     }
   ],
   "reactions": {
@@ -36,8 +36,8 @@
             "status": "live",
             "logo": "data/earnings/logos/MRVL.png",
             "logoBg": "dark",
-            "chg": -3.12,
-            "price": 148.88,
+            "chg": -2.23,
+            "price": 150.24,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           },
@@ -48,8 +48,8 @@
             "status": "live",
             "logo": "data/earnings/logos/OKTA.png",
             "logoBg": "dark",
-            "chg": -0.04,
-            "price": 206.19,
+            "chg": -0.02,
+            "price": 206.24,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           },
@@ -60,8 +60,8 @@
             "status": "live",
             "logo": "data/earnings/logos/NTAP.png",
             "logoBg": "dark",
-            "chg": -5.72,
-            "price": 169.45,
+            "chg": -6.59,
+            "price": 167.9,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           },
@@ -82,8 +82,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/TCOM.png",
-            "chg": -0.46,
-            "price": 41.12,
+            "chg": 0.06,
+            "price": 41.33,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           },
@@ -93,8 +93,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/MDB.png",
-            "chg": -15.93,
-            "price": 282.49,
+            "chg": -15.54,
+            "price": 283.78,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           }
@@ -374,17 +374,17 @@
           "logo": "data/earnings/logos/HQY.png"
         },
         {
+          "ticker": "BOX",
+          "name": "Box, Inc. Class A",
+          "when": "after",
+          "logo": "data/earnings/logos/BOX.png"
+        },
+        {
           "ticker": "NIO",
           "name": "NIO Inc. Sponsored ADR Class A",
           "when": "before",
           "logo": "data/earnings/logos/NIO.png",
           "logoBg": "dark"
-        },
-        {
-          "ticker": "BOX",
-          "name": "Box, Inc. Class A",
-          "when": "after",
-          "logo": "data/earnings/logos/BOX.png"
         },
         {
           "ticker": "NCNO",
@@ -539,16 +539,16 @@
           "logoBg": "dark"
         },
         {
-          "ticker": "BF.A",
-          "name": "Brown-Forman Corporation Class A",
-          "when": "before",
-          "logo": "data/earnings/logos/BF.A.png"
-        },
-        {
           "ticker": "BF.B",
           "name": "Brown-Forman Corporation Class B",
           "when": "before",
           "logo": "data/earnings/logos/BF.B.png"
+        },
+        {
+          "ticker": "BF.A",
+          "name": "Brown-Forman Corporation Class A",
+          "when": "before",
+          "logo": "data/earnings/logos/BF.A.png"
         },
         {
           "ticker": "GWRE",
@@ -594,8 +594,8 @@
     "ULTA": "2026-12-03",
     "IOT": "2026-12-03",
     "DOCU": "2026-12-03",
-    "BF.A": "2026-12-03",
     "BF.B": "2026-12-03",
+    "BF.A": "2026-12-03",
     "GWRE": "2026-12-03",
     "HRL": "2026-12-03",
     "COO": "2026-12-03",
@@ -608,8 +608,8 @@
     "AGX": "2026-12-03",
     "PVH": "2026-12-03",
     "FIZZ": "2026-12-03",
-    "RH": "2026-12-03",
     "IDT": "2026-12-03",
+    "RH": "2026-12-03",
     "PD": "2026-12-03",
     "REX": "2026-12-03",
     "TOL": "2026-12-07",
@@ -639,7 +639,7 @@
     "PLAB": "2026-12-09"
   },
   "_meta": {
-    "updatedAt": "02/12/2026 17:31",
+    "updatedAt": "02/12/2026 17:46",
     "source": "tradingview"
   }
 }
