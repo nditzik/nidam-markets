@@ -29,6 +29,7 @@
 | `kindLabel`, `sym` | "חברה" / "מאקרו"; טיקר (רשות) — מוצגים כתג הראשון |
 | `tags[]` | תגים נוספים בכותרת, למשל "חלק מהטענות לא הוכחו". התג "מידע בלבד, לא המלצה" קבוע בקוד |
 | `title`, `dek` | כותרת + שתי שורות |
+| `image` | רשות (np232): `{src, alt, credit, pos, source}` — `src` ב-`assets/magazine/<id>.jpg`; `credit` מוצג מתחת לתמונה; `pos` = object-position. **רק נחלת הכלל / רישיון חופשי, עם קרדיט**; לא סוכנויות ידיעות, לא AI |
 | `collectedBy` | "איסוף: גרוק, ממקורות פומביים · עריכה: The Daily Edge" |
 | `numbers[4]` | `{v, label, sub, dir}` — `dir` "up"/"down" צובע; `v` עם סימן ומינוס אמיתי (−) |
 | `live[]` | `{sym, label}` — מחיר חי מ-Yahoo דרך ה-Worker, בדף הכתבה |

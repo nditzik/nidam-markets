@@ -3048,3 +3048,17 @@ b.ta-mid, :root:not([data-theme="light"]) b.ta-mid { color: var(--text-soft); }
   .sn-fh.chg, .sn-fr.chg { grid-template-columns: 92px minmax(0, 1fr) 46px 60px; }
   .sn-rr .c > .num { width: 48px; } .sn-sl { font-size: 10px; } .sn-story { font-size: 15px; }
 }
+
+/* np232 (2.12.2026) — תמונה בכתבת המגזין: בצד הפס במחשב, מעליו בטלפון; קרדיט מתחת. */
+.mg-hero-tx { display: flex; flex-direction: column; gap: 12px; min-width: 0; flex: 1; }
+.mg-hero.has-pic { flex-direction: row; align-items: stretch; gap: 20px; }
+.mg-pic { margin: 0; flex: none; width: 240px; display: flex; flex-direction: column; gap: 6px; order: 2; }
+.mg-pic img { display: block; width: 100%; flex: 1; min-height: 220px; max-height: 320px; object-fit: cover; object-position: 50% 20%; border-radius: 4px; background: color-mix(in srgb, var(--ink-text) 12%, var(--ink)); }
+.mg-pic figcaption { font-size: 12px; line-height: 1.4; color: color-mix(in srgb, var(--ink-text) 65%, var(--ink)); }
+.mg-teaser .mg-pic { width: 190px; }
+.mg-mini-pic { flex: none; width: 44px; height: 44px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; }
+@media (max-width: 700px) {
+  .mg-hero.has-pic { flex-direction: column; gap: 12px; }
+  .mg-pic, .mg-teaser .mg-pic { width: 100%; order: 0; }
+  .mg-pic img { min-height: 0; height: 200px; max-height: 200px; flex: none; }
+}

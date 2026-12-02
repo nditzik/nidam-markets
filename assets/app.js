@@ -462,7 +462,12 @@
     meta.push(magMin(a) + " דקות קריאה");
     if (n) meta.push(n + " מקורות");
     var go = "__goTab('magazine');return false";
-    return '<div class="mg-hero">' +
+    /* np232 (2.12.2026, איציק: "להוסיף תמונה לכתבה, גם בבית וגם בכתבה"): image {src, alt, credit, pos} בקובץ הגיליון —
+       תמונה בצד הפס (מעליו בטלפון) עם שורת קרדיט. רק תמונה ברישיון חופשי / נחלת הכלל, עם קרדיט. */
+    var im = a.image && a.image.src ? a.image : null;
+    var pic = im ? '<figure class="mg-pic"><img src="' + esc(im.src) + '" alt="' + esc(im.alt || "") + '" loading="lazy"' +
+      (im.pos ? ' style="object-position:' + esc(im.pos) + '"' : "") + ">" + (im.credit ? "<figcaption>" + magTx(im.credit) + "</figcaption>" : "") + "</figure>" : "";
+    return '<div class="mg-hero' + (im ? " has-pic" : "") + '">' + pic + '<div class="mg-hero-tx">' +
       '<div class="mg-tags">' + (!full && magIsNew(a) ? '<span class="mg-tag mg-new">גיליון חדש</span>' : "") + '<span class="mg-tag fill">' + esc(a.kindLabel || "כתבה") + (a.sym ? ' · <span class="num" dir="ltr">' + esc(a.sym) + "</span>" : "") + "</span>" +
         '<span class="mg-tag">מידע בלבד, לא המלצה</span>' + (a.tags || []).map(function (t) { return '<span class="mg-tag">' + esc(t) + "</span>"; }).join("") + "</div>" +
       (full ? '<h2 class="mg-h">' + esc(a.title) + "</h2>" : '<h3 class="mg-h">' + esc(a.title) + "</h3>") +
@@ -470,7 +475,7 @@
       '<div class="mg-meta">' + meta.join(" · ") + "</div>" +
       (full ? (a.collectedBy ? '<div class="mg-meta">' + esc(a.collectedBy) + "</div>" : "")
             : '<a class="mg-btn" href="#magazine" onclick="' + go + '">לקריאת הכתבה המלאה</a>') +
-      "</div>";
+      "</div></div>";
   }
   function renderHomeMag() {
     var el = document.getElementById("home-mag");
@@ -482,7 +487,7 @@
     if (!magIsNew(a)) {
       el.innerHTML = panHd("מגזין סוף השבוע", '<span class="mute">גיליון ' + esc(a.no) + " · " + magDate(a.date, false) + "</span>",
           '<a class="go" href="#magazine" onclick="' + go + '">' + ((MAG.issues || []).length > 1 ? "כל הגיליונות" : "הכתבה המלאה") + "</a>") +
-        '<a class="pb mg-mini" href="#magazine" onclick="' + go + '"><span class="mg-tag fill">' + esc(a.kindLabel || "כתבה") + (a.sym ? ' · <span class="num" dir="ltr">' + esc(a.sym) + "</span>" : "") + "</span>" +
+        '<a class="pb mg-mini" href="#magazine" onclick="' + go + '">' + (a.image && a.image.src ? '<img class="mg-mini-pic" src="' + esc(a.image.src) + '" alt="" loading="lazy">' : "") + '<span class="mg-tag fill">' + esc(a.kindLabel || "כתבה") + (a.sym ? ' · <span class="num" dir="ltr">' + esc(a.sym) + "</span>" : "") + "</span>" +
         '<b class="mg-mini-t">' + esc(a.title) + '</b><span class="mg-mini-go">לקריאה</span></a>';
       return;
     }
@@ -1023,7 +1028,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np231";
+  var TA_VER = "np232";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
