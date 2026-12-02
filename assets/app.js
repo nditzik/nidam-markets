@@ -1028,7 +1028,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np232";
+  var TA_VER = "np233";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
@@ -5589,7 +5589,7 @@
           bdTile("R היסטורי חיובי", '<span class="num">' + posR + '</span><small> מתוך ' + cs.length + "</small>", "בדיקה לאחור של התבנית, שנתיים") +
         "</div></div></section>" +
       '<section class="pan"' + bdSpan(12) + ">" +
-        panHd("הרשימה", '<span class="mute">לפי הדירוג המשולב של הסריקה · מחיר הייחוס = סגירת יום הסריקה · מקור הרשימה: סורקי Barchart</span>') +
+        panHd("הרשימה", '<span class="mute">לפי הדירוג המשולב של הסריקה · מחיר הייחוס = סגירת יום הסריקה · מקור הרשימה: סורקי Barchart</span>', '<a class="go" href="#" id="cand-csv" role="button" title="הורדת הרשימה כקובץ CSV (נפתח באקסל)">ייצוא CSV</a>') +
         '<div class="tbl"><table class="bd-tbl"><caption class="sr-only">תוצאות סריקת התיקון</caption><thead><tr>' +
         '<th scope="col">#</th><th scope="col">מניה</th><th scope="col" title="הממוצע הנע שאליו המניה תיקנה">תבנית</th>' +
         '<th scope="col">מחיר ייחוס</th><th scope="col" title="מרחק המחיר מהממוצע, ביחידות של תנודה יומית ממוצעת (ATR)">מתיחות (ATR)</th>' +
@@ -5598,6 +5598,20 @@
       '<section class="pan"' + bdSpan(12) + '><details class="bd-exp"><summary>איך זה עובד</summary>' + tabIntro("candidates") +
         '<p class="stamp" style="margin:0 14px 12px">' + (cloud ? "הסריקה רצה בענן אוטומטית אחרי שקובצי המומנטום מתעדכנים · " : "") + "R היסטורי = בדיקה לאחור של אותה תבנית על המניה בשנתיים האחרונות, ביחידות של תנודתיות (R), בלי עמלות ומיסים. " + PAST_DISC + " · מקור: רשימת המניות ההתחלתית מסורקי Barchart, נרות מ-Yahoo Finance, הסריקה של האתר · לחיצה על טיקר פותחת את הניתוח הטכני</p></details></section>" +
       "</div>";
+    // np233 (2.12.2026, איציק: "כפתור לייצא הרשימה ל-CSV"): אותן עמודות כמו בטבלה, BOM כדי שאקסל יזהה UTF-8
+    var csvBtn = el.querySelector("#cand-csv");
+    if (csvBtn) csvBtn.addEventListener("click", function (ev) {
+      ev.preventDefault();
+      var lines = ["Rank,Symbol,Setup,Ref Price,Ext (ATR),RVOL,Hist R"].concat(cs.map(function (c) {
+        return [c.rank, c.symbol, '"' + String(c.setup || "").replace(/"/g, '""') + '"', c.entry, c.ext_atr, c.rvol, c.hist_r]
+          .map(function (v) { return v == null ? "" : v; }).join(",");
+      }));
+      var url = URL.createObjectURL(new Blob(["\ufeff" + lines.join("\r\n") + "\r\n"], { type: "text/csv;charset=utf-8" }));
+      var a = document.createElement("a");
+      a.href = url; a.download = "correction-scan-" + (tdy || d.date || "list") + ".csv";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+    });
   }
 
   // np144 (24.10.2026, איציק: "הפרדה בין הדיווחים ברבעון הקודם לרבעון הנוכחי"): עונת הדוחות של כל ניתוח
