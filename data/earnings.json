@@ -60,12 +60,8 @@
             "ticker": "BMO",
             "name": "Bank of Montreal",
             "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/BMO.png",
-            "chg": 4.13,
-            "price": 162.81,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
+            "status": "pending",
+            "logo": "data/earnings/logos/BMO.png"
           },
           {
             "ticker": "SNOW",
@@ -78,17 +74,13 @@
             "ticker": "BNS",
             "name": "Bank of Nova Scotia",
             "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/BNS.png",
-            "chg": -0.06,
-            "price": 84.16,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
+            "status": "pending",
+            "logo": "data/earnings/logos/BNS.png"
           },
           {
             "ticker": "NTSK",
             "name": "Netskope, Inc. Class A",
-            "when": "after",
+            "when": "before",
             "status": "pending",
             "logo": "data/earnings/logos/NTSK.png"
           },
@@ -109,37 +101,25 @@
             "ticker": "MRVL",
             "name": "Marvell Technology, Inc.",
             "when": "after",
-            "status": "final",
+            "status": "pending",
             "logo": "data/earnings/logos/MRVL.png",
-            "logoBg": "dark",
-            "chg": 0.16,
-            "price": 153.92,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
+            "logoBg": "dark"
           },
           {
             "ticker": "OKTA",
             "name": "Okta, Inc. Class A",
             "when": "after",
-            "status": "final",
+            "status": "pending",
             "logo": "data/earnings/logos/OKTA.png",
-            "logoBg": "dark",
-            "chg": 1.97,
-            "price": 210.34,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
+            "logoBg": "dark"
           },
           {
             "ticker": "NTAP",
             "name": "NetApp, Inc.",
             "when": "after",
-            "status": "final",
+            "status": "pending",
             "logo": "data/earnings/logos/NTAP.png",
-            "logoBg": "dark",
-            "chg": -6.78,
-            "price": 167.55,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
+            "logoBg": "dark"
           },
           {
             "ticker": "CPRT",
@@ -156,23 +136,15 @@
             "ticker": "TCOM",
             "name": "Trip.com Group Ltd. Sponsored ADR",
             "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/TCOM.png",
-            "chg": 0.73,
-            "price": 41.61,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
+            "status": "pending",
+            "logo": "data/earnings/logos/TCOM.png"
           },
           {
             "ticker": "MDB",
             "name": "MongoDB, Inc. Class A",
             "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/MDB.png",
-            "chg": -19.38,
-            "price": 270.88,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
+            "status": "pending",
+            "logo": "data/earnings/logos/MDB.png"
           }
         ]
       },
@@ -401,7 +373,7 @@
       "date": "2026-12-02",
       "dow": "רביעי",
       "label": "2.12",
-      "total": 15,
+      "total": 14,
       "companies": [
         {
           "ticker": "CRM",
@@ -430,7 +402,7 @@
         {
           "ticker": "NTSK",
           "name": "Netskope, Inc. Class A",
-          "when": "after",
+          "when": "before",
           "logo": "data/earnings/logos/NTSK.png"
         },
         {
@@ -444,12 +416,6 @@
           "name": "Donaldson Company, Inc.",
           "when": "before",
           "logo": "data/earnings/logos/DCI.png"
-        },
-        {
-          "ticker": "DSGX",
-          "name": "Descartes Systems Group Inc.",
-          "when": "after",
-          "logo": "data/earnings/logos/DSGX.png"
         },
         {
           "ticker": "M",
@@ -474,6 +440,13 @@
           "name": "Blue Bird Corporation",
           "when": "after",
           "logo": "data/earnings/logos/BLBD.png"
+        },
+        {
+          "ticker": "AI",
+          "name": "C3.ai, Inc. Class A",
+          "when": "after",
+          "logo": "data/earnings/logos/AI.png",
+          "logoBg": "dark"
         }
       ]
     },
@@ -631,7 +604,7 @@
     "VZLA": "2026-12-10"
   },
   "_meta": {
-    "updatedAt": "03/12/2026 02:46",
+    "updatedAt": "03/12/2026 03:01",
     "source": "tradingview"
   }
 }
