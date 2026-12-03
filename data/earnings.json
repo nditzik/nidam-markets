@@ -5,17 +5,17 @@
     {
       "ticker": "RY",
       "name": "Royal Bank of Canada",
-      "capB": 257.3
+      "capB": 257.2
     },
     {
       "ticker": "TD",
       "name": "Toronto-Dominion Bank",
-      "capB": 190.2
+      "capB": 190.0
     },
     {
       "ticker": "CM",
       "name": "Canadian Imperial Bank of Commerce",
-      "capB": 98.7
+      "capB": 99.0
     },
     {
       "ticker": "VEEV",
@@ -25,7 +25,7 @@
     {
       "ticker": "KR",
       "name": "Kroger Co.",
-      "capB": 40.0
+      "capB": 40.2
     },
     {
       "ticker": "DG",
@@ -40,7 +40,7 @@
     {
       "ticker": "IOT",
       "name": "Samsara, Inc. Class A",
-      "capB": 24.6
+      "capB": 24.5
     }
   ],
   "reactions": {
@@ -55,8 +55,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/CRM.png",
-            "chg": -5.88,
-            "price": 181.06,
+            "chg": -5.59,
+            "price": 181.62,
             "reactDate": "2026-12-03",
             "baseDate": "2026-12-02"
           },
@@ -88,8 +88,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/SNOW.png",
-            "chg": -4.03,
-            "price": 286.72,
+            "chg": -3.41,
+            "price": 288.55,
             "reactDate": "2026-12-03",
             "baseDate": "2026-12-02"
           },
@@ -99,8 +99,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/NTSK.png",
-            "chg": 27.66,
-            "price": 36.15,
+            "chg": 29.36,
+            "price": 36.63,
             "reactDate": "2026-12-03",
             "baseDate": "2026-12-02"
           },
@@ -110,8 +110,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/FIVE.png",
-            "chg": 5.4,
-            "price": 218.46,
+            "chg": 4.41,
+            "price": 216.4,
             "reactDate": "2026-12-03",
             "baseDate": "2026-12-02"
           }
@@ -180,13 +180,13 @@
             "baseDate": "2026-11-30"
           },
           {
-            "ticker": "MDB",
-            "name": "MongoDB, Inc. Class A",
+            "ticker": "CRDO",
+            "name": "Credo Technology Group Holding Ltd.",
             "when": "after",
             "status": "final",
-            "logo": "data/earnings/logos/MDB.png",
-            "chg": -19.38,
-            "price": 270.88,
+            "logo": "data/earnings/logos/CRDO.png",
+            "chg": -3.42,
+            "price": 113.02,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           }
@@ -369,16 +369,16 @@
           "logo": "data/earnings/logos/CPRT.png"
         },
         {
-          "ticker": "MDB",
-          "name": "MongoDB, Inc. Class A",
-          "when": "after",
-          "logo": "data/earnings/logos/MDB.png"
-        },
-        {
           "ticker": "CRDO",
           "name": "Credo Technology Group Holding Ltd.",
           "when": "after",
           "logo": "data/earnings/logos/CRDO.png"
+        },
+        {
+          "ticker": "MDB",
+          "name": "MongoDB, Inc. Class A",
+          "when": "after",
+          "logo": "data/earnings/logos/MDB.png"
         },
         {
           "ticker": "GTLB",
@@ -646,7 +646,7 @@
     "VZLA": "2026-12-10"
   },
   "_meta": {
-    "updatedAt": "03/12/2026 22:16",
+    "updatedAt": "03/12/2026 22:31",
     "source": "tradingview"
   }
 }
