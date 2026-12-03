@@ -5,12 +5,12 @@
     {
       "ticker": "RY",
       "name": "Royal Bank of Canada",
-      "capB": 257.5
+      "capB": 257.3
     },
     {
       "ticker": "TD",
       "name": "Toronto-Dominion Bank",
-      "capB": 190.5
+      "capB": 190.2
     },
     {
       "ticker": "CM",
@@ -20,7 +20,7 @@
     {
       "ticker": "VEEV",
       "name": "Veeva Systems Inc. Class A",
-      "capB": 43.6
+      "capB": 43.3
     },
     {
       "ticker": "KR",
@@ -40,7 +40,7 @@
     {
       "ticker": "IOT",
       "name": "Samsara, Inc. Class A",
-      "capB": 24.7
+      "capB": 24.6
     }
   ],
   "reactions": {
@@ -55,8 +55,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/CRM.png",
-            "chg": -5.77,
-            "price": 181.26,
+            "chg": -5.88,
+            "price": 181.06,
             "reactDate": "2026-12-03",
             "baseDate": "2026-12-02"
           },
@@ -88,8 +88,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/SNOW.png",
-            "chg": -3.48,
-            "price": 288.34,
+            "chg": -4.03,
+            "price": 286.72,
             "reactDate": "2026-12-03",
             "baseDate": "2026-12-02"
           },
@@ -99,8 +99,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/NTSK.png",
-            "chg": 28.85,
-            "price": 36.49,
+            "chg": 27.66,
+            "price": 36.15,
             "reactDate": "2026-12-03",
             "baseDate": "2026-12-02"
           },
@@ -180,13 +180,13 @@
             "baseDate": "2026-11-30"
           },
           {
-            "ticker": "CRDO",
-            "name": "Credo Technology Group Holding Ltd.",
+            "ticker": "MDB",
+            "name": "MongoDB, Inc. Class A",
             "when": "after",
             "status": "final",
-            "logo": "data/earnings/logos/CRDO.png",
-            "chg": -3.42,
-            "price": 113.02,
+            "logo": "data/earnings/logos/MDB.png",
+            "chg": -19.38,
+            "price": 270.88,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           }
@@ -369,16 +369,16 @@
           "logo": "data/earnings/logos/CPRT.png"
         },
         {
-          "ticker": "CRDO",
-          "name": "Credo Technology Group Holding Ltd.",
-          "when": "after",
-          "logo": "data/earnings/logos/CRDO.png"
-        },
-        {
           "ticker": "MDB",
           "name": "MongoDB, Inc. Class A",
           "when": "after",
           "logo": "data/earnings/logos/MDB.png"
+        },
+        {
+          "ticker": "CRDO",
+          "name": "Credo Technology Group Holding Ltd.",
+          "when": "after",
+          "logo": "data/earnings/logos/CRDO.png"
         },
         {
           "ticker": "GTLB",
@@ -646,7 +646,7 @@
     "VZLA": "2026-12-10"
   },
   "_meta": {
-    "updatedAt": "03/12/2026 22:01",
+    "updatedAt": "03/12/2026 22:16",
     "source": "tradingview"
   }
 }
