@@ -5,12 +5,12 @@
     {
       "ticker": "RY",
       "name": "Royal Bank of Canada",
-      "capB": 260.1
+      "capB": 260.0
     },
     {
       "ticker": "TD",
       "name": "Toronto-Dominion Bank",
-      "capB": 190.2
+      "capB": 190.0
     },
     {
       "ticker": "CM",
@@ -20,7 +20,7 @@
     {
       "ticker": "VEEV",
       "name": "Veeva Systems Inc. Class A",
-      "capB": 43.4
+      "capB": 43.3
     },
     {
       "ticker": "KR",
@@ -30,17 +30,17 @@
     {
       "ticker": "DG",
       "name": "Dollar General Corporation",
-      "capB": 29.3
+      "capB": 29.6
     },
     {
       "ticker": "ULTA",
       "name": "Ulta Beauty Inc.",
-      "capB": 27.3
+      "capB": 27.2
     },
     {
       "ticker": "IOT",
       "name": "Samsara, Inc. Class A",
-      "capB": 24.4
+      "capB": 24.5
     }
   ],
   "reactions": {
@@ -55,8 +55,8 @@
             "when": "after",
             "status": "final",
             "logo": "data/earnings/logos/CRM.png",
-            "chg": -4.8,
-            "price": 183.14,
+            "chg": -4.93,
+            "price": 182.88,
             "reactDate": "2026-12-03",
             "baseDate": "2026-12-02"
           },
@@ -86,10 +86,10 @@
             "ticker": "SNOW",
             "name": "Snowflake, Inc.",
             "when": "after",
-            "status": "live",
+            "status": "final",
             "logo": "data/earnings/logos/SNOW.png",
-            "chg": -5.06,
-            "price": 283.64,
+            "chg": -5.07,
+            "price": 283.61,
             "reactDate": "2026-12-03",
             "baseDate": "2026-12-02"
           },
@@ -282,16 +282,16 @@
       "logoBg": "dark"
     },
     {
-      "ticker": "BF.B",
-      "name": "Brown-Forman Corporation Class B",
-      "when": "before",
-      "logo": "data/earnings/logos/BF.B.png"
-    },
-    {
       "ticker": "BF.A",
       "name": "Brown-Forman Corporation Class A",
       "when": "before",
       "logo": "data/earnings/logos/BF.A.png"
+    },
+    {
+      "ticker": "BF.B",
+      "name": "Brown-Forman Corporation Class B",
+      "when": "before",
+      "logo": "data/earnings/logos/BF.B.png"
     },
     {
       "ticker": "GWRE",
@@ -558,16 +558,16 @@
           "logoBg": "dark"
         },
         {
-          "ticker": "BF.B",
-          "name": "Brown-Forman Corporation Class B",
-          "when": "before",
-          "logo": "data/earnings/logos/BF.B.png"
-        },
-        {
           "ticker": "BF.A",
           "name": "Brown-Forman Corporation Class A",
           "when": "before",
           "logo": "data/earnings/logos/BF.A.png"
+        },
+        {
+          "ticker": "BF.B",
+          "name": "Brown-Forman Corporation Class B",
+          "when": "before",
+          "logo": "data/earnings/logos/BF.B.png"
         },
         {
           "ticker": "GWRE",
@@ -595,8 +595,8 @@
     "ULTA": "2026-12-03",
     "IOT": "2026-12-03",
     "DOCU": "2026-12-03",
-    "BF.B": "2026-12-03",
     "BF.A": "2026-12-03",
+    "BF.B": "2026-12-03",
     "GWRE": "2026-12-03",
     "COO": "2026-12-03",
     "HRL": "2026-12-03",
@@ -620,8 +620,8 @@
     "SAIL": "2026-12-08",
     "LULU": "2026-12-08",
     "CNM": "2026-12-08",
-    "AVAV": "2026-12-08",
     "OLLI": "2026-12-08",
+    "AVAV": "2026-12-08",
     "BRZE": "2026-12-08",
     "ASO": "2026-12-08",
     "KFY": "2026-12-08",
@@ -646,7 +646,7 @@
     "VZLA": "2026-12-10"
   },
   "_meta": {
-    "updatedAt": "03/12/2026 23:01",
+    "updatedAt": "03/12/2026 23:16",
     "source": "tradingview"
   }
 }
