@@ -1,16 +1,22 @@
 {
-  "generatedAt": "03/12/2026 05:17",
+  "generatedAt": "03/12/2026 05:33",
   "today": [
     {
       "label": "מדדים",
       "tab": "indices",
-      "time": "05:15",
+      "time": "05:30",
       "arrived": true
     },
     {
       "label": "מומנטום",
       "tab": "momentum",
-      "time": "05:15",
+      "time": "05:30",
+      "arrived": true
+    },
+    {
+      "label": "סריקת תיקון",
+      "tab": "candidates",
+      "time": "05:30",
       "arrived": true
     },
     {
@@ -36,28 +42,22 @@
       "tab": "morning",
       "time": "14:15",
       "arrived": false
-    },
-    {
-      "label": "סריקת תיקון",
-      "tab": "candidates",
-      "time": "05:30",
-      "arrived": false
     }
   ],
   "sources": [
     {
       "key": "indices",
       "label": "מדדים",
-      "updatedAt": "03/12/2026 05:15",
-      "ageHours": 0.0,
+      "updatedAt": "03/12/2026 05:30",
+      "ageHours": 0.1,
       "status": "ok",
       "detail": ""
     },
     {
       "key": "momentum",
       "label": "מומנטום",
-      "updatedAt": "03/12/2026 05:15",
-      "ageHours": 0.0,
+      "updatedAt": "03/12/2026 05:30",
+      "ageHours": 0.1,
       "status": "ok",
       "detail": ""
     },
@@ -65,7 +65,7 @@
       "key": "morning",
       "label": "Barchart בוקר",
       "updatedAt": "02/12/2026 06:07",
-      "ageHours": 23.2,
+      "ageHours": 23.4,
       "status": "ok",
       "detail": ""
     },
@@ -73,7 +73,7 @@
       "key": "premkt",
       "label": "Barchart טרום מסחר",
       "updatedAt": "02/12/2026 14:15",
-      "ageHours": 15.0,
+      "ageHours": 15.3,
       "status": "ok",
       "detail": ""
     },
@@ -81,15 +81,15 @@
       "key": "briefing",
       "label": "תדרוך משקיעים",
       "updatedAt": "02/12/2026 15:15",
-      "ageHours": 14.0,
+      "ageHours": 14.3,
       "status": "ok",
       "detail": ""
     },
     {
       "key": "candidates",
       "label": "סריקת תיקון",
-      "updatedAt": "02/12/2026 05:30",
-      "ageHours": 23.8,
+      "updatedAt": "03/12/2026 05:30",
+      "ageHours": 0.1,
       "status": "ok",
       "detail": ""
     },
@@ -97,8 +97,8 @@
       "key": "advice",
       "label": "בדיקת ניסוח",
       "status": "ok",
-      "updatedAt": "03/12/2026 05:17",
-      "detail": "בדיקה אוטומטית של ניסוח (לא בדיקה משפטית) · נבדקו 3300 פריטים ב-03/12/2026 05:17 · בתוכן המוצג כרגע לא נמצאו ניסוחים לבדיקה · בארכיון הציבורי 71 מתוך 144 קבצים כוללים ניסוחי מסחר ישנים (מוצגים בנוסחם המקורי, מסומנים 'נוסח ארכיוני') · לא כולל: חלון הניתוח הטכני (נבנה בדפדפן), תדרוכי הבוקר ו-Barchart (תוכן צד שלישי), הודעות הטלגרם, טקסטים קבועים של האתר"
+      "updatedAt": "03/12/2026 05:33",
+      "detail": "בדיקה אוטומטית של ניסוח (לא בדיקה משפטית) · נבדקו 3305 פריטים ב-03/12/2026 05:33 · בתוכן המוצג כרגע לא נמצאו ניסוחים לבדיקה · בארכיון הציבורי 71 מתוך 144 קבצים כוללים ניסוחי מסחר ישנים (מוצגים בנוסחם המקורי, מסומנים 'נוסח ארכיוני') · לא כולל: חלון הניתוח הטכני (נבנה בדפדפן), תדרוכי הבוקר ו-Barchart (תוכן צד שלישי), הודעות הטלגרם, טקסטים קבועים של האתר"
     }
   ],
   "adviceLint": {
@@ -115,7 +115,7 @@
       }
     },
     "scope": {
-      "checked": 3300,
+      "checked": 3305,
       "archiveFiles": 144,
       "archiveBlocks": 18307,
       "includes": [
