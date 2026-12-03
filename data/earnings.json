@@ -60,8 +60,12 @@
             "ticker": "BMO",
             "name": "Bank of Montreal",
             "when": "before",
-            "status": "pending",
-            "logo": "data/earnings/logos/BMO.png"
+            "status": "final",
+            "logo": "data/earnings/logos/BMO.png",
+            "chg": 4.13,
+            "price": 162.81,
+            "reactDate": "2026-12-02",
+            "baseDate": "2026-12-01"
           },
           {
             "ticker": "SNOW",
@@ -74,8 +78,12 @@
             "ticker": "BNS",
             "name": "Bank of Nova Scotia",
             "when": "before",
-            "status": "pending",
-            "logo": "data/earnings/logos/BNS.png"
+            "status": "final",
+            "logo": "data/earnings/logos/BNS.png",
+            "chg": -0.06,
+            "price": 84.16,
+            "reactDate": "2026-12-02",
+            "baseDate": "2026-12-01"
           },
           {
             "ticker": "NTSK",
@@ -101,25 +109,37 @@
             "ticker": "MRVL",
             "name": "Marvell Technology, Inc.",
             "when": "after",
-            "status": "pending",
+            "status": "final",
             "logo": "data/earnings/logos/MRVL.png",
-            "logoBg": "dark"
+            "logoBg": "dark",
+            "chg": 0.16,
+            "price": 153.92,
+            "reactDate": "2026-12-02",
+            "baseDate": "2026-12-01"
           },
           {
             "ticker": "OKTA",
             "name": "Okta, Inc. Class A",
             "when": "after",
-            "status": "pending",
+            "status": "final",
             "logo": "data/earnings/logos/OKTA.png",
-            "logoBg": "dark"
+            "logoBg": "dark",
+            "chg": 1.97,
+            "price": 210.34,
+            "reactDate": "2026-12-02",
+            "baseDate": "2026-12-01"
           },
           {
             "ticker": "NTAP",
             "name": "NetApp, Inc.",
             "when": "after",
-            "status": "pending",
+            "status": "final",
             "logo": "data/earnings/logos/NTAP.png",
-            "logoBg": "dark"
+            "logoBg": "dark",
+            "chg": -6.78,
+            "price": 167.55,
+            "reactDate": "2026-12-02",
+            "baseDate": "2026-12-01"
           },
           {
             "ticker": "CPRT",
@@ -136,15 +156,23 @@
             "ticker": "TCOM",
             "name": "Trip.com Group Ltd. Sponsored ADR",
             "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/TCOM.png"
+            "status": "final",
+            "logo": "data/earnings/logos/TCOM.png",
+            "chg": 0.73,
+            "price": 41.61,
+            "reactDate": "2026-12-02",
+            "baseDate": "2026-12-01"
           },
           {
             "ticker": "MDB",
             "name": "MongoDB, Inc. Class A",
             "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/MDB.png"
+            "status": "final",
+            "logo": "data/earnings/logos/MDB.png",
+            "chg": -19.38,
+            "price": 270.88,
+            "reactDate": "2026-12-02",
+            "baseDate": "2026-12-01"
           }
         ]
       },
@@ -603,7 +631,7 @@
     "VZLA": "2026-12-10"
   },
   "_meta": {
-    "updatedAt": "03/12/2026 04:31",
+    "updatedAt": "03/12/2026 04:46",
     "source": "tradingview"
   }
 }
