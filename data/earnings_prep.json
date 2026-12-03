@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "updatedAt": "03/12/2026 02:02",
+  "updatedAt": "03/12/2026 02:16",
   "aheadDays": 14,
   "ver": 3,
   "source": "TradingView (מועדים) · Yahoo Finance (אנליסטים, אופציות, נרות)"
@@ -636,11 +636,13 @@
      "ptPrev": 400.0
     }
    ],
+   "yahooDate": "2026-12-09",
+   "analystsAt": "2026-12-03T00:16+00:00",
    "price": {
-    "close": 342.08,
+    "close": 340.36,
     "date": "2026-12-02",
     "high52": 481.57,
-    "ma50": 338.32,
+    "ma50": 338.29,
     "series": [
      [
       "2026-08-11",
@@ -960,17 +962,16 @@
      ],
      [
       "2026-12-02",
-      342.08
+      340.36
      ]
     ],
-    "off52": -29.0,
+    "off52": -29.3,
     "since": {
      "from": "2026-09-02",
-     "chg": -6.9
+     "chg": -7.3,
+     "spy": -3.4
     }
    },
-   "analystsAt": "2026-12-02T18:16+00:00",
-   "yahooDate": "2026-12-09",
    "options": {
     "asOf": "02/12 22:46",
     "price": 342.395,
@@ -1967,11 +1968,6 @@
  ],
  "later": [
   {
-   "sym": "NKE",
-   "date": "2026-12-17",
-   "when": "after"
-  },
-  {
    "sym": "MU",
    "date": "2026-12-17",
    "when": "after"
@@ -1980,6 +1976,11 @@
    "sym": "ACN",
    "date": "2026-12-17",
    "when": "before"
+  },
+  {
+   "sym": "NKE",
+   "date": "2026-12-17",
+   "when": "after"
   },
   {
    "sym": "JPM",
@@ -1992,12 +1993,12 @@
    "when": null
   },
   {
-   "sym": "NFLX",
+   "sym": "MSFT",
    "date": "2027-01-26",
    "when": null
   },
   {
-   "sym": "MSFT",
+   "sym": "NFLX",
    "date": "2027-01-26",
    "when": null
   },
@@ -2017,9 +2018,9 @@
    "when": null
   },
   {
-   "sym": "MRK",
+   "sym": "GOOGL",
    "date": "2027-02-02",
-   "when": "before"
+   "when": null
   },
   {
    "sym": "AMD",
