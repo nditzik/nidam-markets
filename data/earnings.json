@@ -405,7 +405,7 @@
       "date": "2026-12-02",
       "dow": "רביעי",
       "label": "2.12",
-      "total": 18,
+      "total": 14,
       "companies": [
         {
           "ticker": "CRM",
@@ -450,12 +450,6 @@
           "logo": "data/earnings/logos/DCI.png"
         },
         {
-          "ticker": "DSGX",
-          "name": "Descartes Systems Group Inc.",
-          "when": "after",
-          "logo": "data/earnings/logos/DSGX.png"
-        },
-        {
           "ticker": "M",
           "name": "Macy's, Inc.",
           "when": "before",
@@ -474,10 +468,17 @@
           "logo": "data/earnings/logos/AEO.png"
         },
         {
-          "ticker": "XXI",
-          "name": "Twenty One Capital, Inc. Class A",
-          "when": "",
-          "logo": "data/earnings/logos/XXI.png"
+          "ticker": "BLBD",
+          "name": "Blue Bird Corporation",
+          "when": "after",
+          "logo": "data/earnings/logos/BLBD.png"
+        },
+        {
+          "ticker": "AI",
+          "name": "C3.ai, Inc. Class A",
+          "when": "after",
+          "logo": "data/earnings/logos/AI.png",
+          "logoBg": "dark"
         }
       ]
     },
@@ -635,7 +636,7 @@
     "VZLA": "2026-12-10"
   },
   "_meta": {
-    "updatedAt": "03/12/2026 01:46",
+    "updatedAt": "03/12/2026 02:02",
     "source": "tradingview"
   }
 }
