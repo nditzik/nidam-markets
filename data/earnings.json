@@ -80,7 +80,7 @@
           {
             "ticker": "NTSK",
             "name": "Netskope, Inc. Class A",
-            "when": "before",
+            "when": "after",
             "status": "pending",
             "logo": "data/earnings/logos/NTSK.png"
           },
@@ -373,7 +373,7 @@
       "date": "2026-12-02",
       "dow": "רביעי",
       "label": "2.12",
-      "total": 14,
+      "total": 15,
       "companies": [
         {
           "ticker": "CRM",
@@ -402,7 +402,7 @@
         {
           "ticker": "NTSK",
           "name": "Netskope, Inc. Class A",
-          "when": "before",
+          "when": "after",
           "logo": "data/earnings/logos/NTSK.png"
         },
         {
@@ -416,6 +416,12 @@
           "name": "Donaldson Company, Inc.",
           "when": "before",
           "logo": "data/earnings/logos/DCI.png"
+        },
+        {
+          "ticker": "DSGX",
+          "name": "Descartes Systems Group Inc.",
+          "when": "after",
+          "logo": "data/earnings/logos/DSGX.png"
         },
         {
           "ticker": "M",
@@ -440,13 +446,6 @@
           "name": "Blue Bird Corporation",
           "when": "after",
           "logo": "data/earnings/logos/BLBD.png"
-        },
-        {
-          "ticker": "AI",
-          "name": "C3.ai, Inc. Class A",
-          "when": "after",
-          "logo": "data/earnings/logos/AI.png",
-          "logoBg": "dark"
         }
       ]
     },
@@ -604,7 +603,7 @@
     "VZLA": "2026-12-10"
   },
   "_meta": {
-    "updatedAt": "03/12/2026 03:01",
+    "updatedAt": "03/12/2026 03:16",
     "source": "tradingview"
   }
 }
