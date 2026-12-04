@@ -1930,9 +1930,11 @@ main { padding: 16px 0 48px; }
   /* np235 (6.12.2026, איציק: "להוסיף את QQQ באותה שורה"): 4 תאים בטלפון — חוזה S&P · חוזה Nasdaq · SPY · QQQ */
   .bd-quotes { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .bd-q:nth-child(n+5) { display: none; }
-  .bd-q { padding: 6px 5px; }
-  .bd-q .v { font-size: 12.5px; gap: 3px; }
-  .bd-q .c { font-size: 12px; }
+  /* np236 (6.12.2026, איציק: "תעשה סימטרי — הסימבול במרכז, המחיר ומתחתיו האחוז"): כל תא ממורכז, תמיד שלוש שורות */
+  .bd-q { padding: 6px 4px; align-items: center; text-align: center; }
+  .bd-q .l { max-width: 100%; }
+  .bd-q .v { font-size: 13px; gap: 0; flex-direction: column; flex-wrap: nowrap; align-items: center; }
+  .bd-q .c { font-size: 12.5px; }
   .bd-q:nth-child(5) { border-inline-start: 1px solid var(--border); }
   .bd-lead .np-h1 { font-size: 22px; }
   .bd-lead .np-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
