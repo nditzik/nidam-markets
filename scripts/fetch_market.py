@@ -77,8 +77,13 @@ def vix_light(prev):
     הסימן היחיד שעבד בכל תקופה = VIX שעולה ביחס לממוצע 50 שלו כשהמדד ליד השיא (10%+ מעל: 18% מהמקרים →
     תיקון 5% תוך 20 יום, מול 11% בסיס). VIX נמוך = *פחות* תיקונים. לכן:
       green  — VIX מתחת לממוצע 50            (או בין 0% ל-10% מעל, אם לא היה צהוב לפני — היסטרזיס)
-      yellow — VIX ≥10% מעל ממוצע 50; נכבה רק כשה-VIX חוזר מתחת לממוצע
+      yellow — VIX ≥10% מעל ממוצע 50; נכבה רק כשה-VIX חוזר מתחת לממוצע        (reason nearHighVixUp)
       red    — S&P 500 ≥3% מתחת לשיא 52 השבועות (הירידה בפועל)
+    4.12.2026 (איציק: "VIX 18.5 מתחת לממוצע 19.8 ועדיין אדום?… אולי שילוב — מתחת ל-50 ומדד נמוך יהיה צהוב"):
+    כשהמדד ≥3% מתחת לשיא הצבע תלוי גם ב-VIX — מעל הממוצע = red (offHighFear), מתחתיו = yellow (offHighCalm).
+    היסטרזיס נגד הבהוב סביב הממוצע: מאדום יורדים לצהוב רק כשה-VIX 3% מתחת לממוצע; מצהוב-רגוע עולים לאדום
+    כשהוא חוזר לממוצע. ל-offHighCalm אין בדיקה היסטורית (המחקר בדק רק מדד ליד השיא) — תיאור מצב בלבד.
+    `reason` = calm / nearHighVixUp / offHighCalm / offHighFear — הטקסטים באתר, בטלגרם וב-note לפיו.
     spike  — דיברגנס: S&P +1% ו-VIX +10% ב-10 ימים (נדיר: 37% → תיקון; מוצג כ-"!" על הצהוב)."""
     v = _daily("^VIX", "4mo"); c = _daily("^GSPC", "1y")
     if len(v) < 51 or len(c) < 30:
@@ -88,17 +93,25 @@ def vix_light(prev):
     hi = max(c); off = (c[-1] / hi - 1) * 100
     spx10 = (c[-1] / c[-11] - 1) * 100; vix10 = (v[-1] / v[-11] - 1) * 100
     spike = spx10 >= 1.0 and vix10 >= 10.0
-    was_yellow = (prev or {}).get("state") == "yellow"
-    if off <= -3.0:
-        state = "red"
-    elif ratio >= 1.10 or (was_yellow and ratio >= 1.0):
-        state = "yellow"
-    else:
-        state = "green"
-    out = {"state": state, "spike": bool(spike), "vix": round(vix, 2), "ma50": round(ma50, 2),
-           "ratio": round(ratio, 3), "spxOffHigh": round(off, 2), "spx10d": round(spx10, 2), "vix10d": round(vix10, 1)}
+    out = dict(light_state(ratio, off, prev), spike=bool(spike))
+    out.update({ "vix": round(vix, 2), "ma50": round(ma50, 2),
+           "ratio": round(ratio, 3), "spxOffHigh": round(off, 2), "spx10d": round(spx10, 2), "vix10d": round(vix10, 1)})
     out["note"] = vix_note(out)
     return out
+
+
+def light_state(ratio, off, prev=None):
+    """הצבע והסיבה מתוך שני הנתונים (VIX חלקי ממוצע 50, מרחק המדד מהשיא) + המצב הקודם (היסטרזיס)."""
+    prev = prev or {}
+    pstate, preason = prev.get("state"), prev.get("reason")
+    if off <= -3.0:
+        was_red = pstate == "red"
+        fear = ratio >= (0.97 if was_red else 1.0)
+        return {"state": "red", "reason": "offHighFear"} if fear else {"state": "yellow", "reason": "offHighCalm"}
+    was_yellow = pstate == "yellow" and preason != "offHighCalm"
+    if ratio >= 1.10 or (was_yellow and ratio >= 1.0):
+        return {"state": "yellow", "reason": "nearHighVixUp"}
+    return {"state": "green", "reason": "calm"}
 
 
 def vix_note(l):
@@ -108,14 +121,18 @@ def vix_note(l):
     v, m = l["vix"], l["ma50"]
     sp = (" בנוסף דיברגנס: המדד עלה %+.1f%% ב-10 ימים בזמן שה-VIX עלה %+.0f%% — הסימן הנדיר והחד ביותר בבדיקה "
           "(37%% מהמקרים הדומים → תיקון של 5%% תוך 20 ימי מסחר)." % (l["spx10d"], l["vix10d"])) if l["spike"] else ""
+    if l["state"] == "yellow" and l.get("reason") == "offHighCalm":
+        return ("לניתוח: רמזור ה-VIX צהוב — S&P 500 %.1f%% מתחת לשיא 52 השבועות, אבל VIX (%.1f) מתחת לממוצע שלו ל-50 יום (%.1f). "
+                "ציין זאת במשפט אחד: המדד עדיין רחוק מהשיא, והפחד בשוק נרגע; זה מצב, לא תחזית להמשך. "
+                "אל תצטט סטטיסטיקה היסטורית — לצירוף הזה אין בדיקה.%s" % (abs(l["spxOffHigh"]), v, m, sp))
     if l["state"] == "yellow":
         return ("לניתוח: רמזור ה-VIX צהוב — VIX %.1f, %.0f%% מעל הממוצע ל-50 יום (%.1f). ציין זאת במשפט אחד: "
                 "פחד מזדחל בזמן שהמדד ליד השיא; בבדיקה על 2005–2026 ב-18%% מהמקרים הדומים הגיע תיקון של 5%% תוך 20 ימי מסחר, "
                 "מול 11%% בימים רגילים — כלומר תשומת לב מוגברת, לא תחזית (4 מתוך 5 אזעקות הן שווא).%s"
                 % (v, (l["ratio"] - 1) * 100, m, sp))
     if l["state"] == "red":
-        return ("לניתוח: רמזור ה-VIX אדום — S&P 500 %.1f%% מתחת לשיא 52 השבועות, VIX %.1f מול ממוצע 50 של %.1f. "
-                "ציין שהתיקון כבר בפועל; זה מצב, לא תחזית להמשך.%s" % (abs(l["spxOffHigh"]), v, m, sp))
+        return ("לניתוח: רמזור ה-VIX אדום — S&P 500 %.1f%% מתחת לשיא 52 השבועות, וה-VIX (%.1f) מעל/סביב הממוצע שלו ל-50 יום (%.1f). "
+                "ציין שהמדד ירד והפחד בשוק עדיין גבוה; זה מצב, לא תחזית להמשך.%s" % (abs(l["spxOffHigh"]), v, m, sp))
     return ("רמזור ה-VIX ירוק (VIX %.1f מתחת/סביב הממוצע ל-50 יום %.1f) — אין צורך להזכיר בניתוח.%s" % (v, m, sp))
 
 
