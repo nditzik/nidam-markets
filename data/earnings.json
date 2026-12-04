@@ -1,6 +1,6 @@
 {
   "today": "2026-12-04",
-  "todayCount": 0,
+  "todayCount": 3,
   "todayBig": [],
   "reactions": {
     "days": [
@@ -186,7 +186,27 @@
       }
     ]
   },
-  "reporting": [],
+  "reporting": [
+    {
+      "ticker": "FIZZ",
+      "name": "National Beverage Corp.",
+      "when": "",
+      "logo": "data/earnings/logos/FIZZ.png"
+    },
+    {
+      "ticker": "RH",
+      "name": "RH",
+      "when": "",
+      "logo": "data/earnings/logos/RH.png",
+      "logoBg": "dark"
+    },
+    {
+      "ticker": "REX",
+      "name": "REX American Resources Corporation",
+      "when": "",
+      "logo": "data/earnings/logos/REX.png"
+    }
+  ],
   "more": 0,
   "upcoming": [],
   "week": [
@@ -384,7 +404,7 @@
       "date": "2026-12-03",
       "dow": "חמישי",
       "label": "3.12",
-      "total": 26,
+      "total": 25,
       "companies": [
         {
           "ticker": "RY",
@@ -468,11 +488,34 @@
       "date": "2026-12-04",
       "dow": "שישי",
       "label": "4.12",
-      "total": 0,
-      "companies": []
+      "total": 3,
+      "companies": [
+        {
+          "ticker": "FIZZ",
+          "name": "National Beverage Corp.",
+          "when": "",
+          "logo": "data/earnings/logos/FIZZ.png"
+        },
+        {
+          "ticker": "RH",
+          "name": "RH",
+          "when": "",
+          "logo": "data/earnings/logos/RH.png",
+          "logoBg": "dark"
+        },
+        {
+          "ticker": "REX",
+          "name": "REX American Resources Corporation",
+          "when": "",
+          "logo": "data/earnings/logos/REX.png"
+        }
+      ]
     }
   ],
   "window": {
+    "FIZZ": "2026-12-04",
+    "RH": "2026-12-04",
+    "REX": "2026-12-04",
     "TOL": "2026-12-07",
     "SNPS": "2026-12-08",
     "AZO": "2026-12-08",
@@ -506,7 +549,7 @@
     "VZLA": "2026-12-10"
   },
   "_meta": {
-    "updatedAt": "04/12/2026 04:16",
+    "updatedAt": "04/12/2026 04:31",
     "source": "tradingview"
   }
 }
