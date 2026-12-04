@@ -42,17 +42,6 @@
             "baseDate": "2026-12-02"
           },
           {
-            "ticker": "VEEV",
-            "name": "Veeva Systems Inc. Class A",
-            "when": "after",
-            "status": "live",
-            "logo": "data/earnings/logos/VEEV.png",
-            "chg": -8.29,
-            "price": 245.3,
-            "reactDate": "2026-12-04",
-            "baseDate": "2026-12-03"
-          },
-          {
             "ticker": "KR",
             "name": "Kroger Co.",
             "when": "before",
@@ -63,6 +52,17 @@
             "price": 67.75,
             "reactDate": "2026-12-03",
             "baseDate": "2026-12-02"
+          },
+          {
+            "ticker": "VEEV",
+            "name": "Veeva Systems Inc. Class A",
+            "when": "after",
+            "status": "live",
+            "logo": "data/earnings/logos/VEEV.png",
+            "chg": 0.73,
+            "price": 269.45,
+            "reactDate": "2026-12-04",
+            "baseDate": "2026-12-03"
           },
           {
             "ticker": "DG",
@@ -104,17 +104,6 @@
             "baseDate": "2026-12-01"
           },
           {
-            "ticker": "BNS",
-            "name": "Bank of Nova Scotia",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/BNS.png",
-            "chg": -0.06,
-            "price": 84.16,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
-          },
-          {
             "ticker": "SNOW",
             "name": "Snowflake, Inc.",
             "when": "after",
@@ -124,6 +113,17 @@
             "price": 283.61,
             "reactDate": "2026-12-03",
             "baseDate": "2026-12-02"
+          },
+          {
+            "ticker": "BNS",
+            "name": "Bank of Nova Scotia",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/BNS.png",
+            "chg": -0.06,
+            "price": 84.16,
+            "reactDate": "2026-12-02",
+            "baseDate": "2026-12-01"
           },
           {
             "ticker": "NTSK",
@@ -212,13 +212,13 @@
             "baseDate": "2026-11-30"
           },
           {
-            "ticker": "CRDO",
-            "name": "Credo Technology Group Holding Ltd.",
+            "ticker": "MDB",
+            "name": "MongoDB, Inc. Class A",
             "when": "after",
             "status": "final",
-            "logo": "data/earnings/logos/CRDO.png",
-            "chg": -3.42,
-            "price": 113.02,
+            "logo": "data/earnings/logos/MDB.png",
+            "chg": -19.38,
+            "price": 270.88,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           }
@@ -310,16 +310,16 @@
           "logo": "data/earnings/logos/CPRT.png"
         },
         {
-          "ticker": "CRDO",
-          "name": "Credo Technology Group Holding Ltd.",
-          "when": "after",
-          "logo": "data/earnings/logos/CRDO.png"
-        },
-        {
           "ticker": "MDB",
           "name": "MongoDB, Inc. Class A",
           "when": "after",
           "logo": "data/earnings/logos/MDB.png"
+        },
+        {
+          "ticker": "CRDO",
+          "name": "Credo Technology Group Holding Ltd.",
+          "when": "after",
+          "logo": "data/earnings/logos/CRDO.png"
         },
         {
           "ticker": "GTLB",
@@ -373,16 +373,16 @@
           "logo": "data/earnings/logos/BMO.png"
         },
         {
-          "ticker": "BNS",
-          "name": "Bank of Nova Scotia",
-          "when": "before",
-          "logo": "data/earnings/logos/BNS.png"
-        },
-        {
           "ticker": "SNOW",
           "name": "Snowflake, Inc.",
           "when": "after",
           "logo": "data/earnings/logos/SNOW.png"
+        },
+        {
+          "ticker": "BNS",
+          "name": "Bank of Nova Scotia",
+          "when": "before",
+          "logo": "data/earnings/logos/BNS.png"
         },
         {
           "ticker": "NTSK",
@@ -459,17 +459,17 @@
           "logo": "data/earnings/logos/CM.png"
         },
         {
-          "ticker": "VEEV",
-          "name": "Veeva Systems Inc. Class A",
-          "when": "after",
-          "logo": "data/earnings/logos/VEEV.png"
-        },
-        {
           "ticker": "KR",
           "name": "Kroger Co.",
           "when": "before",
           "logo": "data/earnings/logos/KR.png",
           "logoBg": "dark"
+        },
+        {
+          "ticker": "VEEV",
+          "name": "Veeva Systems Inc. Class A",
+          "when": "after",
+          "logo": "data/earnings/logos/VEEV.png"
         },
         {
           "ticker": "DG",
@@ -499,16 +499,16 @@
           "logoBg": "dark"
         },
         {
-          "ticker": "BF.A",
-          "name": "Brown-Forman Corporation Class A",
-          "when": "before",
-          "logo": "data/earnings/logos/BF.A.png"
-        },
-        {
           "ticker": "BF.B",
           "name": "Brown-Forman Corporation Class B",
           "when": "before",
           "logo": "data/earnings/logos/BF.B.png"
+        },
+        {
+          "ticker": "BF.A",
+          "name": "Brown-Forman Corporation Class A",
+          "when": "before",
+          "logo": "data/earnings/logos/BF.A.png"
         },
         {
           "ticker": "GWRE",
@@ -557,8 +557,8 @@
     "KFY": "2026-12-08",
     "BRC": "2026-12-08",
     "UNFI": "2026-12-08",
-    "WLYB": "2026-12-08",
     "WLY": "2026-12-08",
+    "WLYB": "2026-12-08",
     "GIII": "2026-12-08",
     "AVGO": "2026-12-09",
     "ADBE": "2026-12-09",
@@ -576,7 +576,7 @@
     "VZLA": "2026-12-10"
   },
   "_meta": {
-    "updatedAt": "04/12/2026 16:31",
+    "updatedAt": "04/12/2026 16:46",
     "source": "tradingview"
   }
 }
