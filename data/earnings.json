@@ -1,6 +1,6 @@
 {
   "today": "2026-12-04",
-  "todayCount": 3,
+  "todayCount": 1,
   "todayBig": [],
   "reactions": {
     "days": [
@@ -45,8 +45,12 @@
             "ticker": "VEEV",
             "name": "Veeva Systems Inc. Class A",
             "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/VEEV.png"
+            "status": "live",
+            "logo": "data/earnings/logos/VEEV.png",
+            "chg": 0.88,
+            "price": 269.84,
+            "reactDate": "2026-12-04",
+            "baseDate": "2026-12-03"
           },
           {
             "ticker": "KR",
@@ -100,17 +104,6 @@
             "baseDate": "2026-12-01"
           },
           {
-            "ticker": "BNS",
-            "name": "Bank of Nova Scotia",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/BNS.png",
-            "chg": -0.06,
-            "price": 84.16,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
-          },
-          {
             "ticker": "SNOW",
             "name": "Snowflake, Inc.",
             "when": "after",
@@ -120,6 +113,17 @@
             "price": 283.61,
             "reactDate": "2026-12-03",
             "baseDate": "2026-12-02"
+          },
+          {
+            "ticker": "BNS",
+            "name": "Bank of Nova Scotia",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/BNS.png",
+            "chg": -0.06,
+            "price": 84.16,
+            "reactDate": "2026-12-02",
+            "baseDate": "2026-12-01"
           },
           {
             "ticker": "NTSK",
@@ -208,13 +212,13 @@
             "baseDate": "2026-11-30"
           },
           {
-            "ticker": "CRDO",
-            "name": "Credo Technology Group Holding Ltd.",
+            "ticker": "MDB",
+            "name": "MongoDB, Inc. Class A",
             "when": "after",
             "status": "final",
-            "logo": "data/earnings/logos/CRDO.png",
-            "chg": -3.42,
-            "price": 113.02,
+            "logo": "data/earnings/logos/MDB.png",
+            "chg": -19.38,
+            "price": 270.88,
             "reactDate": "2026-12-02",
             "baseDate": "2026-12-01"
           }
@@ -228,19 +232,6 @@
       "name": "National Beverage Corp.",
       "when": "",
       "logo": "data/earnings/logos/FIZZ.png"
-    },
-    {
-      "ticker": "RH",
-      "name": "RH",
-      "when": "",
-      "logo": "data/earnings/logos/RH.png",
-      "logoBg": "dark"
-    },
-    {
-      "ticker": "REX",
-      "name": "REX American Resources Corporation",
-      "when": "",
-      "logo": "data/earnings/logos/REX.png"
     }
   ],
   "more": 0,
@@ -312,16 +303,16 @@
           "logo": "data/earnings/logos/CPRT.png"
         },
         {
-          "ticker": "CRDO",
-          "name": "Credo Technology Group Holding Ltd.",
-          "when": "after",
-          "logo": "data/earnings/logos/CRDO.png"
-        },
-        {
           "ticker": "MDB",
           "name": "MongoDB, Inc. Class A",
           "when": "after",
           "logo": "data/earnings/logos/MDB.png"
+        },
+        {
+          "ticker": "CRDO",
+          "name": "Credo Technology Group Holding Ltd.",
+          "when": "after",
+          "logo": "data/earnings/logos/CRDO.png"
         },
         {
           "ticker": "GTLB",
@@ -375,16 +366,16 @@
           "logo": "data/earnings/logos/BMO.png"
         },
         {
-          "ticker": "BNS",
-          "name": "Bank of Nova Scotia",
-          "when": "before",
-          "logo": "data/earnings/logos/BNS.png"
-        },
-        {
           "ticker": "SNOW",
           "name": "Snowflake, Inc.",
           "when": "after",
           "logo": "data/earnings/logos/SNOW.png"
+        },
+        {
+          "ticker": "BNS",
+          "name": "Bank of Nova Scotia",
+          "when": "before",
+          "logo": "data/earnings/logos/BNS.png"
         },
         {
           "ticker": "NTSK",
@@ -440,7 +431,7 @@
       "date": "2026-12-03",
       "dow": "חמישי",
       "label": "3.12",
-      "total": 25,
+      "total": 26,
       "companies": [
         {
           "ticker": "RY",
@@ -501,16 +492,16 @@
           "logoBg": "dark"
         },
         {
-          "ticker": "BF.A",
-          "name": "Brown-Forman Corporation Class A",
-          "when": "before",
-          "logo": "data/earnings/logos/BF.A.png"
-        },
-        {
           "ticker": "BF.B",
           "name": "Brown-Forman Corporation Class B",
           "when": "before",
           "logo": "data/earnings/logos/BF.B.png"
+        },
+        {
+          "ticker": "BF.A",
+          "name": "Brown-Forman Corporation Class A",
+          "when": "before",
+          "logo": "data/earnings/logos/BF.A.png"
         },
         {
           "ticker": "GWRE",
@@ -524,34 +515,19 @@
       "date": "2026-12-04",
       "dow": "שישי",
       "label": "4.12",
-      "total": 3,
+      "total": 1,
       "companies": [
         {
           "ticker": "FIZZ",
           "name": "National Beverage Corp.",
           "when": "",
           "logo": "data/earnings/logos/FIZZ.png"
-        },
-        {
-          "ticker": "RH",
-          "name": "RH",
-          "when": "",
-          "logo": "data/earnings/logos/RH.png",
-          "logoBg": "dark"
-        },
-        {
-          "ticker": "REX",
-          "name": "REX American Resources Corporation",
-          "when": "",
-          "logo": "data/earnings/logos/REX.png"
         }
       ]
     }
   ],
   "window": {
     "FIZZ": "2026-12-04",
-    "RH": "2026-12-04",
-    "REX": "2026-12-04",
     "TOL": "2026-12-07",
     "SNPS": "2026-12-08",
     "AZO": "2026-12-08",
@@ -566,8 +542,8 @@
     "KFY": "2026-12-08",
     "BRC": "2026-12-08",
     "UNFI": "2026-12-08",
-    "WLYB": "2026-12-08",
     "WLY": "2026-12-08",
+    "WLYB": "2026-12-08",
     "GIII": "2026-12-08",
     "AVGO": "2026-12-09",
     "ADBE": "2026-12-09",
@@ -581,11 +557,12 @@
     "CIEN": "2026-12-10",
     "BIRK": "2026-12-10",
     "PL": "2026-12-10",
-    "KMTS": "2026-12-10",
+    "UEC": "2026-12-10",
+    "RH": "2026-12-10",
     "VZLA": "2026-12-10"
   },
   "_meta": {
-    "updatedAt": "04/12/2026 07:32",
+    "updatedAt": "04/12/2026 19:32",
     "source": "tradingview"
   }
 }
