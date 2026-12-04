@@ -1927,8 +1927,12 @@ main { padding: 16px 0 48px; }
   .bd-search #site-search:focus { width: 60vw; color: var(--text); background-image: none; }
   .bd-search kbd { display: none; }
   .bd-clock, .bd-hd .tabs-tg { display: none; }
-  .bd-quotes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .bd-q:nth-child(n+4) { display: none; }
+  /* np235 (6.12.2026, איציק: "להוסיף את QQQ באותה שורה"): 4 תאים בטלפון — חוזה S&P · חוזה Nasdaq · SPY · QQQ */
+  .bd-quotes { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .bd-q:nth-child(n+5) { display: none; }
+  .bd-q { padding: 6px 5px; }
+  .bd-q .v { font-size: 12.5px; gap: 3px; }
+  .bd-q .c { font-size: 12px; }
   .bd-q:nth-child(5) { border-inline-start: 1px solid var(--border); }
   .bd-lead .np-h1 { font-size: 22px; }
   .bd-lead .np-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
