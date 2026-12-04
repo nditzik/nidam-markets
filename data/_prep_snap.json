@@ -947,12 +947,12 @@
    "logoBg": null
   },
   "consensus": {
-   "eps": 1.04296,
+   "eps": 1.04546,
    "epsLow": 0.9,
-   "epsHigh": 1.66,
+   "epsHigh": 1.71,
    "epsN": 20,
    "epsYearAgo": 2.59,
-   "rev": 2314058960,
+   "rev": 2313316660,
    "revLow": 2253000000,
    "revHigh": 2381418150,
    "revN": 26,
@@ -960,14 +960,14 @@
    "quarterEnd": "2026-10-31"
   },
   "options": {
-   "asOf": "02/12 22:46",
-   "price": 104.28,
+   "asOf": "03/12 22:46",
+   "price": 103.67,
    "exp": "2026-12-11",
    "strike": 104.0,
-   "pct": 10.96,
-   "earn": 9.65,
+   "pct": 11.17,
+   "earn": 9.97,
    "preExp": "2026-12-04",
-   "prePct": 3.0
+   "prePct": 2.25
   },
   "avgMove": 9.8
  },
@@ -1001,27 +1001,27 @@
    "logoBg": null
   },
   "consensus": {
-   "eps": 3.83018,
+   "eps": 3.82793,
    "epsLow": 3.53,
-   "epsHigh": 3.92,
+   "epsHigh": 3.91,
    "epsN": 40,
    "epsYearAgo": 1.95,
-   "rev": 34906205760,
-   "revLow": 34743200000,
+   "rev": 34892389970,
+   "revLow": 34454000000,
    "revHigh": 35591502020,
    "revN": 38,
    "revYearAgo": 18015000000,
    "quarterEnd": "2026-10-31"
   },
   "options": {
-   "asOf": "02/12 22:46",
-   "price": 342.395,
+   "asOf": "03/12 22:46",
+   "price": 342.44,
    "exp": "2026-12-11",
    "strike": 340.0,
-   "pct": 9.84,
-   "earn": 7.49,
+   "pct": 9.88,
+   "earn": 7.79,
    "preExp": "2026-12-07",
-   "prePct": 4.51
+   "prePct": 3.84
   },
   "avgMove": 7.9
  },
@@ -1050,20 +1050,20 @@
    "quarterEnd": "2026-11-30"
   },
   "options": {
-   "asOf": "02/12 22:46",
-   "price": 107.72,
+   "asOf": "03/12 22:46",
+   "price": 108.175,
    "exp": "2026-12-18",
    "strike": 108.0,
-   "pct": 15.62,
-   "earn": 11.59,
+   "pct": 16.15,
+   "earn": 12.16,
    "preExp": "2026-12-11",
-   "prePct": 8.35
+   "prePct": 8.23
   },
   "avgMove": 7.6
  },
  "LEN": {
   "forDate": "2026-12-16",
-  "when": null,
+  "when": "after",
   "name": "Lennar Corporation Class A",
   "report": {
    "file": "data/reports/LEN__2026-09-16.html",
@@ -1086,15 +1086,123 @@
    "quarterEnd": "2026-11-30"
   },
   "options": {
-   "asOf": "02/12 22:46",
-   "price": 79.88,
+   "asOf": "03/12 22:46",
+   "price": 78.7,
    "exp": "2026-12-18",
    "strike": 80.0,
-   "pct": 8.39,
-   "earn": 4.48,
+   "pct": 9.02,
+   "earn": 5.46,
    "preExp": "2026-12-11",
-   "prePct": 5.66
+   "prePct": 5.56
   },
-  "avgMove": 3.8
+  "avgMove": 3.4
+ },
+ "ACN": {
+  "forDate": "2026-12-17",
+  "when": "before",
+  "name": "Accenture Plc Class A",
+  "report": {
+   "file": "data/reports/ACN__2026-10-01.html",
+   "date": "2026-10-01",
+   "title": "Accenture Q4 FY2026",
+   "logo": "data/reports/logos/ACN.png",
+   "logoBg": null
+  },
+  "consensus": {
+   "eps": 3.94714,
+   "epsLow": 3.82,
+   "epsHigh": 4.04,
+   "epsN": 22,
+   "epsYearAgo": 3.94,
+   "rev": 19384045670,
+   "revLow": 19217000000,
+   "revHigh": 19632000000,
+   "revN": 21,
+   "revYearAgo": 18742125000,
+   "quarterEnd": "2026-11-30"
+  },
+  "options": {
+   "asOf": "03/12 22:46",
+   "price": 248.3,
+   "exp": "2026-12-18",
+   "strike": 250.0,
+   "pct": 10.41,
+   "earn": 7.8,
+   "preExp": "2026-12-11",
+   "prePct": 5.34
+  },
+  "avgMove": 9.9
+ },
+ "MU": {
+  "forDate": "2026-12-17",
+  "when": "after",
+  "name": "Micron Technology, Inc.",
+  "report": {
+   "file": "data/reports/MU__2026-10-01.html",
+   "date": "2026-10-01",
+   "title": "Micron Q4 FY2026",
+   "logo": "data/reports/logos/MU.png",
+   "logoBg": null
+  },
+  "consensus": {
+   "eps": 38.19019,
+   "epsLow": 35.85,
+   "epsHigh": 40.2,
+   "epsN": 29,
+   "epsYearAgo": 4.78,
+   "rev": 61685378370,
+   "revLow": 58065000000,
+   "revHigh": 64834000000,
+   "revN": 34,
+   "revYearAgo": 13643000000,
+   "quarterEnd": "2026-11-30"
+  },
+  "options": {
+   "asOf": "03/12 22:46",
+   "price": 756.66,
+   "exp": "2026-12-18",
+   "strike": 760.0,
+   "pct": 14.14,
+   "earn": 7.57,
+   "preExp": "2026-12-11",
+   "prePct": 9.25
+  },
+  "avgMove": 8.2
+ },
+ "NKE": {
+  "forDate": "2026-12-17",
+  "when": "after",
+  "name": "NIKE, Inc. Class B",
+  "report": {
+   "file": "data/reports/NKE__2026-10-01.html",
+   "date": "2026-10-01",
+   "title": "NIKE Q1 FY2027",
+   "logo": "data/reports/logos/NKE.png",
+   "logoBg": "dark"
+  },
+  "consensus": {
+   "eps": 0.37013,
+   "epsLow": 0.29955,
+   "epsHigh": 0.46,
+   "epsN": 27,
+   "epsYearAgo": 0.53,
+   "rev": 11099204570,
+   "revLow": 10786000000,
+   "revHigh": 11968000000,
+   "revN": 28,
+   "revYearAgo": 12427000000,
+   "quarterEnd": "2026-11-30"
+  },
+  "options": {
+   "asOf": "03/12 22:46",
+   "price": 35.975,
+   "exp": "2026-12-18",
+   "strike": 36.0,
+   "pct": 9.6,
+   "earn": 7.41,
+   "preExp": "2026-12-11",
+   "prePct": 4.73
+  },
+  "avgMove": 8.6
  }
 }
