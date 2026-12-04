@@ -1,6 +1,6 @@
 {
   "today": "2026-12-04",
-  "todayCount": 2,
+  "todayCount": 1,
   "todayBig": [],
   "reactions": {
     "days": [
@@ -47,8 +47,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/VEEV.png",
-            "chg": 1.87,
-            "price": 272.49,
+            "chg": 1.39,
+            "price": 271.2,
             "reactDate": "2026-12-04",
             "baseDate": "2026-12-03"
           },
@@ -232,13 +232,6 @@
       "name": "National Beverage Corp.",
       "when": "",
       "logo": "data/earnings/logos/FIZZ.png"
-    },
-    {
-      "ticker": "RH",
-      "name": "RH",
-      "when": "",
-      "logo": "data/earnings/logos/RH.png",
-      "logoBg": "dark"
     }
   ],
   "more": 0,
@@ -499,16 +492,16 @@
           "logoBg": "dark"
         },
         {
-          "ticker": "BF.A",
-          "name": "Brown-Forman Corporation Class A",
-          "when": "before",
-          "logo": "data/earnings/logos/BF.A.png"
-        },
-        {
           "ticker": "BF.B",
           "name": "Brown-Forman Corporation Class B",
           "when": "before",
           "logo": "data/earnings/logos/BF.B.png"
+        },
+        {
+          "ticker": "BF.A",
+          "name": "Brown-Forman Corporation Class A",
+          "when": "before",
+          "logo": "data/earnings/logos/BF.A.png"
         },
         {
           "ticker": "GWRE",
@@ -522,27 +515,19 @@
       "date": "2026-12-04",
       "dow": "שישי",
       "label": "4.12",
-      "total": 2,
+      "total": 1,
       "companies": [
         {
           "ticker": "FIZZ",
           "name": "National Beverage Corp.",
           "when": "",
           "logo": "data/earnings/logos/FIZZ.png"
-        },
-        {
-          "ticker": "RH",
-          "name": "RH",
-          "when": "",
-          "logo": "data/earnings/logos/RH.png",
-          "logoBg": "dark"
         }
       ]
     }
   ],
   "window": {
     "FIZZ": "2026-12-04",
-    "RH": "2026-12-04",
     "TOL": "2026-12-07",
     "SNPS": "2026-12-08",
     "AZO": "2026-12-08",
@@ -572,11 +557,12 @@
     "CIEN": "2026-12-10",
     "BIRK": "2026-12-10",
     "PL": "2026-12-10",
-    "KMTS": "2026-12-10",
+    "UEC": "2026-12-10",
+    "RH": "2026-12-10",
     "VZLA": "2026-12-10"
   },
   "_meta": {
-    "updatedAt": "04/12/2026 17:46",
+    "updatedAt": "04/12/2026 18:01",
     "source": "tradingview"
   }
 }
