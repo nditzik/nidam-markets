@@ -1028,7 +1028,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np233";
+  var TA_VER = "np234";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
@@ -2848,16 +2848,26 @@
   var VL_TIP = {
     green: "ירוק: VIX מתחת לממוצע שלו ל-50 יום — שוק רגוע. בבדיקה על 2005–2026, כשה-VIX נמוך תיקון של 5% תוך 20 יום נדיר יותר מהרגיל.",
     yellow: "צהוב: VIX לפחות 10% מעל הממוצע ל-50 יום — פחד מזדחל. בבדיקה על 2005–2026: ב-18% מהמקרים הדומים הגיע תיקון של 5% תוך 20 ימי מסחר, מול 11% בימים רגילים. 4 מתוך 5 אזעקות הן שווא. נכבה כשה-VIX חוזר מתחת לממוצע.",
-    red: "אדום: S&P 500 לפחות 3% מתחת לשיא 52 השבועות — הירידה בפועל התחילה."
+    red: "אדום: S&P 500 לפחות 3% מתחת לשיא 52 השבועות, וה-VIX מעל הממוצע שלו ל-50 יום — המדד ירד והפחד עדיין גבוה.",
+    // np234 (4.12.2026, איציק: "VIX מתחת לממוצע ועדיין אדום? אולי מתחת ל-50 ומדד נמוך יהיה צהוב"): לפי vixLight.reason
+    offHighCalm: "צהוב: S&P 500 לפחות 3% מתחת לשיא 52 השבועות, אבל ה-VIX מתחת לממוצע שלו ל-50 יום — המדד ירד, והפחד נרגע. תיאור מצב; לצירוף הזה אין בדיקה היסטורית."
   };
+  function vlTip(l) { return (l && (VL_TIP[l.reason] || VL_TIP[l.state])) || ""; }
+  // הסיבה במילים, גלויה ליד הצבע (לא רק בריחוף)
+  function vlWhy(l) {
+    var off = l.spxOffHigh != null && +l.spxOffHigh <= -3;
+    var below = l.ratio != null ? +l.ratio < 1 : +l.vix < +l.ma50;
+    if (off) return "המדד " + '<span class="num" dir="ltr">' + Math.abs(+l.spxOffHigh).toFixed(1) + "%</span> מתחת לשיא · VIX " + (below ? "מתחת לממוצע" : "מעל הממוצע");
+    return l.state === "yellow" ? "VIX מעל הממוצע, המדד ליד השיא" : "VIX מתחת לממוצע, המדד ליד השיא";
+  }
   var VL_SPIKE = " ‼ דיברגנס: המדד עלה 1%+ ב-10 ימים בזמן שה-VIX עלה 10%+ — הסימן הנדיר והחד ביותר בבדיקה (37% מהמקרים → תיקון של 5% תוך 20 יום, פעם בשנה בערך).";
-  function vlDot(l, big) { return l ? '<span class="vl-dot ' + esc(l.state) + (big ? " big" : "") + '" title="' + esc(VL_TIP[l.state] || "") + (l.spike ? esc(VL_SPIKE) : "") + '"></span>' : ""; }
+  function vlDot(l, big) { return l ? '<span class="vl-dot ' + esc(l.state) + (big ? " big" : "") + '" title="' + esc(vlTip(l)) + (l.spike ? esc(VL_SPIKE) : "") + '"></span>' : ""; }
   function vixLightRow() {
     var l = TICKD && TICKD.vixLight;
     if (!l || !l.state) return "";
-    return '<div class="np-sub np-vixl" title="' + esc((VL_TIP[l.state] || "") + (l.spike ? VL_SPIKE : "")) + '"><span>VIX ' + vlDot(l) + (l.spike ? '<b class="vl-spike">!</b>' : "") + "</span>" +
+    return '<div class="np-sub np-vixl" title="' + esc(vlTip(l) + (l.spike ? VL_SPIKE : "")) + '"><span>VIX ' + vlDot(l) + (l.spike ? '<b class="vl-spike">!</b>' : "") + "</span>" +
       '<span><b class="num ' + esc(l.state) + '">' + esc(VL_HE[l.state] || "") + "</b> <small>" + '<span class="num" dir="ltr">' + Number(l.vix).toFixed(1) + "</span> · ממוצע 50: " + '<span class="num" dir="ltr">' + Number(l.ma50).toFixed(1) + "</span>" +
-      (l.state === "red" ? ' · <span class="num" dir="ltr">' + Number(l.spxOffHigh).toFixed(1) + "%</span> מהשיא" : "") + "</small></span></div>";
+      "</small></span></div>" + '<div class="np-vixl-why">' + vlWhy(l) + "</div>";
   }
 
   /* np113 (6.10.2026, איציק): יום המסחר שהמד מתייחס אליו — מתחת לכותרת המד, כדי שיהיה ברור

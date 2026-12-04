@@ -3062,3 +3062,6 @@ b.ta-mid, :root:not([data-theme="light"]) b.ta-mid { color: var(--text-soft); }
   .mg-pic, .mg-teaser .mg-pic { width: 100%; order: 0; }
   .mg-pic img { min-height: 0; height: 200px; max-height: 200px; flex: none; }
 }
+
+/* np234 (4.12.2026): הסיבה לצבע של רמזור ה-VIX, גלויה מתחת לשורה */
+.np-vixl-why { font-size: 12px; color: var(--text-soft); margin: -2px 0 6px; text-align: start; }
