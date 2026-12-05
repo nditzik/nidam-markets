@@ -243,28 +243,28 @@
       "date": "2026-12-08",
       "label": "8/12",
       "dow": "ג׳",
-      "count": 16,
+      "count": 17,
       "tickers": [
         "SNPS",
         "AZO",
         "CASY",
         "SAIL",
-        "LULU",
-        "CNM"
+        "GME",
+        "LULU"
       ]
     },
     {
       "date": "2026-12-09",
       "label": "9/12",
       "dow": "ד׳",
-      "count": 8,
+      "count": 7,
       "tickers": [
         "AVGO",
         "ADBE",
-        "GME",
         "CHWY",
         "CPB",
-        "MTN"
+        "MTN",
+        "THO"
       ]
     },
     {
@@ -307,7 +307,7 @@
       "date": "2026-12-08",
       "dow": "שלישי",
       "label": "8.12",
-      "total": 16,
+      "total": 17,
       "companies": [
         {
           "ticker": "SNPS",
@@ -332,6 +332,12 @@
           "name": "SailPoint, Inc.",
           "when": "before",
           "logo": "data/earnings/logos/SAIL.png"
+        },
+        {
+          "ticker": "GME",
+          "name": "GameStop Corp. Class A",
+          "when": "",
+          "logo": "data/earnings/logos/GME.png"
         },
         {
           "ticker": "LULU",
@@ -375,12 +381,6 @@
           "name": "Korn Ferry",
           "when": "before",
           "logo": "data/earnings/logos/KFY.png"
-        },
-        {
-          "ticker": "BRC",
-          "name": "Brady Corporation Class A",
-          "when": "before",
-          "logo": "data/earnings/logos/BRC.png"
         }
       ]
     },
@@ -388,7 +388,7 @@
       "date": "2026-12-09",
       "dow": "רביעי",
       "label": "9.12",
-      "total": 8,
+      "total": 7,
       "companies": [
         {
           "ticker": "AVGO",
@@ -401,12 +401,6 @@
           "name": "Adobe Inc.",
           "when": "after",
           "logo": "data/earnings/logos/ADBE.png"
-        },
-        {
-          "ticker": "GME",
-          "name": "GameStop Corp. Class A",
-          "when": "",
-          "logo": "data/earnings/logos/GME.png"
         },
         {
           "ticker": "CHWY",
@@ -507,6 +501,7 @@
     "AZO": "2026-12-08",
     "CASY": "2026-12-08",
     "SAIL": "2026-12-08",
+    "GME": "2026-12-08",
     "LULU": "2026-12-08",
     "CNM": "2026-12-08",
     "OLLI": "2026-12-08",
@@ -516,12 +511,11 @@
     "KFY": "2026-12-08",
     "BRC": "2026-12-08",
     "UNFI": "2026-12-08",
-    "WLYB": "2026-12-08",
     "WLY": "2026-12-08",
+    "WLYB": "2026-12-08",
     "GIII": "2026-12-08",
     "AVGO": "2026-12-09",
     "ADBE": "2026-12-09",
-    "GME": "2026-12-09",
     "CHWY": "2026-12-09",
     "CPB": "2026-12-09",
     "MTN": "2026-12-09",
@@ -536,7 +530,7 @@
     "VZLA": "2026-12-10"
   },
   "_meta": {
-    "updatedAt": "05/12/2026 14:46",
+    "updatedAt": "05/12/2026 15:01",
     "source": "tradingview"
   }
 }
