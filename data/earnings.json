@@ -233,9 +233,10 @@
       "date": "2026-12-07",
       "label": "7/12",
       "dow": "ב׳",
-      "count": 1,
+      "count": 2,
       "tickers": [
-        "TOL"
+        "TOL",
+        "FIZZ"
       ]
     },
     {
@@ -286,13 +287,19 @@
       "date": "2026-12-07",
       "dow": "שני",
       "label": "7.12",
-      "total": 1,
+      "total": 2,
       "companies": [
         {
           "ticker": "TOL",
           "name": "Toll Brothers, Inc.",
           "when": "after",
           "logo": "data/earnings/logos/TOL.png"
+        },
+        {
+          "ticker": "FIZZ",
+          "name": "National Beverage Corp.",
+          "when": "",
+          "logo": "data/earnings/logos/FIZZ.png"
         }
       ]
     },
@@ -495,6 +502,7 @@
   ],
   "window": {
     "TOL": "2026-12-07",
+    "FIZZ": "2026-12-07",
     "SNPS": "2026-12-08",
     "AZO": "2026-12-08",
     "CASY": "2026-12-08",
@@ -528,7 +536,7 @@
     "VZLA": "2026-12-10"
   },
   "_meta": {
-    "updatedAt": "05/12/2026 05:46",
+    "updatedAt": "05/12/2026 06:01",
     "source": "tradingview"
   }
 }
