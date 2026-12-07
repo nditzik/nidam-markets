@@ -158,9 +158,27 @@ def main():
         print("[warn] אף אירוע ליבה לא נמצא בחלון.")
         return 0 if os.path.exists(OUT) else 1
 
+    # 7.12.2026 (איציק: "אירוע הפד לא מופיע ברשימת האירועים ביום ד'"): היומן של TradingView לא החזיר את
+    # החלטת הריבית של 9.12. רשת ביטחון: יום החלטה מלוח הישיבות של הפד (scripts/fomc.py) שנמצא בחלון
+    # ואין לו שורת "ריבית הפד" מהיומן באותו יום → נוסף כאירוע בלי צפי (`static`). כשהיומן כן מחזיר — הוא גובר.
+    fed_titles = sorted({(x.get("title") or "") for x in rows
+                         if any(k in (x.get("title") or "") for k in ("Fed ", "FOMC", "Interest Rate"))})
+    try:
+        import fomc
+        lo, hi = (now - timedelta(days=PAST_DAYS)).strftime("%Y-%m-%d"), (now + timedelta(days=AHEAD_DAYS)).strftime("%Y-%m-%d")
+        for day in fomc.FOMC_DAYS:
+            if lo <= day <= hi and not any(e["he"] == "ריבית הפד" and e["date"][:10] == day for e in events):
+                iso = fomc.decision_utc(day)
+                il_d, il_t = il_of(iso + ":00Z")
+                events.append({"date": iso, "ilDate": il_d, "ilTime": il_t, "he": "ריבית הפד", "period": "",
+                               "forecast": None, "previous": None, "actual": None, "surprise": None, "static": True})
+                print(f"[fomc] נוסף מלוח הישיבות: {day} {il_t} (היומן לא החזיר)")
+    except Exception as e:
+        print(f"[warn] fomc: {e}")
+
     events.sort(key=lambda e: e["date"])
     payload = {"events": events,
-               "_meta": {"updatedAt": israel_stamp(), "source": "TradingView econ calendar"}}
+               "_meta": {"updatedAt": israel_stamp(), "source": "TradingView econ calendar", "fedTitles": fed_titles[:12]}}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=1)

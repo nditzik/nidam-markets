@@ -382,9 +382,16 @@ def main():
                     t = mk.get("groupItemTitle") or ""
                     dist.append({"label": OUTCOME_HE.get(t, t), "pct": round(mp * 100), "chg": chg_pp(mk)})
             dist.sort(key=lambda x: -x["pct"])
+            # 7.12.2026: תאריך הסיום של השוק ב-Polymarket (UTC) הוא יום אחרי ההודעה — התווית הציגה 10.12 במקום 9.12
+            fed_day = fed_end
+            try:
+                import fomc
+                fed_day = fomc.near(fed_end) or fed_end
+            except Exception:
+                pass
             rows.append({
                 "key": "fed_next", "slug": fed_slug,
-                "label": "החלטת הפד ב%s · %d.%d" % (fed_month, int(fed_end[8:10]), int(fed_end[5:7])),
+                "label": "החלטת הפד ב%s · %d.%d" % (fed_month, int(fed_day[8:10]), int(fed_day[5:7])),
                 "sub": "ההימור המוביל: " + OUTCOME_HE.get(title, title),
                 "pct": round(p * 100), "chg": chg_pp(m), "dist": dist,
                 "url": "https://polymarket.com/event/" + fed_slug,
