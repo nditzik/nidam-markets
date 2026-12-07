@@ -112,9 +112,15 @@
     // np180 (5.11.2026, איציק): ברנט — תא עשירי אחרי האג"ח (הנפט הוא מניע מרכזי בשבועות האחרונים)
     var order = ["es", "nq", "spy", "qqq", "iwm", "vix", "tnx", "brent", "usdils", "dxy"];
     var cells = order.map(function (k) { return by[k]; }).filter(Boolean).slice(0, 10);
+    // np238: מחיר המסחר הלילי מגיע מהקובץ (fetch_market.night_quotes, api.nasdaq.com, כל רבע שעה) — Yahoo לא מחזיר אותו
+    var ngt = typeof nightSession === "function" && nightSession(), nowS = Date.now() / 1000;
     el.innerHTML = cells.map(function (it) {
+      var nq = ngt && it.night && it.night.price != null && nowS - it.night.at < 2700 ? it.night : null;
+      if (nq) it = { key: it.key, label: it.label, price: nq.price, chg: nq.chg, night: 1 };
+      else if (it.nightY) it = { key: it.key, label: it.label, price: it.price, chg: it.chg, night: 1 };
+      else if (it.night) it = { key: it.key, label: it.label, price: it.price, chg: it.chg };
       var c = it.chg, cls = c > 0 ? "up" : (c < 0 ? "down" : "");
-      return '<div class="bd-q"><span class="l">' + esc(it.label) + (it.key === "vix" ? " " + vlDot(data && data.vixLight) : "") + (it.night ? ' <i class="bd-nt" title="מחיר מהמסחר הלילי — מחזורים דלים, פחות מייצג">לילי</i>' : "") + "</span>" +
+      return '<div class="bd-q"><span class="l">' + esc(it.label) + (it.key === "vix" ? " " + vlDot(data && data.vixLight) : "") + (it.night ? ' <i class="bd-nt" title="מחיר מהמסחר הלילי של נאסד&quot;ק, מתעדכן כל רבע שעה — מחזורים דלים, פחות מייצג">לילי</i>' : "") + "</span>" +
         '<span class="v"><span class="num p" dir="ltr">' + (Math.abs(it.price) >= 1000 ? Number(it.price).toLocaleString("en-US", { maximumFractionDigits: 2 }) : fmtQuote(it.price)) + "</span>" +
         (c == null ? "" : '<span class="num c ' + cls + '" dir="ltr">' + (c > 0 ? "+" : c < 0 ? "−" : "") + Math.abs(Number(c)).toFixed(2) + "%</span>") + "</span></div>";
     }).join("");
@@ -162,7 +168,7 @@
       Object.keys(YQK).forEach(function (s) {
         var k = YQK[s], it = byKey[k], v = yqPick(q[s], ses, night && !Y_BACKUP[k]);
         if (!it || !v || (Y_BACKUP[k] && sOk[k])) return;
-        it.night = !!v[2];
+        it.nightY = !!v[2];
         if (!Y_BACKUP[k]) yOk[k] = 1;
         it.price = v[0]; if (v[1] != null) it.chg = Math.round(v[1] * 100) / 100;
       });
@@ -1032,7 +1038,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np237";
+  var TA_VER = "np238";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)

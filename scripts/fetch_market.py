@@ -136,6 +136,36 @@ def vix_note(l):
     return ("רמזור ה-VIX ירוק (VIX %.1f מתחת/סביב הממוצע ל-50 יום %.1f) — אין צורך להזכיר בניתוח.%s" % (v, m, sp))
 
 
+def night_quotes(items):
+    """7.12.2026 (np238): המסחר הלילי של נאסד"ק (21:00–04:00 ניו יורק, מ-6.12.2026). Yahoo ו-TradingView לא
+    מחזירים אותו (נבדק על ה-runner: שניהם נשארים על האפטר-מרקט של יום המסחר הקודם); api.nasdaq.com כן —
+    marketStatus "Global Trading Session", primaryData = העסקה האחרונה, השינוי מול הסגירה הרגילה.
+    כותב it["night"] = {price, chg, at} ל-SPY/QQQ/IWM; מחוץ לסשן הלילי — בלי השדה."""
+    by = {it["key"]: it for it in items}
+    for key, sym in (("spy", "SPY"), ("qqq", "QQQ"), ("iwm", "IWM")):
+        it = by.get(key)
+        if not it:
+            continue
+        try:
+            req = urllib.request.Request(
+                "https://api.nasdaq.com/api/quote/%s/info?assetclass=etf" % sym,
+                headers={"User-Agent": UA, "Accept": "application/json, text/plain, */*",
+                         "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"})
+            with urllib.request.urlopen(req, timeout=12) as r:
+                d = (json.loads(r.read().decode("utf-8")).get("data") or {})
+            if "global trading" not in str(d.get("marketStatus", "")).lower():
+                print(f"[night] {sym}: {d.get('marketStatus')} — לא סשן לילי")
+                return
+            pd = d.get("primaryData") or {}
+            price = float(str(pd.get("lastSalePrice", "")).replace("$", "").replace(",", ""))
+            chg = float(str(pd.get("percentageChange", "")).replace("%", "").replace("+", "").replace(",", ""))
+            it["night"] = {"price": round(price, 2), "chg": round(chg, 2), "at": int(datetime.now(timezone.utc).timestamp()),
+                           "stamp": pd.get("lastTradeTimestamp")}
+            print(f"[night] {sym}: {price} ({chg:+.2f}%)")
+        except Exception as e:
+            print(f"[night] {sym}: {e}")
+
+
 def main():
     items = []
     for key, label, sym, digits in SYMBOLS:
@@ -197,6 +227,8 @@ def main():
                               "מחיר החוזה כולל בסיס מעל המדד — השינוי לפני הפתיחה = chg בלבד, לא השוואה לסגירה.")
     except Exception as e:
         print(f"[warn] indexEquiv: {e}")
+
+    night_quotes(items)
 
     prev_light = None
     try:
