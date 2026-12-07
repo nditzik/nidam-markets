@@ -3071,3 +3071,7 @@ b.ta-mid, :root:not([data-theme="light"]) b.ta-mid { color: var(--text-soft); }
 
 /* np234 (4.12.2026): הסיבה לצבע של רמזור ה-VIX, גלויה מתחת לשורה */
 .np-vixl-why { font-size: 12px; color: var(--text-soft); margin: -2px 0 6px; text-align: start; }
+
+/* np237 (7.12.2026): מסחר לילי — תג בשעון ותווית "לילי" ברצועת הציטוטים */
+.bd-sess .clock-badge.night, .np-hd2 .clock-badge.night { color: var(--accent); border-color: var(--accent); }
+.bd-nt { font-style: normal; font-size: 12px; font-weight: 600; color: var(--accent); }
