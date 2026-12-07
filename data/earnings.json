@@ -1,9 +1,38 @@
 {
-  "today": "2026-12-07",
-  "todayCount": 2,
-  "todayBig": [],
+  "today": "2026-12-08",
+  "todayCount": 17,
+  "todayBig": [
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys, Inc.",
+      "capB": 76.6
+    },
+    {
+      "ticker": "AZO",
+      "name": "AutoZone, Inc.",
+      "capB": 52.1
+    },
+    {
+      "ticker": "CASY",
+      "name": "Casey's General Stores, Inc.",
+      "capB": 26.6
+    }
+  ],
   "reactions": {
     "days": [
+      {
+        "date": "2026-12-07",
+        "label": "7.12",
+        "items": [
+          {
+            "ticker": "TOL",
+            "name": "Toll Brothers, Inc.",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/TOL.png"
+          }
+        ]
+      },
       {
         "date": "2026-12-03",
         "label": "3.12",
@@ -148,114 +177,86 @@
             "baseDate": "2026-12-01"
           }
         ]
-      },
-      {
-        "date": "2026-12-01",
-        "label": "1.12",
-        "items": [
-          {
-            "ticker": "MRVL",
-            "name": "Marvell Technology, Inc.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/MRVL.png",
-            "logoBg": "dark",
-            "chg": 0.16,
-            "price": 153.92,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
-          },
-          {
-            "ticker": "OKTA",
-            "name": "Okta, Inc. Class A",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/OKTA.png",
-            "logoBg": "dark",
-            "chg": 1.97,
-            "price": 210.34,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
-          },
-          {
-            "ticker": "NTAP",
-            "name": "NetApp, Inc.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/NTAP.png",
-            "logoBg": "dark",
-            "chg": -6.78,
-            "price": 167.55,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
-          },
-          {
-            "ticker": "CPRT",
-            "name": "Copart, Inc.",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/CPRT.png",
-            "chg": -5.38,
-            "price": 30.23,
-            "reactDate": "2026-12-01",
-            "baseDate": "2026-11-30"
-          },
-          {
-            "ticker": "TCOM",
-            "name": "Trip.com Group Ltd. Sponsored ADR",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/TCOM.png",
-            "chg": 0.73,
-            "price": 41.61,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
-          },
-          {
-            "ticker": "MDB",
-            "name": "MongoDB, Inc. Class A",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/MDB.png",
-            "chg": -19.38,
-            "price": 270.88,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
-          }
-        ]
       }
     ]
   },
   "reporting": [
     {
-      "ticker": "TOL",
-      "name": "Toll Brothers, Inc.",
+      "ticker": "SNPS",
+      "name": "Synopsys, Inc.",
       "when": "after",
-      "logo": "data/earnings/logos/TOL.png"
+      "logo": "data/earnings/logos/SNPS.png"
     },
     {
-      "ticker": "FIZZ",
-      "name": "National Beverage Corp.",
+      "ticker": "AZO",
+      "name": "AutoZone, Inc.",
+      "when": "before",
+      "logo": "data/earnings/logos/AZO.png"
+    },
+    {
+      "ticker": "CASY",
+      "name": "Casey's General Stores, Inc.",
+      "when": "after",
+      "logo": "data/earnings/logos/CASY.png"
+    },
+    {
+      "ticker": "SAIL",
+      "name": "SailPoint, Inc.",
+      "when": "before",
+      "logo": "data/earnings/logos/SAIL.png"
+    },
+    {
+      "ticker": "GME",
+      "name": "GameStop Corp. Class A",
       "when": "",
-      "logo": "data/earnings/logos/FIZZ.png"
+      "logo": "data/earnings/logos/GME.png"
+    },
+    {
+      "ticker": "LULU",
+      "name": "lululemon athletica inc.",
+      "when": "after",
+      "logo": "data/earnings/logos/LULU.png"
+    },
+    {
+      "ticker": "CNM",
+      "name": "Core & Main, Inc. Class A",
+      "when": "before",
+      "logo": "data/earnings/logos/CNM.png"
+    },
+    {
+      "ticker": "OLLI",
+      "name": "Ollie's Bargain Outlet Holdings Inc",
+      "when": "before",
+      "logo": "data/earnings/logos/OLLI.png"
+    },
+    {
+      "ticker": "BRZE",
+      "name": "Braze, Inc. Class A",
+      "when": "after",
+      "logo": "data/earnings/logos/BRZE.png"
+    },
+    {
+      "ticker": "AVAV",
+      "name": "AeroVironment, Inc.",
+      "when": "after",
+      "logo": "data/earnings/logos/AVAV.png",
+      "logoBg": "dark"
+    },
+    {
+      "ticker": "KFY",
+      "name": "Korn Ferry",
+      "when": "before",
+      "logo": "data/earnings/logos/KFY.png"
+    },
+    {
+      "ticker": "ASO",
+      "name": "Academy Sports and Outdoors, Inc.",
+      "when": "before",
+      "logo": "data/earnings/logos/ASO.png"
     }
   ],
-  "more": 0,
+  "more": 5,
   "upcoming": [
-    {
-      "date": "2026-12-08",
-      "label": "8/12",
-      "dow": "ג׳",
-      "count": 17,
-      "tickers": [
-        "SNPS",
-        "AZO",
-        "CASY",
-        "SAIL",
-        "GME",
-        "LULU"
-      ]
-    },
     {
       "date": "2026-12-09",
       "label": "9/12",
@@ -498,8 +499,6 @@
     }
   ],
   "window": {
-    "TOL": "2026-12-07",
-    "FIZZ": "2026-12-07",
     "SNPS": "2026-12-08",
     "AZO": "2026-12-08",
     "CASY": "2026-12-08",
@@ -533,10 +532,14 @@
     "VZLA": "2026-12-10",
     "ORCL": "2026-12-14",
     "ABVX": "2026-12-14",
-    "KMTS": "2026-12-14"
+    "KMTS": "2026-12-14",
+    "HEI": "2026-12-15",
+    "NDSN": "2026-12-15",
+    "NAVN": "2026-12-15",
+    "WOR": "2026-12-15"
   },
   "_meta": {
-    "updatedAt": "07/12/2026 23:47",
+    "updatedAt": "08/12/2026 00:01",
     "source": "tradingview"
   }
 }
