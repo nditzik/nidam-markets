@@ -211,11 +211,6 @@ jobs:
         run: python scripts/fetch_market.py
         continue-on-error: true
 
-      # זמני (7.12.2026): מי מחזיר מחיר מהמסחר הלילי? → data/_overnight_probe.json. להסיר אחרי ההחלטה.
-      - name: Probe overnight quotes (temporary)
-        run: python scripts/tools/probe_overnight.py
-        continue-on-error: true
-
       # --- מדדי בורסה בינלאומיים (טאב "שווקים בינלאומיים") ---
       - name: Fetch world indices
         run: python scripts/fetch_world.py
