@@ -1,34 +1,34 @@
 {
-  "generatedAt": "06/12/2026 07:46",
+  "generatedAt": "07/12/2026 06:47",
   "today": [
     {
       "label": "Barchart בוקר",
       "tab": "morning",
-      "time": "06:04",
+      "time": "06:05",
       "arrived": true
     },
     {
       "label": "תדרוך בוקר",
       "tab": "briefing",
-      "time": "06:06",
+      "time": "06:07",
       "arrived": true
     },
     {
       "label": "מדדים",
       "tab": "indices",
-      "time": "07:45",
+      "time": "06:45",
       "arrived": true
     },
     {
       "label": "מומנטום",
       "tab": "momentum",
-      "time": "07:45",
+      "time": "06:45",
       "arrived": true
     },
     {
       "label": "תדרוך אחה\"צ",
       "tab": "briefing",
-      "time": "14:59",
+      "time": "15:00",
       "arrived": false
     },
     {
@@ -48,7 +48,7 @@
     {
       "key": "indices",
       "label": "מדדים",
-      "updatedAt": "06/12/2026 07:45",
+      "updatedAt": "07/12/2026 06:45",
       "ageHours": 0.0,
       "status": "ok",
       "detail": ""
@@ -56,7 +56,7 @@
     {
       "key": "momentum",
       "label": "מומנטום",
-      "updatedAt": "06/12/2026 07:45",
+      "updatedAt": "07/12/2026 06:45",
       "ageHours": 0.0,
       "status": "ok",
       "detail": ""
@@ -64,8 +64,8 @@
     {
       "key": "morning",
       "label": "Barchart בוקר",
-      "updatedAt": "06/12/2026 06:04",
-      "ageHours": 1.7,
+      "updatedAt": "07/12/2026 06:05",
+      "ageHours": 0.7,
       "status": "ok",
       "detail": ""
     },
@@ -73,15 +73,15 @@
       "key": "premkt",
       "label": "Barchart טרום מסחר",
       "updatedAt": "04/12/2026 14:57",
-      "ageHours": 40.8,
+      "ageHours": 63.8,
       "status": "stale",
       "detail": ""
     },
     {
       "key": "briefing",
       "label": "תדרוך משקיעים",
-      "updatedAt": "06/12/2026 06:15",
-      "ageHours": 1.5,
+      "updatedAt": "07/12/2026 06:15",
+      "ageHours": 0.5,
       "status": "ok",
       "detail": ""
     },
@@ -89,21 +89,29 @@
       "key": "candidates",
       "label": "סריקת תיקון",
       "updatedAt": "05/12/2026 05:31",
-      "ageHours": 26.3,
-      "status": "ok",
+      "ageHours": 49.3,
+      "status": "stale",
       "detail": ""
     },
     {
       "key": "advice",
       "label": "בדיקת ניסוח",
-      "status": "ok",
-      "updatedAt": "06/12/2026 07:46",
-      "detail": "בדיקה אוטומטית של ניסוח (לא בדיקה משפטית) · נבדקו 3277 פריטים ב-06/12/2026 07:46 · בתוכן המוצג כרגע לא נמצאו ניסוחים לבדיקה · בארכיון הציבורי 71 מתוך 148 קבצים כוללים ניסוחי מסחר ישנים (מוצגים בנוסחם המקורי, מסומנים 'נוסח ארכיוני') · לא כולל: חלון הניתוח הטכני (נבנה בדפדפן), תדרוכי הבוקר ו-Barchart (תוכן צד שלישי), הודעות הטלגרם, טקסטים קבועים של האתר"
+      "status": "stale",
+      "updatedAt": "07/12/2026 06:47",
+      "detail": "בדיקה אוטומטית של ניסוח (לא בדיקה משפטית) · נבדקו 3341 פריטים ב-07/12/2026 06:47 · נמצאו 1 ניסוחים לבדיקה: הניתוח היומי: «סטופ» · בארכיון הציבורי 71 מתוך 148 קבצים כוללים ניסוחי מסחר ישנים (מוצגים בנוסחם המקורי, מסומנים 'נוסח ארכיוני') · לא כולל: חלון הניתוח הטכני (נבנה בדפדפן), תדרוכי הבוקר ו-Barchart (תוכן צד שלישי), הודעות הטלגרם, טקסטים קבועים של האתר"
     }
   ],
   "adviceLint": {
-    "n": 0,
-    "items": [],
+    "n": 1,
+    "items": [
+      {
+        "where": "הניתוח היומי",
+        "path": ".eventUpdate.tldr",
+        "rule": "תוכנית עסקה",
+        "term": "סטופ",
+        "text": "חרי הסגירה, קוסטקו (COST) ביום חמישי, ולולולמון (LULU) וגיימסטופ (GME) ביום שלישי. ברקע: לפי תדרוך הבוקר, תנועת הספנות במצר"
+      }
+    ],
     "archive": {
       "files": 148,
       "flagged": 71,
@@ -115,7 +123,7 @@
       }
     },
     "scope": {
-      "checked": 3277,
+      "checked": 3341,
       "archiveFiles": 148,
       "archiveBlocks": 18916,
       "includes": [
