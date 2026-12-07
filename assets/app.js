@@ -114,7 +114,7 @@
     var cells = order.map(function (k) { return by[k]; }).filter(Boolean).slice(0, 10);
     el.innerHTML = cells.map(function (it) {
       var c = it.chg, cls = c > 0 ? "up" : (c < 0 ? "down" : "");
-      return '<div class="bd-q"><span class="l">' + esc(it.label) + (it.key === "vix" ? " " + vlDot(data && data.vixLight) : "") + "</span>" +
+      return '<div class="bd-q"><span class="l">' + esc(it.label) + (it.key === "vix" ? " " + vlDot(data && data.vixLight) : "") + (it.night ? ' <i class="bd-nt" title="מחיר מהמסחר הלילי — מחזורים דלים, פחות מייצג">לילי</i>' : "") + "</span>" +
         '<span class="v"><span class="num p" dir="ltr">' + (Math.abs(it.price) >= 1000 ? Number(it.price).toLocaleString("en-US", { maximumFractionDigits: 2 }) : fmtQuote(it.price)) + "</span>" +
         (c == null ? "" : '<span class="num c ' + cls + '" dir="ltr">' + (c > 0 ? "+" : c < 0 ? "−" : "") + Math.abs(Number(c)).toFixed(2) + "%</span>") + "</span></div>";
     }).join("");
@@ -149,7 +149,7 @@
     ];
     var byKey = {};
     TICKD.items.forEach(function (it) { byKey[it.key] = it; });
-    var ses = jsSession();
+    var ses = jsSession(), night = nightSession();
     // np193 (10.11.2026): הסורק של TradingView היה קפוא על סגירת אתמול במניות ובתעודות סל (SPY ‎+2.37%‎ כשהיה ‎−0.3%‎).
     // np194 (איציק: "גם אג"ח, ברנט, דולר"): בקשה אחת ל-Yahoo דרך ה-Worker (/quotes, מטמון דקה) לכל הרצועה.
     // ראשי מ-Yahoo: SPY/QQQ/IWM/VIX/DXY + אג"ח 10Y (לא היה בסורק — עד עכשיו 15 דק' מהקובץ) + ברנט.
@@ -160,8 +160,9 @@
     reqs = reqs.filter(function (r) { return onFail.indexOf(r) < 0; });
     yqLive(Object.keys(YQK)).then(function (q) {
       Object.keys(YQK).forEach(function (s) {
-        var k = YQK[s], it = byKey[k], v = yqPick(q[s], ses);
+        var k = YQK[s], it = byKey[k], v = yqPick(q[s], ses, night && !Y_BACKUP[k]);
         if (!it || !v || (Y_BACKUP[k] && sOk[k])) return;
+        it.night = !!v[2];
         if (!Y_BACKUP[k]) yOk[k] = 1;
         it.price = v[0]; if (v[1] != null) it.chg = Math.round(v[1] * 100) / 100;
       });
@@ -201,8 +202,11 @@
       .then(function (d) { if (!d || !d.quotes || !Object.keys(d.quotes).length) throw new Error("empty"); return d.quotes; });
   }
   // לפני הפתיחה/אחרי הסגירה — מחיר הפרה/אפטר אם יש (כמו בסורק); אחרת המסחר הרציף האחרון
-  function yqPick(q, ses) {
+  // np237 (7.12.2026, איציק: "כן, כולל מחירים ליליים ברצועה"): בסשן הלילי של נאסד"ק (21:00–04:00 ניו יורק)
+  // מחיר המסחר המורחב מוצג רק כשהנר שלו טרי (עד 30 דק') — אחרת זה האפטר-מרקט של אתמול, ונשארת הסגירה.
+  function yqPick(q, ses, night) {
     if (!q || q.price == null) return null;
+    if (night) return (q.extChg != null && q.et && Date.now() / 1000 - q.et < 1800) ? [q.ext, q.extChg, 1] : [q.price, q.chg];
     if ((ses === "pre" || ses === "post") && q.extChg != null) return [q.ext, q.extChg];
     return [q.price, q.chg];
   }
@@ -1028,7 +1032,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np236";
+  var TA_VER = "np237";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
@@ -1519,8 +1523,10 @@
       timeEl.textContent = pad(Math.floor(s / 3600)) + ":" + pad(Math.floor((s % 3600) / 60)) + ":" + pad(s % 60);
       document.getElementById("clock-label").textContent = g.label;
       var b = document.getElementById("clock-badge");
-      b.textContent = g.open ? "● המסחר פתוח" : "המסחר סגור";
-      b.className = "clock-badge " + (g.open ? "open" : "closed");
+      var ng = !g.open && nightSession();
+      b.textContent = g.open ? "● המסחר פתוח" : (ng ? "● מסחר לילי" : "המסחר סגור");
+      b.className = "clock-badge " + (g.open ? "open" : (ng ? "night" : "closed"));
+      b.title = ng ? "הסשן הלילי של נאסד\"ק (04:00–11:00 שעון ישראל) — מחזורים דלים; המסחר הרגיל נפתח ב-" + hhmm(atTime(new Date(), OPEN_T)) : "";
     }
     tick(); setInterval(tick, 1000);
   }
@@ -1784,6 +1790,13 @@
 
   /* ציטוטים חיים למניות במוקד — ישירות מהסורק של TradingView (CORS פתוח; body כ-text/plain) */
   var FOCUSQ = {}, FOCUS_SYMS = "", FHIST = null;
+  // np237: הסשן הלילי של נאסד"ק (23/5, מ-6.12.2026) — 21:00 עד 04:00 ניו יורק, בלילה שלפני יום מסחר
+  function nightSession() {
+    var now = new Date();
+    if (!tradingDay(now)) return false;
+    var pre = atTime(now, PRE_T);
+    return now < pre && now >= new Date(pre.getTime() - 7 * 3600000);
+  }
   function jsSession() {
     var now = new Date();
     if (!tradingDay(now)) return "closed";
