@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "updatedAt": "08/12/2026 02:46",
+  "updatedAt": "08/12/2026 03:02",
   "aheadDays": 14,
   "ver": 3,
   "source": "TradingView (מועדים) · Yahoo Finance (אנליסטים, אופציות, נרות)"
@@ -636,12 +636,18 @@
      "ptPrev": 400.0
     }
    ],
+   "yahooDate": "2026-12-09",
+   "analystsAt": "2026-12-08T01:02+00:00",
    "price": {
-    "close": 310.09,
-    "date": "2026-12-07",
+    "close": 317.18,
+    "date": "2026-12-04",
     "high52": 481.57,
-    "ma50": 336.55,
+    "ma50": 337.4,
     "series": [
+     [
+      "2026-08-13",
+      417.82
+     ],
      [
       "2026-08-14",
       392.99
@@ -957,20 +963,15 @@
      [
       "2026-12-04",
       317.18
-     ],
-     [
-      "2026-12-07",
-      310.09
      ]
     ],
-    "off52": -35.6,
+    "off52": -34.1,
     "since": {
      "from": "2026-09-02",
-     "chg": -15.6
+     "chg": -13.6,
+     "spy": -4.8
     }
    },
-   "analystsAt": "2026-12-07T18:48+00:00",
-   "yahooDate": "2026-12-09",
    "options": {
     "asOf": "07/12 22:46",
     "price": 309.6,
@@ -3472,9 +3473,9 @@
    "when": null
   },
   {
-   "sym": "MRK",
+   "sym": "GOOGL",
    "date": "2027-02-02",
-   "when": "before"
+   "when": null
   },
   {
    "sym": "AMD",
@@ -3482,14 +3483,14 @@
    "when": null
   },
   {
-   "sym": "GOOGL",
+   "sym": "MRK",
    "date": "2027-02-02",
-   "when": null
+   "when": "before"
   },
   {
-   "sym": "BSX",
+   "sym": "NVO",
    "date": "2027-02-03",
-   "when": null
+   "when": "before"
   },
   {
    "sym": "META",
