@@ -1,6 +1,6 @@
 {
   "today": "2026-12-08",
-  "todayCount": 19,
+  "todayCount": 20,
   "todayBig": [
     {
       "ticker": "SNPS",
@@ -11,6 +11,11 @@
       "ticker": "AZO",
       "name": "AutoZone, Inc.",
       "capB": 52.1
+    },
+    {
+      "ticker": "SUNB",
+      "name": "Sunbelt Rentals Holdings Inc",
+      "capB": 33.0
     },
     {
       "ticker": "CASY",
@@ -28,8 +33,12 @@
             "ticker": "TOL",
             "name": "Toll Brothers, Inc.",
             "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/TOL.png"
+            "status": "live",
+            "logo": "data/earnings/logos/TOL.png",
+            "chg": -4.44,
+            "price": 138.23,
+            "reactDate": "2026-12-08",
+            "baseDate": "2026-12-07"
           }
         ]
       },
@@ -194,6 +203,12 @@
       "logo": "data/earnings/logos/AZO.png"
     },
     {
+      "ticker": "SUNB",
+      "name": "Sunbelt Rentals Holdings Inc",
+      "when": "before",
+      "logo": "data/earnings/logos/SUNB.png"
+    },
+    {
       "ticker": "CASY",
       "name": "Casey's General Stores, Inc.",
       "when": "after",
@@ -247,28 +262,22 @@
       "name": "Korn Ferry",
       "when": "before",
       "logo": "data/earnings/logos/KFY.png"
-    },
-    {
-      "ticker": "ASO",
-      "name": "Academy Sports and Outdoors, Inc.",
-      "when": "before",
-      "logo": "data/earnings/logos/ASO.png"
     }
   ],
-  "more": 7,
+  "more": 8,
   "upcoming": [
     {
       "date": "2026-12-09",
       "label": "9/12",
       "dow": "ד׳",
-      "count": 6,
+      "count": 7,
       "tickers": [
         "AVGO",
         "ADBE",
         "CHWY",
+        "NAVN",
         "CPB",
-        "MTN",
-        "PLAB"
+        "MTN"
       ]
     },
     {
@@ -305,7 +314,7 @@
       "date": "2026-12-08",
       "dow": "שלישי",
       "label": "8.12",
-      "total": 19,
+      "total": 20,
       "companies": [
         {
           "ticker": "SNPS",
@@ -318,6 +327,12 @@
           "name": "AutoZone, Inc.",
           "when": "before",
           "logo": "data/earnings/logos/AZO.png"
+        },
+        {
+          "ticker": "SUNB",
+          "name": "Sunbelt Rentals Holdings Inc",
+          "when": "before",
+          "logo": "data/earnings/logos/SUNB.png"
         },
         {
           "ticker": "CASY",
@@ -373,12 +388,6 @@
           "name": "Korn Ferry",
           "when": "before",
           "logo": "data/earnings/logos/KFY.png"
-        },
-        {
-          "ticker": "ASO",
-          "name": "Academy Sports and Outdoors, Inc.",
-          "when": "before",
-          "logo": "data/earnings/logos/ASO.png"
         }
       ]
     },
@@ -386,7 +395,7 @@
       "date": "2026-12-09",
       "dow": "רביעי",
       "label": "9.12",
-      "total": 6,
+      "total": 7,
       "companies": [
         {
           "ticker": "AVGO",
@@ -406,6 +415,12 @@
           "when": "before",
           "logo": "data/earnings/logos/CHWY.png",
           "logoBg": "dark"
+        },
+        {
+          "ticker": "NAVN",
+          "name": "Navan, Inc. Class A",
+          "when": "",
+          "logo": "data/earnings/logos/NAVN.png"
         },
         {
           "ticker": "CPB",
@@ -489,6 +504,7 @@
   "window": {
     "SNPS": "2026-12-08",
     "AZO": "2026-12-08",
+    "SUNB": "2026-12-08",
     "CASY": "2026-12-08",
     "SAIL": "2026-12-08",
     "GME": "2026-12-08",
@@ -503,12 +519,13 @@
     "FIZZ": "2026-12-08",
     "BRC": "2026-12-08",
     "UNFI": "2026-12-08",
-    "WLY": "2026-12-08",
     "WLYB": "2026-12-08",
+    "WLY": "2026-12-08",
     "GIII": "2026-12-08",
     "AVGO": "2026-12-09",
     "ADBE": "2026-12-09",
     "CHWY": "2026-12-09",
+    "NAVN": "2026-12-09",
     "CPB": "2026-12-09",
     "MTN": "2026-12-09",
     "PLAB": "2026-12-09",
@@ -524,11 +541,10 @@
     "KMTS": "2026-12-14",
     "HEI": "2026-12-15",
     "NDSN": "2026-12-15",
-    "NAVN": "2026-12-15",
     "WOR": "2026-12-15"
   },
   "_meta": {
-    "updatedAt": "08/12/2026 16:16",
+    "updatedAt": "08/12/2026 16:32",
     "source": "tradingview"
   }
 }
