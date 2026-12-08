@@ -42,6 +42,8 @@ TRACK = {
     "Core PCE Price Index MoM":     ("PCE ליבה חודשי",    "%", -1),
     "Core PCE Price Index YoY":     ("PCE ליבה שנתי",     "%", -1),
     "Fed Interest Rate Decision":   ("ריבית הפד",         "%", 0),
+    # 8.12.2026: היומן של TradingView קורא להחלטה "Interest Rate" (נמצא ב-_meta.fedTitles) — לכן 9.12 לא נכנסה
+    "Interest Rate":                ("ריבית הפד",         "%", 0),
     "GDP Growth Rate QoQ Adv":      ("תמ\"ג רבעוני (ראשוני)", "%", +1),
     "GDP Growth Rate QoQ 2nd Est":  ("תמ\"ג רבעוני (עדכון)",  "%", +1),
     "GDP Growth Rate QoQ Final":    ("תמ\"ג רבעוני (סופי)",   "%", +1),
