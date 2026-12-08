@@ -1,21 +1,26 @@
 {
   "today": "2026-12-08",
-  "todayCount": 17,
+  "todayCount": 20,
   "todayBig": [
     {
       "ticker": "SNPS",
       "name": "Synopsys, Inc.",
-      "capB": 76.6
+      "capB": 78.5
     },
     {
       "ticker": "AZO",
       "name": "AutoZone, Inc.",
-      "capB": 52.1
+      "capB": 50.0
+    },
+    {
+      "ticker": "SUNB",
+      "name": "Sunbelt Rentals Holdings Inc",
+      "capB": 34.6
     },
     {
       "ticker": "CASY",
       "name": "Casey's General Stores, Inc.",
-      "capB": 26.6
+      "capB": 26.5
     }
   ],
   "reactions": {
@@ -28,8 +33,12 @@
             "ticker": "TOL",
             "name": "Toll Brothers, Inc.",
             "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/TOL.png"
+            "status": "live",
+            "logo": "data/earnings/logos/TOL.png",
+            "chg": -4.68,
+            "price": 137.87,
+            "reactDate": "2026-12-08",
+            "baseDate": "2026-12-07"
           }
         ]
       },
@@ -166,15 +175,15 @@
             "baseDate": "2026-12-02"
           },
           {
-            "ticker": "DCI",
-            "name": "Donaldson Company, Inc.",
-            "when": "before",
+            "ticker": "FIVE",
+            "name": "Five Below, Inc.",
+            "when": "after",
             "status": "final",
-            "logo": "data/earnings/logos/DCI.png",
-            "chg": 6.27,
-            "price": 90.87,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
+            "logo": "data/earnings/logos/FIVE.png",
+            "chg": 3.24,
+            "price": 213.97,
+            "reactDate": "2026-12-03",
+            "baseDate": "2026-12-02"
           }
         ]
       }
@@ -192,6 +201,12 @@
       "name": "AutoZone, Inc.",
       "when": "before",
       "logo": "data/earnings/logos/AZO.png"
+    },
+    {
+      "ticker": "SUNB",
+      "name": "Sunbelt Rentals Holdings Inc",
+      "when": "before",
+      "logo": "data/earnings/logos/SUNB.png"
     },
     {
       "ticker": "CASY",
@@ -247,15 +262,9 @@
       "name": "Korn Ferry",
       "when": "before",
       "logo": "data/earnings/logos/KFY.png"
-    },
-    {
-      "ticker": "ASO",
-      "name": "Academy Sports and Outdoors, Inc.",
-      "when": "before",
-      "logo": "data/earnings/logos/ASO.png"
     }
   ],
-  "more": 5,
+  "more": 8,
   "upcoming": [
     {
       "date": "2026-12-09",
@@ -266,9 +275,9 @@
         "AVGO",
         "ADBE",
         "CHWY",
+        "NAVN",
         "CPB",
-        "MTN",
-        "THO"
+        "MTN"
       ]
     },
     {
@@ -305,7 +314,7 @@
       "date": "2026-12-08",
       "dow": "שלישי",
       "label": "8.12",
-      "total": 17,
+      "total": 20,
       "companies": [
         {
           "ticker": "SNPS",
@@ -318,6 +327,12 @@
           "name": "AutoZone, Inc.",
           "when": "before",
           "logo": "data/earnings/logos/AZO.png"
+        },
+        {
+          "ticker": "SUNB",
+          "name": "Sunbelt Rentals Holdings Inc",
+          "when": "before",
+          "logo": "data/earnings/logos/SUNB.png"
         },
         {
           "ticker": "CASY",
@@ -373,12 +388,6 @@
           "name": "Korn Ferry",
           "when": "before",
           "logo": "data/earnings/logos/KFY.png"
-        },
-        {
-          "ticker": "ASO",
-          "name": "Academy Sports and Outdoors, Inc.",
-          "when": "before",
-          "logo": "data/earnings/logos/ASO.png"
         }
       ]
     },
@@ -408,6 +417,12 @@
           "logoBg": "dark"
         },
         {
+          "ticker": "NAVN",
+          "name": "Navan, Inc. Class A",
+          "when": "",
+          "logo": "data/earnings/logos/NAVN.png"
+        },
+        {
           "ticker": "CPB",
           "name": "Campbell's Company",
           "when": "before",
@@ -418,12 +433,6 @@
           "name": "Vail Resorts, Inc.",
           "when": "after",
           "logo": "data/earnings/logos/MTN.png"
-        },
-        {
-          "ticker": "THO",
-          "name": "Thor Industries, Inc.",
-          "when": "",
-          "logo": "data/earnings/logos/THO.png"
         },
         {
           "ticker": "PLAB",
@@ -495,6 +504,7 @@
   "window": {
     "SNPS": "2026-12-08",
     "AZO": "2026-12-08",
+    "SUNB": "2026-12-08",
     "CASY": "2026-12-08",
     "SAIL": "2026-12-08",
     "GME": "2026-12-08",
@@ -504,18 +514,20 @@
     "BRZE": "2026-12-08",
     "AVAV": "2026-12-08",
     "KFY": "2026-12-08",
-    "ASO": "2026-12-08",
     "BRC": "2026-12-08",
+    "FIZZ": "2026-12-08",
+    "ASO": "2026-12-08",
+    "THO": "2026-12-08",
     "UNFI": "2026-12-08",
-    "WLYB": "2026-12-08",
     "WLY": "2026-12-08",
+    "WLYB": "2026-12-08",
     "GIII": "2026-12-08",
     "AVGO": "2026-12-09",
     "ADBE": "2026-12-09",
     "CHWY": "2026-12-09",
+    "NAVN": "2026-12-09",
     "CPB": "2026-12-09",
     "MTN": "2026-12-09",
-    "THO": "2026-12-09",
     "PLAB": "2026-12-09",
     "COST": "2026-12-10",
     "CIEN": "2026-12-10",
@@ -529,11 +541,10 @@
     "KMTS": "2026-12-14",
     "HEI": "2026-12-15",
     "NDSN": "2026-12-15",
-    "NAVN": "2026-12-15",
     "WOR": "2026-12-15"
   },
   "_meta": {
-    "updatedAt": "08/12/2026 07:02",
+    "updatedAt": "08/12/2026 19:18",
     "source": "tradingview"
   }
 }
