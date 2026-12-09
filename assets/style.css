@@ -3075,3 +3075,9 @@ b.ta-mid, :root:not([data-theme="light"]) b.ta-mid { color: var(--text-soft); }
 /* np237 (7.12.2026): מסחר לילי — תג בשעון ותווית "לילי" ברצועת הציטוטים */
 .bd-sess .clock-badge.night, .np-hd2 .clock-badge.night { color: var(--accent); border-color: var(--accent); }
 .bd-nt { font-style: normal; font-size: 12px; font-weight: 600; color: var(--accent); }
+
+/* np239 (9.12.2026) — image.kind "chart" בכתבת המגזין: גרף שלם (contain, בלי חיתוך), רחב יותר; בלי עיגול בשורה המכווצת. */
+.mg-pic.chart { width: 340px; }
+.mg-teaser .mg-pic.chart { width: 280px; }
+.mg-pic.chart img { flex: none; height: auto; min-height: 0; max-height: none; object-fit: contain; }
+@media (max-width: 700px) { .mg-pic.chart, .mg-teaser .mg-pic.chart { width: 100%; } .mg-pic.chart img { height: auto; max-height: none; } }
