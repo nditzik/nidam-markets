@@ -5,12 +5,12 @@
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
-      "capB": 1485.9
+      "capB": 1510.2
     },
     {
       "ticker": "ADBE",
       "name": "Adobe Inc.",
-      "capB": 81.4
+      "capB": 81.0
     }
   ],
   "reactions": {
@@ -23,43 +23,67 @@
             "ticker": "SNPS",
             "name": "Synopsys, Inc.",
             "when": "after",
-            "status": "na",
-            "logo": "data/earnings/logos/SNPS.png"
+            "status": "final",
+            "logo": "data/earnings/logos/SNPS.png",
+            "chg": 8.94,
+            "price": 457.33,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
           },
           {
             "ticker": "AZO",
             "name": "AutoZone, Inc.",
             "when": "before",
-            "status": "na",
-            "logo": "data/earnings/logos/AZO.png"
+            "status": "final",
+            "logo": "data/earnings/logos/AZO.png",
+            "chg": -6.74,
+            "price": 3018.95,
+            "reactDate": "2026-12-08",
+            "baseDate": "2026-12-07"
           },
           {
             "ticker": "SUNB",
             "name": "Sunbelt Rentals Holdings Inc",
             "when": "before",
-            "status": "na",
-            "logo": "data/earnings/logos/SUNB.png"
+            "status": "final",
+            "logo": "data/earnings/logos/SUNB.png",
+            "chg": 3.93,
+            "price": 83.81,
+            "reactDate": "2026-12-08",
+            "baseDate": "2026-12-07"
           },
           {
             "ticker": "CASY",
             "name": "Casey's General Stores, Inc.",
             "when": "after",
-            "status": "na",
-            "logo": "data/earnings/logos/CASY.png"
+            "status": "final",
+            "logo": "data/earnings/logos/CASY.png",
+            "chg": 2.42,
+            "price": 737.91,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
           },
           {
             "ticker": "SAIL",
             "name": "SailPoint, Inc.",
             "when": "before",
-            "status": "na",
-            "logo": "data/earnings/logos/SAIL.png"
+            "status": "final",
+            "logo": "data/earnings/logos/SAIL.png",
+            "chg": 11.12,
+            "price": 26.19,
+            "reactDate": "2026-12-08",
+            "baseDate": "2026-12-07"
           },
           {
             "ticker": "GME",
             "name": "GameStop Corp. Class A",
             "when": "after",
-            "status": "na",
-            "logo": "data/earnings/logos/GME.png"
+            "status": "final",
+            "logo": "data/earnings/logos/GME.png",
+            "chg": -0.31,
+            "price": 25.33,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
           }
         ]
       },
@@ -71,8 +95,12 @@
             "ticker": "TOL",
             "name": "Toll Brothers, Inc.",
             "when": "after",
-            "status": "na",
-            "logo": "data/earnings/logos/TOL.png"
+            "status": "final",
+            "logo": "data/earnings/logos/TOL.png",
+            "chg": -5.48,
+            "price": 136.71,
+            "reactDate": "2026-12-08",
+            "baseDate": "2026-12-07"
           }
         ]
       },
@@ -84,44 +112,68 @@
             "ticker": "RY",
             "name": "Royal Bank of Canada",
             "when": "before",
-            "status": "na",
-            "logo": "data/earnings/logos/RY.png"
+            "status": "final",
+            "logo": "data/earnings/logos/RY.png",
+            "chg": -0.48,
+            "price": 187.5,
+            "reactDate": "2026-12-03",
+            "baseDate": "2026-12-02"
           },
           {
             "ticker": "TD",
             "name": "Toronto-Dominion Bank",
             "when": "before",
-            "status": "na",
-            "logo": "data/earnings/logos/TD.png"
+            "status": "final",
+            "logo": "data/earnings/logos/TD.png",
+            "chg": -4.13,
+            "price": 112.47,
+            "reactDate": "2026-12-03",
+            "baseDate": "2026-12-02"
           },
           {
             "ticker": "CM",
             "name": "Canadian Imperial Bank of Commerce",
             "when": "before",
-            "status": "na",
-            "logo": "data/earnings/logos/CM.png"
+            "status": "final",
+            "logo": "data/earnings/logos/CM.png",
+            "chg": 3.42,
+            "price": 108.89,
+            "reactDate": "2026-12-03",
+            "baseDate": "2026-12-02"
           },
           {
             "ticker": "VEEV",
             "name": "Veeva Systems Inc. Class A",
             "when": "after",
-            "status": "na",
-            "logo": "data/earnings/logos/VEEV.png"
+            "status": "final",
+            "logo": "data/earnings/logos/VEEV.png",
+            "chg": 2.71,
+            "price": 274.73,
+            "reactDate": "2026-12-04",
+            "baseDate": "2026-12-03"
           },
           {
             "ticker": "KR",
             "name": "Kroger Co.",
             "when": "before",
-            "status": "na",
+            "status": "final",
             "logo": "data/earnings/logos/KR.png",
-            "logoBg": "dark"
+            "logoBg": "dark",
+            "chg": 1.21,
+            "price": 67.75,
+            "reactDate": "2026-12-03",
+            "baseDate": "2026-12-02"
           },
           {
             "ticker": "DG",
             "name": "Dollar General Corporation",
             "when": "before",
-            "status": "na",
-            "logo": "data/earnings/logos/DG.png"
+            "status": "final",
+            "logo": "data/earnings/logos/DG.png",
+            "chg": 0.53,
+            "price": 134.02,
+            "reactDate": "2026-12-03",
+            "baseDate": "2026-12-02"
           }
         ]
       }
@@ -410,7 +462,7 @@
     "MLKN": "2026-12-16"
   },
   "_meta": {
-    "updatedAt": "09/12/2026 23:01",
+    "updatedAt": "09/12/2026 23:16",
     "source": "tradingview"
   }
 }
