@@ -1,30 +1,80 @@
 {
-  "today": "2026-12-08",
-  "todayCount": 20,
+  "today": "2026-12-09",
+  "todayCount": 6,
   "todayBig": [
     {
-      "ticker": "SNPS",
-      "name": "Synopsys, Inc.",
-      "capB": 78.5
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "capB": 1489.6
     },
     {
-      "ticker": "AZO",
-      "name": "AutoZone, Inc.",
-      "capB": 50.0
-    },
-    {
-      "ticker": "SUNB",
-      "name": "Sunbelt Rentals Holdings Inc",
-      "capB": 34.6
-    },
-    {
-      "ticker": "CASY",
-      "name": "Casey's General Stores, Inc.",
-      "capB": 26.5
+      "ticker": "ADBE",
+      "name": "Adobe Inc.",
+      "capB": 85.8
     }
   ],
   "reactions": {
     "days": [
+      {
+        "date": "2026-12-08",
+        "label": "8.12",
+        "items": [
+          {
+            "ticker": "SNPS",
+            "name": "Synopsys, Inc.",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/SNPS.png"
+          },
+          {
+            "ticker": "AZO",
+            "name": "AutoZone, Inc.",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/AZO.png",
+            "chg": -6.74,
+            "price": 3018.95,
+            "reactDate": "2026-12-08",
+            "baseDate": "2026-12-07"
+          },
+          {
+            "ticker": "SUNB",
+            "name": "Sunbelt Rentals Holdings Inc",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/SUNB.png",
+            "chg": 3.93,
+            "price": 83.81,
+            "reactDate": "2026-12-08",
+            "baseDate": "2026-12-07"
+          },
+          {
+            "ticker": "CASY",
+            "name": "Casey's General Stores, Inc.",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/CASY.png"
+          },
+          {
+            "ticker": "SAIL",
+            "name": "SailPoint, Inc.",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/SAIL.png",
+            "chg": 11.12,
+            "price": 26.19,
+            "reactDate": "2026-12-08",
+            "baseDate": "2026-12-07"
+          },
+          {
+            "ticker": "GME",
+            "name": "GameStop Corp. Class A",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/GME.png"
+          }
+        ]
+      },
       {
         "date": "2026-12-07",
         "label": "7.12",
@@ -33,10 +83,10 @@
             "ticker": "TOL",
             "name": "Toll Brothers, Inc.",
             "when": "after",
-            "status": "live",
+            "status": "final",
             "logo": "data/earnings/logos/TOL.png",
-            "chg": -4.68,
-            "price": 137.87,
+            "chg": -5.48,
+            "price": 136.71,
             "reactDate": "2026-12-08",
             "baseDate": "2026-12-07"
           }
@@ -114,172 +164,50 @@
             "baseDate": "2026-12-02"
           }
         ]
-      },
-      {
-        "date": "2026-12-02",
-        "label": "2.12",
-        "items": [
-          {
-            "ticker": "CRM",
-            "name": "Salesforce, Inc.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/CRM.png",
-            "chg": -4.93,
-            "price": 182.88,
-            "reactDate": "2026-12-03",
-            "baseDate": "2026-12-02"
-          },
-          {
-            "ticker": "BMO",
-            "name": "Bank of Montreal",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/BMO.png",
-            "chg": 4.13,
-            "price": 162.81,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
-          },
-          {
-            "ticker": "SNOW",
-            "name": "Snowflake, Inc.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/SNOW.png",
-            "chg": -5.07,
-            "price": 283.61,
-            "reactDate": "2026-12-03",
-            "baseDate": "2026-12-02"
-          },
-          {
-            "ticker": "BNS",
-            "name": "Bank of Nova Scotia",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/BNS.png",
-            "chg": -0.06,
-            "price": 84.16,
-            "reactDate": "2026-12-02",
-            "baseDate": "2026-12-01"
-          },
-          {
-            "ticker": "NTSK",
-            "name": "Netskope, Inc. Class A",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/NTSK.png",
-            "chg": 30.76,
-            "price": 37.03,
-            "reactDate": "2026-12-03",
-            "baseDate": "2026-12-02"
-          },
-          {
-            "ticker": "FIVE",
-            "name": "Five Below, Inc.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/FIVE.png",
-            "chg": 3.24,
-            "price": 213.97,
-            "reactDate": "2026-12-03",
-            "baseDate": "2026-12-02"
-          }
-        ]
       }
     ]
   },
   "reporting": [
     {
-      "ticker": "SNPS",
-      "name": "Synopsys, Inc.",
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
       "when": "after",
-      "logo": "data/earnings/logos/SNPS.png"
+      "logo": "data/earnings/logos/AVGO.png"
     },
     {
-      "ticker": "AZO",
-      "name": "AutoZone, Inc.",
-      "when": "before",
-      "logo": "data/earnings/logos/AZO.png"
-    },
-    {
-      "ticker": "SUNB",
-      "name": "Sunbelt Rentals Holdings Inc",
-      "when": "before",
-      "logo": "data/earnings/logos/SUNB.png"
-    },
-    {
-      "ticker": "CASY",
-      "name": "Casey's General Stores, Inc.",
+      "ticker": "ADBE",
+      "name": "Adobe Inc.",
       "when": "after",
-      "logo": "data/earnings/logos/CASY.png"
+      "logo": "data/earnings/logos/ADBE.png"
     },
     {
-      "ticker": "SAIL",
-      "name": "SailPoint, Inc.",
+      "ticker": "CHWY",
+      "name": "Chewy, Inc. Class A",
       "when": "before",
-      "logo": "data/earnings/logos/SAIL.png"
-    },
-    {
-      "ticker": "GME",
-      "name": "GameStop Corp. Class A",
-      "when": "",
-      "logo": "data/earnings/logos/GME.png"
-    },
-    {
-      "ticker": "LULU",
-      "name": "lululemon athletica inc.",
-      "when": "after",
-      "logo": "data/earnings/logos/LULU.png"
-    },
-    {
-      "ticker": "CNM",
-      "name": "Core & Main, Inc. Class A",
-      "when": "before",
-      "logo": "data/earnings/logos/CNM.png"
-    },
-    {
-      "ticker": "OLLI",
-      "name": "Ollie's Bargain Outlet Holdings Inc",
-      "when": "before",
-      "logo": "data/earnings/logos/OLLI.png"
-    },
-    {
-      "ticker": "BRZE",
-      "name": "Braze, Inc. Class A",
-      "when": "after",
-      "logo": "data/earnings/logos/BRZE.png"
-    },
-    {
-      "ticker": "AVAV",
-      "name": "AeroVironment, Inc.",
-      "when": "after",
-      "logo": "data/earnings/logos/AVAV.png",
+      "logo": "data/earnings/logos/CHWY.png",
       "logoBg": "dark"
     },
     {
-      "ticker": "KFY",
-      "name": "Korn Ferry",
+      "ticker": "CPB",
+      "name": "Campbell's Company",
       "when": "before",
-      "logo": "data/earnings/logos/KFY.png"
+      "logo": "data/earnings/logos/CPB.png"
+    },
+    {
+      "ticker": "MTN",
+      "name": "Vail Resorts, Inc.",
+      "when": "after",
+      "logo": "data/earnings/logos/MTN.png"
+    },
+    {
+      "ticker": "PLAB",
+      "name": "Photronics, Inc.",
+      "when": "before",
+      "logo": "data/earnings/logos/PLAB.png"
     }
   ],
-  "more": 8,
+  "more": 0,
   "upcoming": [
-    {
-      "date": "2026-12-09",
-      "label": "9/12",
-      "dow": "ד׳",
-      "count": 7,
-      "tickers": [
-        "AVGO",
-        "ADBE",
-        "CHWY",
-        "NAVN",
-        "CPB",
-        "MTN"
-      ]
-    },
     {
       "date": "2026-12-10",
       "label": "10/12",
@@ -349,7 +277,7 @@
         {
           "ticker": "GME",
           "name": "GameStop Corp. Class A",
-          "when": "",
+          "when": "after",
           "logo": "data/earnings/logos/GME.png"
         },
         {
@@ -357,6 +285,12 @@
           "name": "lululemon athletica inc.",
           "when": "after",
           "logo": "data/earnings/logos/LULU.png"
+        },
+        {
+          "ticker": "NAVN",
+          "name": "Navan, Inc. Class A",
+          "when": "after",
+          "logo": "data/earnings/logos/NAVN.png"
         },
         {
           "ticker": "CNM",
@@ -382,12 +316,6 @@
           "when": "after",
           "logo": "data/earnings/logos/AVAV.png",
           "logoBg": "dark"
-        },
-        {
-          "ticker": "KFY",
-          "name": "Korn Ferry",
-          "when": "before",
-          "logo": "data/earnings/logos/KFY.png"
         }
       ]
     },
@@ -395,7 +323,7 @@
       "date": "2026-12-09",
       "dow": "רביעי",
       "label": "9.12",
-      "total": 7,
+      "total": 6,
       "companies": [
         {
           "ticker": "AVGO",
@@ -415,12 +343,6 @@
           "when": "before",
           "logo": "data/earnings/logos/CHWY.png",
           "logoBg": "dark"
-        },
-        {
-          "ticker": "NAVN",
-          "name": "Navan, Inc. Class A",
-          "when": "",
-          "logo": "data/earnings/logos/NAVN.png"
         },
         {
           "ticker": "CPB",
@@ -502,30 +424,9 @@
     }
   ],
   "window": {
-    "SNPS": "2026-12-08",
-    "AZO": "2026-12-08",
-    "SUNB": "2026-12-08",
-    "CASY": "2026-12-08",
-    "SAIL": "2026-12-08",
-    "GME": "2026-12-08",
-    "LULU": "2026-12-08",
-    "CNM": "2026-12-08",
-    "OLLI": "2026-12-08",
-    "BRZE": "2026-12-08",
-    "AVAV": "2026-12-08",
-    "KFY": "2026-12-08",
-    "BRC": "2026-12-08",
-    "FIZZ": "2026-12-08",
-    "ASO": "2026-12-08",
-    "THO": "2026-12-08",
-    "UNFI": "2026-12-08",
-    "WLY": "2026-12-08",
-    "WLYB": "2026-12-08",
-    "GIII": "2026-12-08",
     "AVGO": "2026-12-09",
     "ADBE": "2026-12-09",
     "CHWY": "2026-12-09",
-    "NAVN": "2026-12-09",
     "CPB": "2026-12-09",
     "MTN": "2026-12-09",
     "PLAB": "2026-12-09",
@@ -541,10 +442,15 @@
     "KMTS": "2026-12-14",
     "HEI": "2026-12-15",
     "NDSN": "2026-12-15",
-    "WOR": "2026-12-15"
+    "WOR": "2026-12-15",
+    "JBL": "2026-12-16",
+    "LEN": "2026-12-16",
+    "TTC": "2026-12-16",
+    "ABM": "2026-12-16",
+    "MLKN": "2026-12-16"
   },
   "_meta": {
-    "updatedAt": "08/12/2026 19:18",
+    "updatedAt": "09/12/2026 06:16",
     "source": "tradingview"
   }
 }
