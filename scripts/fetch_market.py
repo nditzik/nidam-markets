@@ -136,6 +136,26 @@ def vix_note(l):
     return ("רמזור ה-VIX ירוק (VIX %.1f מתחת/סביב הממוצע ל-50 יום %.1f) — אין צורך להזכיר בניתוח.%s" % (v, m, sp))
 
 
+def night_log(sym, q):
+    """9.12.2026: יומן המסחר הלילי לכתבת המגזין (איציק: "ניתן לו לרוץ שבוע") — לכל יום מסחר (ניו יורק; הלילה
+    שלפני הפתיחה שייך ליום שאחריו) ולכל סמל: מחיר ראשון/אחרון/שפל/שיא של הלילה ומספר הדגימות (כל 15 דק')."""
+    path = os.path.join(os.path.dirname(OUT), "_night_log.json")
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            log = json.load(f)
+    except Exception:
+        log = {"about": "דגימות המסחר הלילי של נאסד\"ק (api.nasdaq.com) כל 15 דק'; day = יום המסחר בניו יורק שהלילה קודם לו", "days": {}}
+    t = datetime.fromtimestamp(q["at"], NY)
+    day = (t + timedelta(days=1)).date() if t.hour >= 20 else t.date()
+    d = log["days"].setdefault(day.isoformat(), {}).setdefault(sym, {"first": q["price"], "firstAt": t.strftime("%H:%M"), "lo": q["price"], "hi": q["price"], "n": 0})
+    d.update({"last": q["price"], "lastChg": q["chg"], "lastAt": t.strftime("%H:%M"),
+              "lo": min(d["lo"], q["price"]), "hi": max(d["hi"], q["price"]), "n": d["n"] + 1})
+    for k in sorted(log["days"])[:-60]:
+        del log["days"][k]
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(log, f, ensure_ascii=False, indent=1)
+
+
 def night_quotes(items):
     """7.12.2026 (np238): המסחר הלילי של נאסד"ק (21:00–04:00 ניו יורק, מ-6.12.2026). Yahoo ו-TradingView לא
     מחזירים אותו (נבדק על ה-runner: שניהם נשארים על האפטר-מרקט של יום המסחר הקודם); api.nasdaq.com כן —
@@ -162,6 +182,7 @@ def night_quotes(items):
             it["night"] = {"price": round(price, 2), "chg": round(chg, 2), "at": int(datetime.now(timezone.utc).timestamp()),
                            "stamp": pd.get("lastTradeTimestamp")}
             print(f"[night] {sym}: {price} ({chg:+.2f}%)")
+            night_log(sym, it["night"])
         except Exception as e:
             print(f"[night] {sym}: {e}")
 
