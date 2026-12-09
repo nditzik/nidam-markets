@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "updatedAt": "09/12/2026 16:31",
+  "updatedAt": "09/12/2026 16:46",
   "aheadDays": 14,
   "ver": 3,
   "source": "TradingView (מועדים) · Yahoo Finance (אנליסטים, אופציות, נרות)"
@@ -484,12 +484,12 @@
    "analystsAt": "2026-12-09T13:31+00:00",
    "yahooDate": "2026-12-09",
    "options": {
-    "asOf": "08/12 22:46",
-    "price": 311.38,
+    "asOf": "09/12 16:46",
+    "price": 314.62,
     "exp": "2026-12-11",
-    "strike": 312.5,
-    "pct": 10.66,
-    "earn": null,
+    "strike": 315.0,
+    "pct": 11.05,
+    "earn": 11.05,
     "preExp": null,
     "prePct": null
    },
@@ -511,7 +511,7 @@
    },
    "tvConsensus": {
     "eps": 1.887837,
-    "rev": 21316053021
+    "rev": 21316063021
    },
    "consensus": {
     "eps": 1.88864,
@@ -974,14 +974,14 @@
    "analystsAt": "2026-12-09T12:16+00:00",
    "yahooDate": "2026-12-14",
    "options": {
-    "asOf": "08/12 22:46",
-    "price": 97.445,
+    "asOf": "09/12 16:46",
+    "price": 99.3169,
     "exp": "2026-12-18",
-    "strike": 97.5,
-    "pct": 17.11,
-    "earn": 13.81,
+    "strike": 99.0,
+    "pct": 16.92,
+    "earn": 10.19,
     "preExp": "2026-12-11",
-    "prePct": 6.61
+    "prePct": 7.8
    },
    "avgMove": 7.6,
    "hasNote": true
@@ -1464,14 +1464,14 @@
    "analystsAt": "2026-12-09T12:16+00:00",
    "yahooDate": "2026-12-16",
    "options": {
-    "asOf": "08/12 22:46",
-    "price": 76.66,
+    "asOf": "09/12 16:46",
+    "price": 77.295,
     "exp": "2026-12-18",
     "strike": 77.0,
-    "pct": 8.54,
-    "earn": 6.29,
+    "pct": 7.37,
+    "earn": 2.31,
     "preExp": "2026-12-11",
-    "prePct": 3.78
+    "prePct": 4.04
    },
    "avgMove": 3.4,
    "hasNote": true
@@ -1954,14 +1954,14 @@
    "analystsAt": "2026-12-09T12:16+00:00",
    "yahooDate": "2026-12-17",
    "options": {
-    "asOf": "08/12 22:46",
-    "price": 253.45,
+    "asOf": "09/12 16:46",
+    "price": 252.82,
     "exp": "2026-12-18",
     "strike": 252.5,
-    "pct": 9.55,
-    "earn": 7.43,
+    "pct": 9.77,
+    "earn": 7.37,
     "preExp": "2026-12-11",
-    "prePct": 3.93
+    "prePct": 3.7
    },
    "avgMove": 9.9,
    "hasNote": false
@@ -2444,14 +2444,14 @@
    "analystsAt": "2026-12-09T12:16+00:00",
    "yahooDate": "2026-12-17",
    "options": {
-    "asOf": "08/12 22:46",
-    "price": 668.52,
+    "asOf": "09/12 16:46",
+    "price": 706.8158,
     "exp": "2026-12-18",
-    "strike": 670.0,
-    "pct": 14.48,
-    "earn": 8.85,
+    "strike": 705.0,
+    "pct": 14.32,
+    "earn": 9.21,
     "preExp": "2026-12-16",
-    "prePct": 10.61
+    "prePct": 10.01
    },
    "avgMove": 8.2,
    "hasNote": false
@@ -2470,8 +2470,8 @@
     "logoBg": "dark"
    },
    "tvConsensus": {
-    "eps": 0.385119,
-    "rev": 11148515089
+    "eps": 0.385431,
+    "rev": 11145204744
    },
    "consensus": {
     "eps": 0.37186,
@@ -2934,14 +2934,14 @@
    "analystsAt": "2026-12-09T12:16+00:00",
    "yahooDate": "2026-12-17",
    "options": {
-    "asOf": "08/12 22:46",
-    "price": 34.45,
+    "asOf": "09/12 16:46",
+    "price": 34.9,
     "exp": "2026-12-18",
-    "strike": 34.5,
-    "pct": 9.43,
-    "earn": 8.05,
+    "strike": 35.0,
+    "pct": 9.79,
+    "earn": 7.69,
     "preExp": "2026-12-11",
-    "prePct": 3.22
+    "prePct": 3.5
    },
    "avgMove": 8.6,
    "hasNote": false
@@ -2959,12 +2959,12 @@
    "when": null
   },
   {
-   "sym": "NFLX",
+   "sym": "MSFT",
    "date": "2027-01-26",
    "when": null
   },
   {
-   "sym": "MSFT",
+   "sym": "NFLX",
    "date": "2027-01-26",
    "when": null
   },
@@ -2984,11 +2984,6 @@
    "when": null
   },
   {
-   "sym": "AMD",
-   "date": "2027-02-02",
-   "when": null
-  },
-  {
    "sym": "GOOGL",
    "date": "2027-02-02",
    "when": null
@@ -2999,14 +2994,19 @@
    "when": "before"
   },
   {
+   "sym": "AMD",
+   "date": "2027-02-02",
+   "when": null
+  },
+  {
    "sym": "WDC",
    "date": "2027-02-03",
    "when": null
   },
   {
-   "sym": "BSX",
+   "sym": "NVO",
    "date": "2027-02-03",
-   "when": null
+   "when": "before"
   }
  ],
  "recent": [
