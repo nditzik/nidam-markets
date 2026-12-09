@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "updatedAt": "09/12/2026 03:16",
+  "updatedAt": "09/12/2026 03:31",
   "aheadDays": 14,
   "ver": 3,
   "source": "TradingView (מועדים) · Yahoo Finance (אנליסטים, אופציות, נרות)"
@@ -147,11 +147,13 @@
      "ptPrev": 400.0
     }
    ],
+   "yahooDate": "2026-12-09",
+   "analystsAt": "2026-12-09T01:31+00:00",
    "price": {
-    "close": 309.18,
+    "close": 312.04,
     "date": "2026-12-08",
     "high52": 481.57,
-    "ma50": 335.75,
+    "ma50": 335.8,
     "series": [
      [
       "2026-08-17",
@@ -471,17 +473,16 @@
      ],
      [
       "2026-12-08",
-      309.18
+      312.04
      ]
     ],
-    "off52": -35.8,
+    "off52": -35.2,
     "since": {
      "from": "2026-09-02",
-     "chg": -15.8
+     "chg": -15.0,
+     "spy": -5.3
     }
    },
-   "analystsAt": "2026-12-08T19:17+00:00",
-   "yahooDate": "2026-12-09",
    "options": {
     "asOf": "08/12 22:46",
     "price": 311.38,
@@ -2958,12 +2959,12 @@
    "when": null
   },
   {
-   "sym": "MSFT",
+   "sym": "NFLX",
    "date": "2027-01-26",
    "when": null
   },
   {
-   "sym": "NFLX",
+   "sym": "MSFT",
    "date": "2027-01-26",
    "when": null
   },
@@ -2983,11 +2984,6 @@
    "when": null
   },
   {
-   "sym": "GOOGL",
-   "date": "2027-02-02",
-   "when": null
-  },
-  {
    "sym": "MRK",
    "date": "2027-02-02",
    "when": "before"
@@ -2998,14 +2994,19 @@
    "when": null
   },
   {
+   "sym": "GOOGL",
+   "date": "2027-02-02",
+   "when": null
+  },
+  {
    "sym": "META",
    "date": "2027-02-03",
    "when": null
   },
   {
-   "sym": "WDC",
+   "sym": "NVO",
    "date": "2027-02-03",
-   "when": null
+   "when": "before"
   }
  ],
  "recent": [
