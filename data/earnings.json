@@ -1,6 +1,6 @@
 {
   "today": "2026-12-09",
-  "todayCount": 6,
+  "todayCount": 7,
   "todayBig": [
     {
       "ticker": "AVGO",
@@ -59,11 +59,11 @@
             "logo": "data/earnings/logos/SAIL.png"
           },
           {
-            "ticker": "GME",
-            "name": "GameStop Corp. Class A",
+            "ticker": "LULU",
+            "name": "lululemon athletica inc.",
             "when": "after",
             "status": "pending",
-            "logo": "data/earnings/logos/GME.png"
+            "logo": "data/earnings/logos/LULU.png"
           }
         ]
       },
@@ -180,6 +180,12 @@
       "logoBg": "dark"
     },
     {
+      "ticker": "NAVN",
+      "name": "Navan, Inc. Class A",
+      "when": "",
+      "logo": "data/earnings/logos/NAVN.png"
+    },
+    {
       "ticker": "CPB",
       "name": "Campbell's Company",
       "when": "before",
@@ -234,7 +240,7 @@
       "date": "2026-12-08",
       "dow": "שלישי",
       "label": "8.12",
-      "total": 20,
+      "total": 19,
       "companies": [
         {
           "ticker": "SNPS",
@@ -269,7 +275,7 @@
         {
           "ticker": "GME",
           "name": "GameStop Corp. Class A",
-          "when": "after",
+          "when": "",
           "logo": "data/earnings/logos/GME.png"
         },
         {
@@ -277,12 +283,6 @@
           "name": "lululemon athletica inc.",
           "when": "after",
           "logo": "data/earnings/logos/LULU.png"
-        },
-        {
-          "ticker": "NAVN",
-          "name": "Navan, Inc. Class A",
-          "when": "after",
-          "logo": "data/earnings/logos/NAVN.png"
         },
         {
           "ticker": "CNM",
@@ -308,6 +308,12 @@
           "when": "after",
           "logo": "data/earnings/logos/AVAV.png",
           "logoBg": "dark"
+        },
+        {
+          "ticker": "KFY",
+          "name": "Korn Ferry",
+          "when": "before",
+          "logo": "data/earnings/logos/KFY.png"
         }
       ]
     },
@@ -315,7 +321,7 @@
       "date": "2026-12-09",
       "dow": "רביעי",
       "label": "9.12",
-      "total": 6,
+      "total": 7,
       "companies": [
         {
           "ticker": "AVGO",
@@ -335,6 +341,12 @@
           "when": "before",
           "logo": "data/earnings/logos/CHWY.png",
           "logoBg": "dark"
+        },
+        {
+          "ticker": "NAVN",
+          "name": "Navan, Inc. Class A",
+          "when": "",
+          "logo": "data/earnings/logos/NAVN.png"
         },
         {
           "ticker": "CPB",
@@ -419,6 +431,7 @@
     "AVGO": "2026-12-09",
     "ADBE": "2026-12-09",
     "CHWY": "2026-12-09",
+    "NAVN": "2026-12-09",
     "CPB": "2026-12-09",
     "MTN": "2026-12-09",
     "PLAB": "2026-12-09",
@@ -442,7 +455,7 @@
     "MLKN": "2026-12-16"
   },
   "_meta": {
-    "updatedAt": "09/12/2026 03:46",
+    "updatedAt": "09/12/2026 04:01",
     "source": "tradingview"
   }
 }
