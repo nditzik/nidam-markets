@@ -5,12 +5,12 @@
     {
       "ticker": "COST",
       "name": "Costco Wholesale Corporation",
-      "capB": 476.2
+      "capB": 476.1
     },
     {
       "ticker": "CIEN",
       "name": "Ciena Corporation",
-      "capB": 34.5
+      "capB": 33.6
     }
   ],
   "reactions": {
@@ -25,8 +25,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/AVGO.png",
-            "chg": 4.7,
-            "price": 331.25,
+            "chg": 3.8,
+            "price": 328.4,
             "reactDate": "2026-12-10",
             "baseDate": "2026-12-09"
           },
@@ -36,8 +36,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/ADBE.png",
-            "chg": -1.82,
-            "price": 204.32,
+            "chg": -3.07,
+            "price": 201.71,
             "reactDate": "2026-12-10",
             "baseDate": "2026-12-09"
           },
@@ -70,8 +70,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/MTN.png",
-            "chg": -0.21,
-            "price": 136.86,
+            "chg": 0.65,
+            "price": 138.04,
             "reactDate": "2026-12-10",
             "baseDate": "2026-12-09"
           },
@@ -193,16 +193,16 @@
       "logo": "data/earnings/logos/CIEN.png"
     },
     {
-      "ticker": "BIRK",
-      "name": "Birkenstock Holding plc",
-      "when": "before",
-      "logo": "data/earnings/logos/BIRK.png"
-    },
-    {
       "ticker": "PL",
       "name": "Planet Labs PBC Class A",
       "when": "after",
       "logo": "data/earnings/logos/PL.png"
+    },
+    {
+      "ticker": "BIRK",
+      "name": "Birkenstock Holding plc",
+      "when": "before",
+      "logo": "data/earnings/logos/BIRK.png"
     },
     {
       "ticker": "FIZZ",
@@ -392,16 +392,16 @@
           "logo": "data/earnings/logos/CIEN.png"
         },
         {
-          "ticker": "BIRK",
-          "name": "Birkenstock Holding plc",
-          "when": "before",
-          "logo": "data/earnings/logos/BIRK.png"
-        },
-        {
           "ticker": "PL",
           "name": "Planet Labs PBC Class A",
           "when": "after",
           "logo": "data/earnings/logos/PL.png"
+        },
+        {
+          "ticker": "BIRK",
+          "name": "Birkenstock Holding plc",
+          "when": "before",
+          "logo": "data/earnings/logos/BIRK.png"
         },
         {
           "ticker": "FIZZ",
@@ -441,8 +441,8 @@
   "window": {
     "COST": "2026-12-10",
     "CIEN": "2026-12-10",
-    "BIRK": "2026-12-10",
     "PL": "2026-12-10",
+    "BIRK": "2026-12-10",
     "FIZZ": "2026-12-10",
     "UEC": "2026-12-10",
     "RH": "2026-12-10",
@@ -468,7 +468,7 @@
     "BB": "2026-12-17"
   },
   "_meta": {
-    "updatedAt": "10/12/2026 17:16",
+    "updatedAt": "10/12/2026 17:31",
     "source": "tradingview"
   }
 }
