@@ -5,12 +5,12 @@
     {
       "ticker": "COST",
       "name": "Costco Wholesale Corporation",
-      "capB": 475.4
+      "capB": 471.7
     },
     {
       "ticker": "CIEN",
       "name": "Ciena Corporation",
-      "capB": 32.5
+      "capB": 32.7
     }
   ],
   "reactions": {
@@ -23,10 +23,10 @@
             "ticker": "AVGO",
             "name": "Broadcom Inc.",
             "when": "after",
-            "status": "live",
+            "status": "final",
             "logo": "data/earnings/logos/AVGO.png",
-            "chg": 3.2,
-            "price": 326.5,
+            "chg": 1.99,
+            "price": 322.66,
             "reactDate": "2026-12-10",
             "baseDate": "2026-12-09"
           },
@@ -34,10 +34,10 @@
             "ticker": "ADBE",
             "name": "Adobe Inc.",
             "when": "after",
-            "status": "live",
+            "status": "final",
             "logo": "data/earnings/logos/ADBE.png",
-            "chg": -2.96,
-            "price": 201.95,
+            "chg": -1.96,
+            "price": 204.01,
             "reactDate": "2026-12-10",
             "baseDate": "2026-12-09"
           },
@@ -68,10 +68,10 @@
             "ticker": "MTN",
             "name": "Vail Resorts, Inc.",
             "when": "after",
-            "status": "live",
+            "status": "final",
             "logo": "data/earnings/logos/MTN.png",
-            "chg": -2.09,
-            "price": 134.28,
+            "chg": -3.43,
+            "price": 132.45,
             "reactDate": "2026-12-10",
             "baseDate": "2026-12-09"
           },
@@ -468,7 +468,7 @@
     "BB": "2026-12-17"
   },
   "_meta": {
-    "updatedAt": "10/12/2026 22:46",
+    "updatedAt": "10/12/2026 23:01",
     "source": "tradingview"
   }
 }
