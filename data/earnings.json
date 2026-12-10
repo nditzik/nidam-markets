@@ -5,12 +5,12 @@
     {
       "ticker": "COST",
       "name": "Costco Wholesale Corporation",
-      "capB": 474.6
+      "capB": 474.4
     },
     {
       "ticker": "CIEN",
       "name": "Ciena Corporation",
-      "capB": 33.5
+      "capB": 33.2
     }
   ],
   "reactions": {
@@ -25,8 +25,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/AVGO.png",
-            "chg": 3.28,
-            "price": 326.76,
+            "chg": 2.92,
+            "price": 325.62,
             "reactDate": "2026-12-10",
             "baseDate": "2026-12-09"
           },
@@ -36,8 +36,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/ADBE.png",
-            "chg": -3.68,
-            "price": 200.44,
+            "chg": -3.82,
+            "price": 200.15,
             "reactDate": "2026-12-10",
             "baseDate": "2026-12-09"
           },
@@ -70,8 +70,8 @@
             "when": "after",
             "status": "live",
             "logo": "data/earnings/logos/MTN.png",
-            "chg": 1.38,
-            "price": 139.04,
+            "chg": 1.25,
+            "price": 138.87,
             "reactDate": "2026-12-10",
             "baseDate": "2026-12-09"
           },
@@ -302,17 +302,17 @@
           "logo": "data/earnings/logos/NAVN.png"
         },
         {
+          "ticker": "CNM",
+          "name": "Core & Main, Inc. Class A",
+          "when": "before",
+          "logo": "data/earnings/logos/CNM.png"
+        },
+        {
           "ticker": "AVAV",
           "name": "AeroVironment, Inc.",
           "when": "after",
           "logo": "data/earnings/logos/AVAV.png",
           "logoBg": "dark"
-        },
-        {
-          "ticker": "CNM",
-          "name": "Core & Main, Inc. Class A",
-          "when": "before",
-          "logo": "data/earnings/logos/CNM.png"
         },
         {
           "ticker": "OLLI",
@@ -468,7 +468,7 @@
     "BB": "2026-12-17"
   },
   "_meta": {
-    "updatedAt": "10/12/2026 19:16",
+    "updatedAt": "10/12/2026 19:31",
     "source": "tradingview"
   }
 }
