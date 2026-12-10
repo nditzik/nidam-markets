@@ -1,20 +1,70 @@
 {
-  "today": "2026-12-10",
-  "todayCount": 8,
-  "todayBig": [
-    {
-      "ticker": "COST",
-      "name": "Costco Wholesale Corporation",
-      "capB": 473.2
-    },
-    {
-      "ticker": "CIEN",
-      "name": "Ciena Corporation",
-      "capB": 33.1
-    }
-  ],
+  "today": "2026-12-11",
+  "todayCount": 0,
+  "todayBig": [],
   "reactions": {
     "days": [
+      {
+        "date": "2026-12-10",
+        "label": "10.12",
+        "items": [
+          {
+            "ticker": "COST",
+            "name": "Costco Wholesale Corporation",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/COST.png"
+          },
+          {
+            "ticker": "CIEN",
+            "name": "Ciena Corporation",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/CIEN.png",
+            "chg": -11.61,
+            "price": 233.57,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
+          },
+          {
+            "ticker": "PL",
+            "name": "Planet Labs PBC Class A",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/PL.png"
+          },
+          {
+            "ticker": "BIRK",
+            "name": "Birkenstock Holding plc",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/BIRK.png",
+            "chg": -23.05,
+            "price": 25.01,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
+          },
+          {
+            "ticker": "UEC",
+            "name": "Uranium Energy Corp.",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/UEC.png",
+            "chg": -15.83,
+            "price": 5.05,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
+          },
+          {
+            "ticker": "RH",
+            "name": "RH",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/RH.png",
+            "logoBg": "dark"
+          }
+        ]
+      },
       {
         "date": "2026-12-09",
         "label": "9.12",
@@ -159,77 +209,10 @@
             "baseDate": "2026-12-08"
           }
         ]
-      },
-      {
-        "date": "2026-12-07",
-        "label": "7.12",
-        "items": [
-          {
-            "ticker": "TOL",
-            "name": "Toll Brothers, Inc.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/TOL.png",
-            "chg": -5.48,
-            "price": 136.71,
-            "reactDate": "2026-12-08",
-            "baseDate": "2026-12-07"
-          }
-        ]
       }
     ]
   },
-  "reporting": [
-    {
-      "ticker": "COST",
-      "name": "Costco Wholesale Corporation",
-      "when": "after",
-      "logo": "data/earnings/logos/COST.png"
-    },
-    {
-      "ticker": "CIEN",
-      "name": "Ciena Corporation",
-      "when": "before",
-      "logo": "data/earnings/logos/CIEN.png"
-    },
-    {
-      "ticker": "PL",
-      "name": "Planet Labs PBC Class A",
-      "when": "after",
-      "logo": "data/earnings/logos/PL.png"
-    },
-    {
-      "ticker": "BIRK",
-      "name": "Birkenstock Holding plc",
-      "when": "before",
-      "logo": "data/earnings/logos/BIRK.png"
-    },
-    {
-      "ticker": "FIZZ",
-      "name": "National Beverage Corp.",
-      "when": "",
-      "logo": "data/earnings/logos/FIZZ.png"
-    },
-    {
-      "ticker": "UEC",
-      "name": "Uranium Energy Corp.",
-      "when": "before",
-      "logo": "data/earnings/logos/UEC.png"
-    },
-    {
-      "ticker": "RH",
-      "name": "RH",
-      "when": "after",
-      "logo": "data/earnings/logos/RH.png",
-      "logoBg": "dark"
-    },
-    {
-      "ticker": "VZLA",
-      "name": "Vizsla Silver Corp.",
-      "when": "",
-      "logo": "data/earnings/logos/VZLA.png"
-    }
-  ],
+  "reporting": [],
   "more": 0,
   "upcoming": [],
   "week": [
@@ -439,14 +422,6 @@
     }
   ],
   "window": {
-    "COST": "2026-12-10",
-    "CIEN": "2026-12-10",
-    "PL": "2026-12-10",
-    "BIRK": "2026-12-10",
-    "FIZZ": "2026-12-10",
-    "UEC": "2026-12-10",
-    "RH": "2026-12-10",
-    "VZLA": "2026-12-10",
     "ORCL": "2026-12-14",
     "ABVX": "2026-12-14",
     "KMTS": "2026-12-14",
@@ -465,10 +440,12 @@
     "GIS": "2026-12-17",
     "FDS": "2026-12-17",
     "KMX": "2026-12-17",
-    "BB": "2026-12-17"
+    "BB": "2026-12-17",
+    "CCL": "2026-12-18",
+    "DRI": "2026-12-18"
   },
   "_meta": {
-    "updatedAt": "10/12/2026 23:47",
+    "updatedAt": "11/12/2026 00:01",
     "source": "tradingview"
   }
 }
