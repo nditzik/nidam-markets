@@ -37,16 +37,24 @@
             "ticker": "CHWY",
             "name": "Chewy, Inc. Class A",
             "when": "before",
-            "status": "pending",
+            "status": "final",
             "logo": "data/earnings/logos/CHWY.png",
-            "logoBg": "dark"
+            "logoBg": "dark",
+            "chg": 28.25,
+            "price": 26.38,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
           },
           {
             "ticker": "CPB",
             "name": "Campbell's Company",
             "when": "before",
-            "status": "pending",
-            "logo": "data/earnings/logos/CPB.png"
+            "status": "final",
+            "logo": "data/earnings/logos/CPB.png",
+            "chg": -4.3,
+            "price": 21.83,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
           },
           {
             "ticker": "MTN",
@@ -59,8 +67,12 @@
             "ticker": "PLAB",
             "name": "Photronics, Inc.",
             "when": "before",
-            "status": "pending",
-            "logo": "data/earnings/logos/PLAB.png"
+            "status": "final",
+            "logo": "data/earnings/logos/PLAB.png",
+            "chg": -22.92,
+            "price": 19.5,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
           }
         ]
       },
@@ -72,8 +84,12 @@
             "ticker": "SNPS",
             "name": "Synopsys, Inc.",
             "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/SNPS.png"
+            "status": "final",
+            "logo": "data/earnings/logos/SNPS.png",
+            "chg": 8.94,
+            "price": 457.33,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
           },
           {
             "ticker": "AZO",
@@ -101,8 +117,12 @@
             "ticker": "CASY",
             "name": "Casey's General Stores, Inc.",
             "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/CASY.png"
+            "status": "final",
+            "logo": "data/earnings/logos/CASY.png",
+            "chg": 2.42,
+            "price": 737.91,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
           },
           {
             "ticker": "SAIL",
@@ -119,8 +139,12 @@
             "ticker": "GME",
             "name": "GameStop Corp. Class A",
             "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/GME.png"
+            "status": "final",
+            "logo": "data/earnings/logos/GME.png",
+            "chg": -0.31,
+            "price": 25.33,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
           }
         ]
       },
@@ -419,7 +443,7 @@
     "BB": "2026-12-17"
   },
   "_meta": {
-    "updatedAt": "10/12/2026 04:16",
+    "updatedAt": "10/12/2026 04:31",
     "source": "tradingview"
   }
 }
