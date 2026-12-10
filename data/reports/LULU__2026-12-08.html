@@ -1,0 +1,432 @@
+<!--np-disc--><div id="np-disc" role="note" style="direction:rtl;text-align:right;font:13px/1.55 'IBM Plex Sans Hebrew',Arial,sans-serif;color:inherit;background:rgba(127,127,127,.12);border:1px solid rgba(127,127,127,.4);border-radius:6px;padding:10px 14px;margin:8px 8px 14px"><div style="margin:0"><b>הבהרה.</b> דוח זה מציג מידע וניתוחים כלליים לצורכי מחקר ולימוד. מפעיל האתר אינו בעל רישיון ייעוץ השקעות. התוכן אינו מותאם לנתוניך ולצרכיך ואינו תחליף לייעוץ השקעות אישי. הנתונים והניתוחים עשויים להיות מעוכבים או שגויים. השקעה כרוכה בסיכון להפסד. <a href="https://nditzik.github.io/nidam-markets/legal.html" target="_top" style="color:inherit;text-decoration:underline">הבהרות, סיכונים וגילוי עניין אישי</a></div><div style="margin:4px 0 0">הנתונים והניתוח מתייחסים למועד הפרסום (<span dir="ltr">8.12.2026</span>) ואינם תמונת מצב עדכנית.</div></div><!--/np-disc-->
+<title>LULU דוח רבעון Q3 2026</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&display=swap">
+<style>
+/* Layout: single reading column, action titles, navy + one accent, generous white */
+:root{
+  --bg:#ffffff; --fg:#0b1f3a; --muted:#5a6b82; --rule:#d9dfe8; --soft:#f3f6fa;
+  --navy:#051c2c; --accent:#2251ff; --accent2:#00a9f4; --pos:#1a8f5a; --neg:#c43d3d; --warn:#b7791f;
+  --font:'Heebo',"Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ --bg:#0e1623; --fg:#eef2f8; --muted:#a3b0c4; --rule:#2a3648; --soft:#162032; --navy:#1b2a44; --accent:#6f8fff; --accent2:#4cc3ff; --pos:#4fc48a; --neg:#ef7676; --warn:#e0a94a; color-scheme:dark }
+}
+:root[data-theme="dark"]{ --bg:#0e1623; --fg:#eef2f8; --muted:#a3b0c4; --rule:#2a3648; --soft:#162032; --navy:#1b2a44; --accent:#6f8fff; --accent2:#4cc3ff; --pos:#4fc48a; --neg:#ef7676; --warn:#e0a94a; color-scheme:dark }
+
+html{direction:rtl}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:17px;line-height:1.7;margin:0}
+.wrap{max-width:900px;margin:0 auto;padding-block:0 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{text-wrap:balance;line-height:1.25;margin:0}
+p{margin:0}
+.num{font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate;display:inline-block}
+
+.cover{background:var(--navy);color:#fff;padding-block:48px 40px}
+.cover .wrap{padding-bottom:0}
+.wordmark{font-size:30px;font-weight:800;letter-spacing:-.02em;color:#fff;direction:ltr;display:inline-block;margin-bottom:18px}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent2);font-weight:500}
+.cover h1{font-size:clamp(30px,5vw,46px);font-weight:800;margin-top:14px;color:#fff}
+.cover .sub{font-size:19px;color:#c9d6e8;margin-top:14px;max-width:38em;font-weight:300}
+.cover .meta{margin-top:28px;font-size:14px;color:#9fb0c8;display:flex;flex-wrap:wrap;gap:8px 24px}
+
+section{padding-block:44px 0}
+.sec-label{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:500;margin-bottom:8px}
+h2{font-size:clamp(22px,3.2vw,30px);font-weight:700;margin-bottom:18px;max-width:28em}
+h3{font-size:18px;font-weight:700;margin-bottom:6px}
+.lead{font-size:19px;max-width:38em}
+.body{max-width:38em}
+.body + .body{margin-top:12px}
+.rule{height:1px;background:var(--rule);margin-top:44px}
+
+.takeaway{border-right:4px solid var(--accent);background:var(--soft);padding:18px 22px;margin-top:22px;max-width:40em}
+.takeaway .t{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:500;margin-bottom:4px}
+
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:8px}
+.kpi{border-top:3px solid var(--navy);padding:14px 2px 6px}
+.kpi .v{font-size:32px;font-weight:800;line-height:1.1}
+.kpi .l{font-size:14px;color:var(--muted);margin-top:4px}
+.kpi .d{font-size:14px;margin-top:6px;font-weight:500}
+.up{color:var(--pos)} .down{color:var(--neg)} .flat{color:var(--warn)}
+@media (max-width:620px){.kpis{grid-template-columns:repeat(2,1fr)}.kpi .v{font-size:26px}}
+
+figure{margin:22px 0 0;max-width:100%}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.chart{width:100%;height:auto;display:block}
+.chart text{font-family:var(--font)}
+
+.tbl{overflow-x:auto;margin-top:18px}
+table{border-collapse:collapse;width:100%;font-size:15.5px;min-width:520px}
+th,td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--rule)}
+th{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+td.n{font-variant-numeric:tabular-nums;direction:ltr;text-align:right}
+tr.hl td{font-weight:700}
+table.vs td{vertical-align:top;font-size:15px;line-height:1.55}
+table.vs td:nth-child(2){border-right:3px solid var(--pos)}
+table.vs td:nth-child(3){border-right:3px solid var(--neg)}
+
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:20px}
+.col h3{font-size:17px}
+.col p{font-size:15.5px}
+.col .idx{display:inline-block;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;text-align:center;line-height:28px;font-weight:700;font-size:14px;margin-bottom:10px}
+@media (max-width:700px){.cols{grid-template-columns:1fr}}
+
+.risks{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.risk{border:1px solid var(--rule);padding:16px 18px}
+.risk h3{font-size:16px}
+.risk p{font-size:15px;color:var(--muted)}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:3px;margin-bottom:8px}
+.b-h{background:#fdebeb;color:#9a2b2b}.b-m{background:#fff4df;color:#8a5a0e}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .b-h,:root:not([data-theme="light"]) .b-m{background:var(--soft)}}
+:root[data-theme="dark"] .b-h,:root[data-theme="dark"] .b-m{background:var(--soft)}
+@media (max-width:620px){.risks{grid-template-columns:1fr}}
+
+dl{display:grid;grid-template-columns:max-content 1fr;gap:10px 20px;margin:18px 0 0;font-size:15.5px}
+dt{font-weight:700;white-space:nowrap}
+dd{margin:0}
+@media (max-width:560px){dl{grid-template-columns:1fr;gap:4px}dd{margin-bottom:10px;color:var(--muted)}}
+
+.tl{list-style:none;padding:0;margin:18px 0 0;border-right:2px solid var(--rule)}
+.tl li{position:relative;padding:0 22px 16px 0}
+.tl li::before{content:"";position:absolute;right:-7px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+.tl .when{font-size:13px;color:var(--muted)}
+.tl .what{font-weight:500}
+
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--muted);line-height:1.6}
+footer p+p{margin-top:8px}
+.b-l{background:#e6f6ec;color:#1b6b3a}
+</style>
+
+
+<header class="cover">
+  <div class="wrap">
+    <span class="wordmark">lululemon</span>
+    <div class="eyebrow">lululemon athletica · NASDAQ: LULU · תוצאות רבעון שלישי 2026</div>
+    <h1>המנכ"לית החדשה הודתה: "הבעיה הגדולה היא המוצר". מכירות בצפון אמריקה צונחות, יציאה מתחום הנעליים, ו-2027 תהיה "שנת איפוס"</h1>
+    <p class="sub">סיכום דוח הרבעון שפורסם ב-8 בדצמבר 2026.</p>
+    <div class="meta">
+      <span>תקופת הדוח: אוגוסט–אוקטובר 2026</span>
+      <span>מקורות: הודעת החברה, תמלול שיחת המשקיעים</span>
+      <span>עודכן: 10.12.2026</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- 1 -->
+<section>
+  <div class="sec-label">1 · רקע</div>
+  <h2>לולולמון המציאה את "האתלז'ר": בגדי ספורט יוקרתיים שלובשים גם ביומיום. עכשיו היא מאבדת את הבכורה</h2>
+  <p class="lead">lululemon נוסדה בוונקובר ב-1998 והפכה את הטייץ ליוגה (Align) לפריט אופנה עולמי. היא מוכרת בגדי ספורט במחירי פרימיום בכ-840 חנויות ובאתר, וכמעט לא נותנת הנחות. במשך שנים היא הייתה אחת החברות הרווחיות בענף: רווחיות גולמית של מעל 55% וצמיחה דו-ספרתית. ב-2023 המניה נסחרה מעל $500.</p>
+  <p class="body" style="margin-top:14px">מאז המצב התהפך. מתחרות צעירות ולקוחות בצפון אמריקה עוזבים, ההנהלה התחלפה, והמייסד צ'יפ וילסון ניהל מאבק שליטה פומבי מול הדירקטוריון. בספטמבר נכנסה לתפקיד מנכ"לית חדשה: <strong>היידי אוניל</strong>, בכירה לשעבר ב-Nike, עם 35 שנות ניסיון בענף. זו שיחת המשקיעים הראשונה שלה. באותו יום הוכרז גם על <strong>יציאה מתחום הנעליים</strong>, שבו החברה השקיעה מאז 2022.</p>
+
+  <div class="cols">
+    <div class="col">
+      <h3>Alo Yoga ו-Vuori</h3>
+      <p>מותגים פרטיים צעירים שגונבים ללולולמון לקוחות, במיוחד צעירים (18–24) ובעלי הכנסה גבוהה. הם מציעים עיצוב רענן ו"באזז" ברשתות החברתיות.</p>
+    </div>
+    <div class="col">
+      <h3>Nike ו-Adidas</h3>
+      <p>ענקיות הספורט מתחרות בבגדי ריצה ואימון. Nike נסחרת בכ-26 פעמים הרווח, ולולולמון רק בכ-12 (לפי Reuters). זה מדד לכמה ירד האמון בה.</p>
+    </div>
+    <div class="col">
+      <h3>מותגים סיניים ומותגים זולים</h3>
+      <p>Anta ו-Li Ning בסין, וגם מותגי "דמה" זולים בארה"ב, מוכרים טייצים דומים בחלק מהמחיר. לולולמון מסרבת להוריד מחירים כדי לשמור על מעמד הפרימיום שלה.</p>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 2 -->
+<section>
+  <div class="sec-label">2 · השורה התחתונה ב-30 שניות</div>
+  <h2>רבעון טוב מהצפוי, אבל רק בזכות החזר מכסים. התחזית לחגים נחתכה, והשנה הבאה תהיה עוד שנה קשה</h2>
+  <p class="lead">ההכנסות ירדו ב-9%, ל-$2.34B (צפי: $2.32B). המכירות בחנויות קיימות ירדו ב-13%, ובצפון אמריקה ב-19%. הרווח למניה היה $1.74, אבל $0.56 ממנו הם החזר מכסים חד-פעמי מהממשל האמריקאי. בלי החזר המכסים הרווח היה $1.18 למניה (צפי: $1.11), ירידה של כ-54% משנה שעברה. התחזית לרבעון החגים: ירידה של 14%–17% בהכנסות, ורווח של $3.26–$3.48 למניה. זה הרבה מתחת לצפי ($4.01).</p>
+  <div class="takeaway">
+    <div class="t">מה שחשוב להבין</div>
+    <p>המנכ"לית החדשה לא ייפתה את המצב: "נכשלנו בחדשנות, המבחר התרחב מדי, הפריטים האהובים התיישנו, והחנויות הפסיקו להיות מקום של השראה". היא הכריזה ש-2027 תהיה "שנת איפוס", ושהצמיחה תחזור רק ב-2028. התוכנית: לחזור ל"מוצרי הזעה" (sweat), לצמצם מאוד את מספר הפריטים, לקצר את פיתוח המוצר מ-90 ל-50 שבועות, ולצאת מנעליים. תוכנית מפורטת לשלוש שנים תוצג במרץ.</p>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 3 -->
+<section>
+  <div class="sec-label">3 · המספרים המרכזיים</div>
+  <h2>ירידה בכל מדד של ביקוש, ורווחיות שמחזיקה רק בעזרת החזר מכסים</h2>
+  <div class="kpis">
+    <div class="kpi"><div class="v num">$2.34B</div><div class="l">הכנסות</div><div class="d down">‏−9% · הצפי: $2.32B</div></div>
+    <div class="kpi"><div class="v num">−19%</div><div class="l">חנויות קיימות בצפון אמריקה</div><div class="d down">גלובלי: ‏−13%</div></div>
+    <div class="kpi"><div class="v num">$1.18</div><div class="l">רווח למניה בלי החזר מכסים</div><div class="d down">הצפי: $1.11 · אשתקד: $2.59</div></div>
+    <div class="kpi"><div class="v num">7.8%</div><div class="l">רווחיות תפעולית בלי החזר מכסים</div><div class="d down">לעומת 17.0% אשתקד</div></div>
+    <div class="kpi"><div class="v num">+8%</div><div class="l">הכנסות בינלאומיות</div><div class="d up">סין ‏+12%</div></div>
+    <div class="kpi"><div class="v num">$1.2B</div><div class="l">מזומן</div><div class="d up">בלי חוב · ‏+$1B לרכישה עצמית</div></div>
+  </div>
+  <p class="body" style="margin-top:22px;color:var(--muted);font-size:15px">הערה: הרווחיות הגולמית המדווחת עלתה ל-57.1%, אבל 3.6 נקודות מתוכה הן החזר המכסים ($85.5M). ההוצאות התפעוליות עלו ל-45.7% מההכנסות, לעומת 38.5% אשתקד: עלויות קבועות על מכירות נמוכות יותר, יותר שיווק ויותר טכנולוגיה. החברה קנתה 2.6 מיליון מניות ב-$280M, במחיר ממוצע של $109, כ-10% מעל המחיר הנוכחי. המלאי יציב ($2.0B), ובכמות יחידות הוא ירד ב-6%. זו נקודה חיובית.</p>
+</section>
+
+<div class="rule"></div>
+
+<!-- 4 -->
+<section>
+  <div class="sec-label">4 · המגמה</div>
+  <h2>הכנסות שיורדות רבעון אחרי רבעון, ורבעון חגים חלש בהרבה מאשתקד</h2>
+  <p class="body">בגרף: ההכנסות בכל רבעון, במיליארדי דולרים. הרבעון הרביעי (נובמבר–ינואר) תמיד גבוה בגלל החגים. לכן ההשוואה החשובה היא לאותו רבעון בשנה שעברה: $3.64B אז, לעומת תחזית של כ-$3.08B עכשיו, ירידה של כ-15%.</p>
+
+  <figure>
+    <svg class="chart" viewBox="0 0 820 360" role="img" aria-label="הכנסות לפי רבעון">
+<line x1="40" y1="300" x2="790" y2="300" stroke="var(--muted)"/>
+<rect x="60" y="138" width="80" height="162" fill="var(--accent)"/>
+<text x="100" y="129" font-size="15" font-weight="700" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">$2.57B</text>
+<text x="100" y="324" font-size="14" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">Q3'25</text>
+<rect x="185" y="70" width="80" height="230" fill="var(--accent)"/>
+<text x="225" y="61" font-size="15" font-weight="700" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">$3.64B</text>
+<text x="225" y="324" font-size="14" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">Q4'25</text>
+<rect x="310" y="144" width="80" height="156" fill="var(--accent)"/>
+<text x="350" y="135" font-size="15" font-weight="700" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">$2.47B</text>
+<text x="350" y="324" font-size="14" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">Q1'26</text>
+<rect x="435" y="147" width="80" height="153" fill="var(--accent)"/>
+<text x="475" y="138" font-size="15" font-weight="700" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">$2.42B</text>
+<text x="475" y="324" font-size="14" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">Q2'26</text>
+<rect x="560" y="152" width="80" height="148" fill="var(--accent)"/>
+<text x="600" y="143" font-size="15" font-weight="700" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">$2.34B</text>
+<text x="600" y="324" font-size="14" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed" font-weight="700">Q3'26</text>
+<rect x="685" y="105" width="80" height="195" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="725" y="96" font-size="15" font-weight="700" fill="var(--muted)" text-anchor="middle" direction="ltr" unicode-bidi="embed">~$3.08B</text>
+<text x="725" y="324" font-size="14" fill="var(--muted)" text-anchor="middle" direction="ltr" unicode-bidi="embed">Q4'26E</text>
+</svg>
+    <figcaption>הכנסות לפי רבעון (שנת הכספים 2026 מסתיימת בסוף ינואר 2027). Q4'26E הוא אמצע התחזית: ‎$3.03–3.13B. מקור: דוחות החברה ו-FactSet.</figcaption>
+  </figure>
+
+  <div class="cols">
+    <div class="col">
+      <span class="idx">1</span>
+      <h3>צפון אמריקה: הלב שנחלש</h3>
+      <p>ההכנסות בארה"ב ירדו ב-17%, ובקנדה ב-16%. הטייצים לנשים, המוצר המזוהה ביותר עם המותג, "המשיכו להידרדר". בסוף השבוע של חג ההודיה המכירות בארה"ב היו חלשות מהצפוי, בעיקר באתר. ברבעון הרביעי צפויה ירידה של "low 20s" באחוזים.</p>
+    </div>
+    <div class="col">
+      <span class="idx">2</span>
+      <h3>סין: הנקודה החיובית</h3>
+      <p>ההכנסות בסין עלו ב-12% (5% בנטרול מטבע). המותג התאושש אחרי "אירועים מוקדם יותר בשנה" שפגעו בתדמית שלו שם. רוב 30 החנויות החדשות השנה נפתחות בסין. ברבעון הרביעי צפויה צמיחה של "low teens".</p>
+    </div>
+    <div class="col">
+      <span class="idx">3</span>
+      <h3>שאר העולם: מעורב</h3>
+      <p>ההכנסות עלו ב-2%, אבל המכירות בחנויות קיימות ירדו ב-10%. באוסטרליה יש מבצעי הנחות אגרסיביים, והחברה לא מצטרפת. באירופה הזכיין פתח חנויות בוורשה, בווינה ובאתונה. האתר ירד ב-14%, והחנויות ב-6%.</p>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 5 -->
+<section>
+  <div class="sec-label">5 · האבחנה של המנכ"לית</div>
+  <h2>ארבע בעיות שהיידי אוניל זיהתה בשלושה חודשים, ומה היא מתכננת לעשות</h2>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>תחום</th><th>הבעיה (במילים שלה)</th><th>התיקון</th></tr></thead>
+      <tbody>
+        <tr class="hl"><td>מוצר</td><td>"נכשלנו בחדשנות, המבחר התרחב מדי, האייקונים התיישנו". בעיה "מבנית ומערכתית"</td><td>מנהלת מוצר אחת (מגי גאוגר), צמצום פריטים מאביב 2027, ורענון של Align, ‏Scuba ו-Pace Breaker</td></tr>
+        <tr><td>חוויית לקוח</td><td>"החנויות אינן עוד בית לקהילה ולהשראה"</td><td>"איפוס זיעה" בחנויות מפתח בצפון אמריקה בקיץ 2027, אתר ואפליקציה חדשים, וצוות גלובלי למוכרים</td></tr>
+        <tr><td>מותג</td><td>"הלקוחות איבדו את הקשר הרגשי, והמותג נעשה פחות ייחודי"</td><td>מנהל מותג חדש, חזרה לשגרירים ולקהילות מקומיות, והגדרה מחדש של "המוזה" (הלקוחה האידיאלית)</td></tr>
+        <tr class="hl"><td>תפעול</td><td>"איטיים מדי, יקרים מדי ומסובכים מדי"</td><td>פיתוח מוצר מ-90 ל-70 שבועות (2028), ומשם ל-50. מסלול מהיר של 30 שבועות מחורף 2027. קיצוץ עלויות רוחבי</td></tr>
+        <tr><td>נעליים</td><td>"אין לנו כאן זכות לנצח"</td><td>יציאה מלאה במחצית הראשונה של 2027, בעלות של $30–35M</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="takeaway">
+    <div class="t">למה זה משנה למשקיע</div>
+    <p>זו אבחנה כנה ונוקבת, בדיוק מה שמשקיעים רצו לשמוע מהנהלה חדשה. אבל היא גם מבהירה כמה הבעיה עמוקה: זה לא "עונה גרועה", אלא מערכת שלמה של פיתוח, מבחר ומותג שצריך לבנות מחדש. ההשפעה המלאה תגיע רק באביב 2028, הקולקציה הראשונה שהצוות החדש מעצב מההתחלה. עד אז, משקיעים יצטרכו סבלנות.</p>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 6 -->
+<section>
+  <div class="sec-label">6 · התחזית</div>
+  <h2>רבעון חגים חלש, שנה שלמה בירידה, ו-2027 "שנת איפוס"</h2>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>מדד</th><th>Q4 2026</th><th>שנת 2026</th><th>השוואה</th></tr></thead>
+      <tbody>
+        <tr class="hl"><td>הכנסות</td><td class="n">$3.03–$3.13B · ‏−14%–17%</td><td class="n">$10.26–$10.36B · ‏−7%–8%</td><td>צפי שנתי: $10.46B</td></tr>
+        <tr class="hl"><td>רווח מתואם למניה</td><td class="n">$3.26–$3.48</td><td class="n">$9.56–$9.78</td><td>צפי Q4: ‏$4.01 · אשתקד: ‏$5.01 / ‏$13.26</td></tr>
+        <tr><td>רווחיות תפעולית (מתואמת)</td><td class="n">16.9%</td><td class="n">14.7%</td><td>‏−5.4 נק' / ‏−5.2 נק'</td></tr>
+        <tr><td>צפון אמריקה</td><td>ירידה ב-"low 20s"</td><td>ירידה ב-"low teens"</td><td>—</td></tr>
+        <tr><td>סין</td><td>צמיחה ב-"low teens"</td><td>צמיחה ב-"low teens"</td><td>—</td></tr>
+        <tr><td>השקעות הון</td><td>—</td><td class="n">~$635M</td><td>במקום $680–700M</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="body">התחזית השנתית כוללת $1.43 למניה מהחזרי מכסים שכבר התקבלו. בלעדיהם הרווח השנתי היה כ-$8.1–$8.4 למניה, ירידה של כ-38% מאשתקד ($13.26). לגבי 2027: "סביר להניח שנראה בה שנת איפוס, עם חזרה לצמיחה אחריה". ההנהלה צופה "לחץ נוסף על הרווחיות התפעולית". קונצנזוס האנליסטים לשנה הבאה ירד ל-$8.46 למניה.</p>
+  <ul class="tl">
+    <li><div class="when">מרץ 2027</div><div class="what">דוח הרבעון הרביעי ותוכנית אסטרטגית מפורטת לשלוש שנים: מוצר, חנויות, מותג ועלויות</div></li>
+    <li><div class="when">אביב 2027</div><div class="what">צמצום מורגש במספר הפריטים בחנויות</div></li>
+    <li><div class="when">קיץ–סתיו 2027</div><div class="what">רענון האייקונים (Align, ‏Groove, ‏Scuba, ‏Pace Breaker, ‏Metal Vent) ו"איפוס זיעה" בחנויות מפתח</div></li>
+    <li><div class="when">חורף 2027</div><div class="what">המוצרים הראשונים מהמסלול המהיר (30 שבועות)</div></li>
+    <li><div class="when">אביב 2028</div><div class="what">הקולקציה המלאה הראשונה של הצוות החדש. מכאן אמורה להתחיל החזרה לצמיחה</div></li>
+  </ul>
+</section>
+
+<div class="rule"></div>
+
+<!-- 7 -->
+<section>
+  <div class="sec-label">7 · מה ההנהלה אמרה בשיחה</div>
+  <h2>ארבעה מסרים: כנות מלאה, "לחזור לזיעה", צוות חדש, ו"מה שתקין בלולולמון יתקן את מה שלא"</h2>
+  <div class="cols" style="grid-template-columns:1fr 1fr">
+    <div class="col">
+      <h3>"הבעיות בשליטתנו, וכך גם הפתרונות"</h3>
+      <p>אוניל פתחה בהודאה בכישלון, אבל הדגישה שהמותג עדיין בעל "אחד הקשרים החזקים ביותר שראיתי ב-35 שנה בענף". לדבריה, לאף מתחרה אין את השילוב של בדים, חנויות, מוכרים מקצועיים ושגרירים.</p>
+    </div>
+    <div class="col">
+      <h3>"תחזירי אותנו לזיעה"</h3>
+      <p>זה המסר שאוניל שמעה מכל עובד ולקוח שפגשה: לחזור ליוגה, לסטודיו ולריצה, ולהיות "הכי לולולמון שאפשר". "לא נרדוף אחרי הכנסות שמחלישות את המותג". צמצום הפריטים יתחיל בלייפסטייל ובאקססוריז.</p>
+    </div>
+    <div class="col">
+      <h3>"צוות הנהלה חדש לגמרי"</h3>
+      <p>חמישה בכירים חדשים בתוך שלושה חודשים: מנהלת מוצר, מנהל תפעול, מנהל מותג, מנהלת אסטרטגיה ומנהלת תקשורת. לפי אוניל, לחלקם יש ניסיון מוכח בקיצור זמני פיתוח.</p>
+    </div>
+    <div class="col">
+      <h3>"אף אחד כאן לא מרוצה"</h3>
+      <p>מגן פרנק, סמנכ"לית הכספים: "אף אחד בהנהלה לא מרוצה מהתוצאות או מהתחזית". היא הדגישה שהחברה לא נותנת הנחות גורפות בבלאק פריידיי כדי לשמור על הפרימיום, ושהרכישה העצמית תימשך באותו קצב כמו ב-2025.</p>
+    </div>
+  </div>
+  <div class="takeaway">
+    <div class="t">הדבר שלא נאמר במפורש</div>
+    <p>לא נאמר כמה תרד ההכנסה ב-2027 ("מוקדם מדי לומר"), ולא כמה הכניסו הנעליים. גם לא הוזכרו המאבק עם המייסד צ'יפ וילסון ותחילת השנה הסוערת בהנהגה. ויש עוד נקודה: הרווחיות התפעולית השנה (14.7%) כוללת החזר מכסים של 2.1 נקודות. בלעדיו, הרווחיות כבר ב-12.6%, ובשנה הבאה צפויה עוד ירידה. השאלה הגדולה היא איפה הרצפה.</p>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 8 -->
+<section>
+  <div class="sec-label">8 · מה ניתן ללמוד משיחת המשקיעים</div>
+  <h2>האנליסטים ביקשו מספרים ולוחות זמנים, והמנכ"לית ענתה באסטרטגיה ובסיפורים מהחנויות</h2>
+  <p class="body">שמונה אנליסטים מבתי ההשקעות הגדולים (JPMorgan, ‏Morgan Stanley, ‏Baird, ‏Barclays, ‏Evercore, ‏BofA, ‏Goldman Sachs, ‏Telsey). כמה מהם פתחו ב"ברוכה הבאה". השאלות התרכזו בלוח הזמנים של התיקון, בעומק הירידה ב-2027 ובמצב הלקוחות.</p>
+
+  <div class="cols">
+    <div class="col">
+      <span class="idx">1</span>
+      <h3>על מה חזרו שוב ושוב</h3>
+      <p>"כמה עמוק האיפוס?" ‏JPMorgan ו-Morgan Stanley ביקשו מספרים ל-2027. בשתי הפעמים התשובה הייתה "מוקדם מדי, נחזור במרץ". המשמעות: גם ההנהלה עוד לא יודעת כמה מההכנסות תאבד בצמצום הפריטים.</p>
+    </div>
+    <div class="col">
+      <span class="idx">2</span>
+      <h3>המספר שהכי הפתיע</h3>
+      <p>90 שבועות. זה הזמן שלוקח היום לפתח מוצר, כמעט שנתיים. בענף שבו טרנדים משתנים ברשתות החברתיות בתוך שבועות, זה מסביר הרבה מהבעיה. היעד הוא 50 שבועות, ועד 30 במסלול המהיר.</p>
+    </div>
+    <div class="col">
+      <span class="idx">3</span>
+      <h3>איפה ההנהלה הייתה הכי ישירה</h3>
+      <p>האבחנה עצמה: "נכשלנו", "האייקונים התיישנו", "החנויות אינן עוד בית לקהילה". מעט מאוד מנכ"לים מדברים כך על החברה שלהם בשיחה הראשונה. זה מבטא כנות, וגם מוריד ציפיות באופן מכוון.</p>
+    </div>
+    <div class="col">
+      <span class="idx">4</span>
+      <h3>איפה ההנהלה עקפה</h3>
+      <p>Barclays שאלה אילו לקוחות אבדו, לפי גיל או פרופיל. התשובה הייתה כללית: "לא נאבד את הלקוחות הנאמנים, ונבנה לדור הבא". נתונים חיצוניים (Consumer Edge) מראים שהאובדן הגדול הוא בגילאי 18–24 ובבעלי הכנסה מעל $150 אלף.</p>
+    </div>
+    <div class="col">
+      <span class="idx">5</span>
+      <h3>המשפט שכדאי לזכור</h3>
+      <p>"אין שום דבר לא תקין בלולולמון שאי אפשר לתקן בעזרת מה שתקין בלולולמון" (ציטוט של יועץ, שאוניל חתמה בו את השיחה). המסר: הנכסים קיימים, וצריך רק להפעיל אותם נכון.</p>
+    </div>
+    <div class="col">
+      <span class="idx">6</span>
+      <h3>הסיגנל השקט</h3>
+      <p>"כל חנות צריכה להצדיק את מקומה". האטה בפתיחת חנויות, בחינת "גמישות בחוזי השכירות", ודיבור על "קונספט חנות עתידי". ייתכן שבמרץ תוכרז סגירת חנויות בצפון אמריקה. זה יעלה כסף בטווח הקצר, אבל ישפר את הרווחיות.</p>
+    </div>
+  </div>
+
+  <div class="takeaway">
+    <div class="t">הלקח למשקיע</div>
+    <p>זו שיחה קלאסית של "תחילת מפנה": מנכ"לית חדשה שמנקה את השולחן, מורידה ציפיות ובונה צוות. היסטורית, מפנים כאלה בענף האופנה לוקחים 2–3 שנים, וחלקם נכשלים. השאלה היא אם המותג עדיין חזק מספיק כדי לחזור. אוניל משוכנעת שכן, השוק עדיין לא.</p>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 9 -->
+<section>
+  <div class="sec-label">9 · איך השוק הגיב</div>
+  <h2>צניחה של כ-9% בלילה לשפל חדש, ואז היפוך: סגירה בעלייה של כ-3.7%</h2>
+  <p class="body">ב-8.12 המניה סגרה ב-$96.12. אחרי הדוח היא ירדה בכ-6.9% במסחר המאוחר, ל-$89.45 (Yahoo Finance). לפני הפתיחה ב-9.12 הירידה העמיקה ל-8.6%, ל-$87.87, שפל חדש של 52 שבועות (Benzinga). אבל במהלך היום המניה התהפכה ונסגרה ב-$99.64, עלייה של כ-3.7% (Motley Fool). שווי השוק: כ-$11B.</p>
+  <p class="body">ההקשר: מתחילת השנה המניה ירדה ב-54%, והיא כ-80% מתחת לשיא של כל הזמנים ($511). לפי Reuters היא נסחרת בכ-12 פעמים הרווח הצפוי, לעומת כ-26 ל-Nike וכ-15 ל-Adidas. לפי Motley Fool, היחס בין השווי להכנסות קרוב ל-1, "כמעט הזול ביותר אי פעם". האנליסטים חלוקים: ל-Jefferies ול-Morningstar התוכנית "נכונה". ‏Barclays שואלת "מתי, ואם בכלל" המותג יחזור. ‏Goldman מזהירה מ"סיכון ביצוע משמעותי".</p>
+  <div class="takeaway">
+    <div class="t">איך לקרוא את זה</div>
+    <p>ההיפוך מירידה של 9% לעלייה של 4% ביום אחד הוא סימן מעניין. ייתכן שהמוכרים כבר "מוצו", והמשקיעים העריכו את הכנות של המנכ"לית ואת האבחנה הברורה. במכפיל של 12 ובשווי של פעם אחת ההכנסות, הרבה מהחדשות הרעות כבר במחיר. אבל "זול" יכול להישאר זול לאורך זמן אם המכירות ממשיכות לרדת. המבחן הבא הוא מרץ.</p>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 10 -->
+<section>
+  <div class="sec-label">10 · סיכונים שכדאי להכיר</div>
+  <h2>הסיכון המרכזי: מפנה שלוקח יותר זמן מהצפוי, בזמן שהמתחרות ממשיכות לרוץ</h2>
+  <div class="risks">
+    <div class="risk"><span class="badge b-h">גבוה</span><h3>אובדן מותג</h3><p>לקוחות צעירים ובעלי הכנסה גבוהה עוברים ל-Alo ול-Vuori. מותג אופנה שאיבד "באזז" מתקשה מאוד להחזיר אותו.</p></div>
+    <div class="risk"><span class="badge b-h">גבוה</span><h3>ביצוע המפנה</h3><p>צוות חדש, מבנה חדש, צמצום פריטים ושינוי מחזור הפיתוח, הכל בבת אחת. השיפור צפוי רק ב-2028, ובינתיים ההכנסות והרווחיות יורדות.</p></div>
+    <div class="risk"><span class="badge b-m">בינוני</span><h3>שחיקת רווחיות</h3><p>בלי החזרי המכסים, הרווחיות התפעולית ירדה מ-17% ל-7.8% ברבעון. החנויות והעלויות הקבועות מכבידות כשהמכירות יורדות.</p></div>
+    <div class="risk"><span class="badge b-m">בינוני</span><h3>מכסים וצרכן</h3><p>מכסים נוספים של 10%–12.5% בתחזית, צרכן אמריקאי זהיר, ותחרות מחירים מסין ומהמותגים הזולים.</p></div>
+    <div class="risk"><span class="badge b-m">בינוני</span><h3>ממשל תאגידי</h3><p>מאבק פומבי עם המייסד, חילופי מנכ"ל ושינוי גדול בהנהלה. חוסר יציבות כזה עלול להאט החלטות.</p></div>
+    <div class="risk"><span class="badge b-l">נמוך</span><h3>מאזן</h3><p>$1.2B במזומן, בלי חוב, מלאי מבוקר ורכישה עצמית. הבעיה אינה פיננסית אלא עסקית.</p></div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 11 -->
+<section>
+  <div class="sec-label">11 · סיכונים מול הזדמנויות</div>
+  <h2>על כל סיכון יש הזדמנות מולו — ההכרעה תלויה באופק ההשקעה שלך</h2>
+  <div class="tbl">
+    <table class="vs">
+      <thead><tr><th style="width:22%">הנושא</th><th style="width:39%">ההזדמנות (התזה החיובית)</th><th style="width:39%">הסיכון (התזה השלילית)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>מותג</strong></td><td>"אחד הקשרים החזקים שראיתי ב-35 שנה". לקוחות נאמנים "מחכים לנו".</td><td>אובדן צעירים ובעלי הכנסה גבוהה. Alo ו-Vuori בתנופה.</td></tr>
+        <tr><td><strong>מוצר</strong></td><td>מנהלת מוצר מנוסה, פחות פריטים ויותר חדשנות, ומסלול מהיר של 30 שבועות.</td><td>הקולקציה המלאה הראשונה רק באביב 2028. זה זמן ארוך בענף אופנה.</td></tr>
+        <tr><td><strong>בינלאומי</strong></td><td>סין ‏+12%, אירופה דרך זכיינים, ו-25 מ-30 החנויות החדשות מחוץ לצפון אמריקה.</td><td>תלות בסין, וחולשה באוסטרליה ובחנויות קיימות בעולם.</td></tr>
+        <tr><td><strong>עלויות</strong></td><td>קיצוץ רוחבי, יציאה מנעליים, פחות השקעות הון, וחנויות שייבחנו אחת-אחת.</td><td>סגירת חנויות ומחיקות עולות כסף. הרווחיות תמשיך לרדת ב-2027.</td></tr>
+        <tr><td><strong>פרימיום</strong></td><td>מסרבת להנחות גורפות ושומרת על רווחיות גולמית גבוהה ועל מעמד המותג.</td><td>מחיר גבוה ללא חדשנות מבריח לקוחות למתחרות.</td></tr>
+        <tr><td><strong>החזר הון</strong></td><td>‏+$1B לרכישה עצמית, מזומן גבוה ובלי חוב.</td><td>קניית מניות ב-$109 שנראית יקרה בדיעבד.</td></tr>
+        <tr><td><strong>התמחור</strong></td><td>כ-12 פעמים הרווח, פעם אחת ההכנסות, ו-80% מתחת לשיא. "אולי זו הרצפה".</td><td>הרווח עוד יורד ב-2027, ולכן המכפיל האמיתי גבוה ממה שנראה.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="takeaway">
+    <div class="t">איך להשתמש בטבלה</div>
+    <p>משקיע לטווח קצר צריך לדעת שהמניה תזוז בחדות סביב מרץ (תוכנית שלוש השנים) ונתוני החגים. ההיפוך ביום הדוח מראה שיש קונים במחירים האלה. משקיע לטווח ארוך צריך לעקוב אחרי שלושה מדדים: המכירות בחנויות קיימות בצפון אמריקה (האם הירידה מתמתנת), הרווחיות הגולמית בלי החזרי המכסים, וקבלת הקולקציות החדשות בקיץ–סתיו 2027. זה הימור על מפנה, עם סיכוי גבוה וסיכון גבוה.</p>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 12 -->
+<section>
+  <div class="sec-label">12 · מילון מונחים</div>
+  <h2>עשרה מונחים שחוזרים בדוח, במשפט אחד כל אחד</h2>
+  <dl>
+    <dt>אתלז'ר (Athleisure)</dt><dd>בגדי ספורט שלובשים גם ביומיום, ולא רק באימון.</dd>
+    <dt>"Sweat" (זיעה)</dt><dd>הקטגוריה המקורית של לולולמון: יוגה, ריצה ואימון. המסר המרכזי של המפנה.</dd>
+    <dt>חנויות קיימות (Comparable sales)</dt><dd>שינוי במכירות בחנויות ובאתר שפעלו לפחות שנה. מנטרל פתיחת חנויות חדשות.</dd>
+    <dt>SKU</dt><dd>פריט ייחודי במלאי (דגם × צבע × מידה). צמצום SKU פירושו מבחר ממוקד יותר.</dd>
+    <dt>החזר מכסים (IEEPA)</dt><dd>כסף שהממשל האמריקאי החזיר על מכסים שהוטלו בחוק חירום ובוטלו. רווח חד-פעמי.</dd>
+    <dt>Educators</dt><dd>כך לולולמון קוראת למוכרים שלה, שמתמחים בהסבר על המוצרים ועל הבדים.</dd>
+    <dt>שגרירים (Ambassadors)</dt><dd>מאמני יוגה וספורטאים מקומיים שמקדמים את המותג בקהילה שלהם.</dd>
+    <dt>מחזור פיתוח</dt><dd>הזמן מרעיון למוצר עד שהוא על המדף. כרגע 90 שבועות, והיעד 50.</dd>
+    <dt>Markdowns</dt><dd>הורדות מחיר על מלאי שלא נמכר. פוגעות ברווחיות הגולמית.</dd>
+    <dt>"שנת איפוס"</dt><dd>שנה שבה החברה מקריבה הכנסות ורווח כדי לבנות מחדש את הבסיס לצמיחה.</dd>
+  </dl>
+</section>
+
+<footer>
+  <p><strong>מקורות:</strong> lululemon: הודעה על תוצאות הרבעון השלישי 2026 (8.12.2026). תמלול שיחת המשקיעים: StockOracle / FactSet. נתוני מסחר וצפי: Yahoo Finance, ‏Benzinga, ‏Motley Fool ו-Reuters (דרך KFGO) (8–10.12.2026). הרווח השנתי בלי החזרי מכסים הוא חישוב של הכותב. בקבצים לא נמצא לוגו, ולכן שם החברה מוצג כטקסט.</p>
+  <p>מסמך זה הוא סיכום חינוכי של מידע פומבי, ואינו ייעוץ השקעות, המלצה או הצעה לרכישת ניירות ערך. הנתונים נכונים למועד הפרסום ועשויים להשתנות. כל החלטת השקעה היא באחריות הקורא בלבד.</p>
+</footer>
+
+</main>
