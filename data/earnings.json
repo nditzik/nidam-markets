@@ -1,6 +1,6 @@
 {
   "today": "2026-12-11",
-  "todayCount": 0,
+  "todayCount": 1,
   "todayBig": [],
   "reactions": {
     "days": [
@@ -211,7 +211,14 @@
       }
     ]
   },
-  "reporting": [],
+  "reporting": [
+    {
+      "ticker": "VZLA",
+      "name": "Vizsla Silver Corp.",
+      "when": "",
+      "logo": "data/earnings/logos/VZLA.png"
+    }
+  ],
   "more": 0,
   "upcoming": [],
   "week": [
@@ -410,11 +417,19 @@
       "date": "2026-12-11",
       "dow": "שישי",
       "label": "11.12",
-      "total": 0,
-      "companies": []
+      "total": 1,
+      "companies": [
+        {
+          "ticker": "VZLA",
+          "name": "Vizsla Silver Corp.",
+          "when": "",
+          "logo": "data/earnings/logos/VZLA.png"
+        }
+      ]
     }
   ],
   "window": {
+    "VZLA": "2026-12-11",
     "ORCL": "2026-12-14",
     "ABVX": "2026-12-14",
     "KMTS": "2026-12-14",
@@ -438,7 +453,7 @@
     "DRI": "2026-12-18"
   },
   "_meta": {
-    "updatedAt": "11/12/2026 05:46",
+    "updatedAt": "11/12/2026 06:01",
     "source": "tradingview"
   }
 }
