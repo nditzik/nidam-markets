@@ -19,8 +19,12 @@
             "ticker": "CIEN",
             "name": "Ciena Corporation",
             "when": "before",
-            "status": "pending",
-            "logo": "data/earnings/logos/CIEN.png"
+            "status": "final",
+            "logo": "data/earnings/logos/CIEN.png",
+            "chg": -11.61,
+            "price": 233.57,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
           },
           {
             "ticker": "PL",
@@ -33,23 +37,30 @@
             "ticker": "BIRK",
             "name": "Birkenstock Holding plc",
             "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/BIRK.png",
+            "chg": -23.05,
+            "price": 25.01,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
+          },
+          {
+            "ticker": "FIZZ",
+            "name": "National Beverage Corp.",
+            "when": "after",
             "status": "pending",
-            "logo": "data/earnings/logos/BIRK.png"
+            "logo": "data/earnings/logos/FIZZ.png"
           },
           {
             "ticker": "UEC",
             "name": "Uranium Energy Corp.",
             "when": "before",
-            "status": "pending",
-            "logo": "data/earnings/logos/UEC.png"
-          },
-          {
-            "ticker": "RH",
-            "name": "RH",
-            "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/RH.png",
-            "logoBg": "dark"
+            "status": "final",
+            "logo": "data/earnings/logos/UEC.png",
+            "chg": -15.83,
+            "price": 5.05,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
           }
         ]
       },
@@ -61,15 +72,23 @@
             "ticker": "AVGO",
             "name": "Broadcom Inc.",
             "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/AVGO.png"
+            "status": "final",
+            "logo": "data/earnings/logos/AVGO.png",
+            "chg": 1.99,
+            "price": 322.66,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
           },
           {
             "ticker": "ADBE",
             "name": "Adobe Inc.",
             "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/ADBE.png"
+            "status": "final",
+            "logo": "data/earnings/logos/ADBE.png",
+            "chg": -1.96,
+            "price": 204.02,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
           },
           {
             "ticker": "CHWY",
@@ -98,8 +117,12 @@
             "ticker": "MTN",
             "name": "Vail Resorts, Inc.",
             "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/MTN.png"
+            "status": "final",
+            "logo": "data/earnings/logos/MTN.png",
+            "chg": -3.82,
+            "price": 131.91,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
           },
           {
             "ticker": "PLAB",
@@ -336,7 +359,7 @@
       "date": "2026-12-10",
       "dow": "חמישי",
       "label": "10.12",
-      "total": 6,
+      "total": 7,
       "companies": [
         {
           "ticker": "COST",
@@ -361,6 +384,12 @@
           "name": "Birkenstock Holding plc",
           "when": "before",
           "logo": "data/earnings/logos/BIRK.png"
+        },
+        {
+          "ticker": "FIZZ",
+          "name": "National Beverage Corp.",
+          "when": "after",
+          "logo": "data/earnings/logos/FIZZ.png"
         },
         {
           "ticker": "UEC",
@@ -409,7 +438,7 @@
     "DRI": "2026-12-18"
   },
   "_meta": {
-    "updatedAt": "11/12/2026 04:31",
+    "updatedAt": "11/12/2026 04:46",
     "source": "tradingview"
   }
 }
