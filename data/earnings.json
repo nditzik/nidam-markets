@@ -1,20 +1,154 @@
 {
-  "today": "2026-12-09",
-  "todayCount": 6,
-  "todayBig": [
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "capB": 1489.6
-    },
-    {
-      "ticker": "ADBE",
-      "name": "Adobe Inc.",
-      "capB": 85.8
-    }
-  ],
+  "today": "2026-12-11",
+  "todayCount": 1,
+  "todayBig": [],
   "reactions": {
     "days": [
+      {
+        "date": "2026-12-10",
+        "label": "10.12",
+        "items": [
+          {
+            "ticker": "COST",
+            "name": "Costco Wholesale Corporation",
+            "when": "after",
+            "status": "live",
+            "logo": "data/earnings/logos/COST.png",
+            "chg": -0.3,
+            "price": 1063.16,
+            "reactDate": "2026-12-11",
+            "baseDate": "2026-12-10"
+          },
+          {
+            "ticker": "CIEN",
+            "name": "Ciena Corporation",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/CIEN.png",
+            "chg": -11.61,
+            "price": 233.57,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
+          },
+          {
+            "ticker": "BIRK",
+            "name": "Birkenstock Holding plc",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/BIRK.png",
+            "chg": -23.05,
+            "price": 25.01,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
+          },
+          {
+            "ticker": "PL",
+            "name": "Planet Labs PBC Class A",
+            "when": "after",
+            "status": "live",
+            "logo": "data/earnings/logos/PL.png",
+            "chg": -6.76,
+            "price": 11.52,
+            "reactDate": "2026-12-11",
+            "baseDate": "2026-12-10"
+          },
+          {
+            "ticker": "FIZZ",
+            "name": "National Beverage Corp.",
+            "when": "after",
+            "status": "live",
+            "logo": "data/earnings/logos/FIZZ.png",
+            "chg": -7.56,
+            "price": 36.62,
+            "reactDate": "2026-12-11",
+            "baseDate": "2026-12-10"
+          },
+          {
+            "ticker": "UEC",
+            "name": "Uranium Energy Corp.",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/UEC.png",
+            "chg": -15.83,
+            "price": 5.05,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "label": "9.12",
+        "items": [
+          {
+            "ticker": "AVGO",
+            "name": "Broadcom Inc.",
+            "when": "after",
+            "status": "final",
+            "logo": "data/earnings/logos/AVGO.png",
+            "chg": 1.99,
+            "price": 322.66,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
+          },
+          {
+            "ticker": "ADBE",
+            "name": "Adobe Inc.",
+            "when": "after",
+            "status": "final",
+            "logo": "data/earnings/logos/ADBE.png",
+            "chg": -1.96,
+            "price": 204.02,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
+          },
+          {
+            "ticker": "CHWY",
+            "name": "Chewy, Inc. Class A",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/CHWY.png",
+            "logoBg": "dark",
+            "chg": 28.25,
+            "price": 26.38,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
+          },
+          {
+            "ticker": "CPB",
+            "name": "Campbell's Company",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/CPB.png",
+            "chg": -4.3,
+            "price": 21.83,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
+          },
+          {
+            "ticker": "MTN",
+            "name": "Vail Resorts, Inc.",
+            "when": "after",
+            "status": "final",
+            "logo": "data/earnings/logos/MTN.png",
+            "chg": -3.82,
+            "price": 131.91,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
+          },
+          {
+            "ticker": "PLAB",
+            "name": "Photronics, Inc.",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/PLAB.png",
+            "chg": -22.92,
+            "price": 19.5,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
+          }
+        ]
+      },
       {
         "date": "2026-12-08",
         "label": "8.12",
@@ -23,8 +157,12 @@
             "ticker": "SNPS",
             "name": "Synopsys, Inc.",
             "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/SNPS.png"
+            "status": "final",
+            "logo": "data/earnings/logos/SNPS.png",
+            "chg": 8.94,
+            "price": 457.33,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
           },
           {
             "ticker": "AZO",
@@ -52,8 +190,12 @@
             "ticker": "CASY",
             "name": "Casey's General Stores, Inc.",
             "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/CASY.png"
+            "status": "final",
+            "logo": "data/earnings/logos/CASY.png",
+            "chg": 2.42,
+            "price": 737.91,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
           },
           {
             "ticker": "SAIL",
@@ -67,101 +209,15 @@
             "baseDate": "2026-12-07"
           },
           {
-            "ticker": "GME",
-            "name": "GameStop Corp. Class A",
-            "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/GME.png"
-          }
-        ]
-      },
-      {
-        "date": "2026-12-07",
-        "label": "7.12",
-        "items": [
-          {
-            "ticker": "TOL",
-            "name": "Toll Brothers, Inc.",
+            "ticker": "LULU",
+            "name": "lululemon athletica inc.",
             "when": "after",
             "status": "final",
-            "logo": "data/earnings/logos/TOL.png",
-            "chg": -5.48,
-            "price": 136.71,
-            "reactDate": "2026-12-08",
-            "baseDate": "2026-12-07"
-          }
-        ]
-      },
-      {
-        "date": "2026-12-03",
-        "label": "3.12",
-        "items": [
-          {
-            "ticker": "RY",
-            "name": "Royal Bank of Canada",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/RY.png",
-            "chg": -0.48,
-            "price": 187.5,
-            "reactDate": "2026-12-03",
-            "baseDate": "2026-12-02"
-          },
-          {
-            "ticker": "TD",
-            "name": "Toronto-Dominion Bank",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/TD.png",
-            "chg": -4.13,
-            "price": 112.47,
-            "reactDate": "2026-12-03",
-            "baseDate": "2026-12-02"
-          },
-          {
-            "ticker": "CM",
-            "name": "Canadian Imperial Bank of Commerce",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/CM.png",
-            "chg": 3.42,
-            "price": 108.89,
-            "reactDate": "2026-12-03",
-            "baseDate": "2026-12-02"
-          },
-          {
-            "ticker": "VEEV",
-            "name": "Veeva Systems Inc. Class A",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/VEEV.png",
-            "chg": 2.71,
-            "price": 274.73,
-            "reactDate": "2026-12-04",
-            "baseDate": "2026-12-03"
-          },
-          {
-            "ticker": "KR",
-            "name": "Kroger Co.",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/KR.png",
-            "logoBg": "dark",
-            "chg": 1.21,
-            "price": 67.75,
-            "reactDate": "2026-12-03",
-            "baseDate": "2026-12-02"
-          },
-          {
-            "ticker": "DG",
-            "name": "Dollar General Corporation",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/DG.png",
-            "chg": 0.53,
-            "price": 134.02,
-            "reactDate": "2026-12-03",
-            "baseDate": "2026-12-02"
+            "logo": "data/earnings/logos/LULU.png",
+            "chg": 3.66,
+            "price": 99.64,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
           }
         ]
       }
@@ -169,60 +225,14 @@
   },
   "reporting": [
     {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "when": "after",
-      "logo": "data/earnings/logos/AVGO.png"
-    },
-    {
-      "ticker": "ADBE",
-      "name": "Adobe Inc.",
-      "when": "after",
-      "logo": "data/earnings/logos/ADBE.png"
-    },
-    {
-      "ticker": "CHWY",
-      "name": "Chewy, Inc. Class A",
-      "when": "before",
-      "logo": "data/earnings/logos/CHWY.png",
-      "logoBg": "dark"
-    },
-    {
-      "ticker": "CPB",
-      "name": "Campbell's Company",
-      "when": "before",
-      "logo": "data/earnings/logos/CPB.png"
-    },
-    {
-      "ticker": "MTN",
-      "name": "Vail Resorts, Inc.",
-      "when": "after",
-      "logo": "data/earnings/logos/MTN.png"
-    },
-    {
-      "ticker": "PLAB",
-      "name": "Photronics, Inc.",
-      "when": "before",
-      "logo": "data/earnings/logos/PLAB.png"
+      "ticker": "VZLA",
+      "name": "Vizsla Silver Corp.",
+      "when": "",
+      "logo": "data/earnings/logos/VZLA.png"
     }
   ],
   "more": 0,
-  "upcoming": [
-    {
-      "date": "2026-12-10",
-      "label": "10/12",
-      "dow": "ה׳",
-      "count": 7,
-      "tickers": [
-        "COST",
-        "CIEN",
-        "BIRK",
-        "PL",
-        "UEC",
-        "RH"
-      ]
-    }
-  ],
+  "upcoming": [],
   "week": [
     {
       "date": "2026-12-07",
@@ -275,16 +285,16 @@
           "logo": "data/earnings/logos/SAIL.png"
         },
         {
-          "ticker": "GME",
-          "name": "GameStop Corp. Class A",
-          "when": "after",
-          "logo": "data/earnings/logos/GME.png"
-        },
-        {
           "ticker": "LULU",
           "name": "lululemon athletica inc.",
           "when": "after",
           "logo": "data/earnings/logos/LULU.png"
+        },
+        {
+          "ticker": "GME",
+          "name": "GameStop Corp. Class A",
+          "when": "after",
+          "logo": "data/earnings/logos/GME.png"
         },
         {
           "ticker": "NAVN",
@@ -299,6 +309,13 @@
           "logo": "data/earnings/logos/CNM.png"
         },
         {
+          "ticker": "AVAV",
+          "name": "AeroVironment, Inc.",
+          "when": "after",
+          "logo": "data/earnings/logos/AVAV.png",
+          "logoBg": "dark"
+        },
+        {
           "ticker": "OLLI",
           "name": "Ollie's Bargain Outlet Holdings Inc",
           "when": "before",
@@ -309,13 +326,6 @@
           "name": "Braze, Inc. Class A",
           "when": "after",
           "logo": "data/earnings/logos/BRZE.png"
-        },
-        {
-          "ticker": "AVAV",
-          "name": "AeroVironment, Inc.",
-          "when": "after",
-          "logo": "data/earnings/logos/AVAV.png",
-          "logoBg": "dark"
         }
       ]
     },
@@ -395,6 +405,12 @@
           "logo": "data/earnings/logos/PL.png"
         },
         {
+          "ticker": "FIZZ",
+          "name": "National Beverage Corp.",
+          "when": "after",
+          "logo": "data/earnings/logos/FIZZ.png"
+        },
+        {
           "ticker": "UEC",
           "name": "Uranium Energy Corp.",
           "when": "before",
@@ -406,12 +422,6 @@
           "when": "after",
           "logo": "data/earnings/logos/RH.png",
           "logoBg": "dark"
-        },
-        {
-          "ticker": "VZLA",
-          "name": "Vizsla Silver Corp.",
-          "when": "",
-          "logo": "data/earnings/logos/VZLA.png"
         }
       ]
     },
@@ -419,24 +429,19 @@
       "date": "2026-12-11",
       "dow": "שישי",
       "label": "11.12",
-      "total": 0,
-      "companies": []
+      "total": 1,
+      "companies": [
+        {
+          "ticker": "VZLA",
+          "name": "Vizsla Silver Corp.",
+          "when": "",
+          "logo": "data/earnings/logos/VZLA.png"
+        }
+      ]
     }
   ],
   "window": {
-    "AVGO": "2026-12-09",
-    "ADBE": "2026-12-09",
-    "CHWY": "2026-12-09",
-    "CPB": "2026-12-09",
-    "MTN": "2026-12-09",
-    "PLAB": "2026-12-09",
-    "COST": "2026-12-10",
-    "CIEN": "2026-12-10",
-    "BIRK": "2026-12-10",
-    "PL": "2026-12-10",
-    "UEC": "2026-12-10",
-    "RH": "2026-12-10",
-    "VZLA": "2026-12-10",
+    "VZLA": "2026-12-11",
     "ORCL": "2026-12-14",
     "ABVX": "2026-12-14",
     "KMTS": "2026-12-14",
@@ -447,10 +452,20 @@
     "LEN": "2026-12-16",
     "TTC": "2026-12-16",
     "ABM": "2026-12-16",
-    "MLKN": "2026-12-16"
+    "MLKN": "2026-12-16",
+    "MU": "2026-12-17",
+    "ACN": "2026-12-17",
+    "CTAS": "2026-12-17",
+    "NKE": "2026-12-17",
+    "GIS": "2026-12-17",
+    "FDS": "2026-12-17",
+    "KMX": "2026-12-17",
+    "BB": "2026-12-17",
+    "CCL": "2026-12-18",
+    "DRI": "2026-12-18"
   },
   "_meta": {
-    "updatedAt": "09/12/2026 07:16",
+    "updatedAt": "11/12/2026 20:16",
     "source": "tradingview"
   }
 }
