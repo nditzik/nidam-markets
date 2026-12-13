@@ -1,7 +1,13 @@
 {
-  "today": "2026-12-13",
-  "todayCount": 0,
-  "todayBig": [],
+  "today": "2026-12-14",
+  "todayCount": 3,
+  "todayBig": [
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "capB": 302.2
+    }
+  ],
   "reactions": {
     "days": [
       {
@@ -223,20 +229,28 @@
       }
     ]
   },
-  "reporting": [],
+  "reporting": [
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "when": "",
+      "logo": "data/earnings/logos/ORCL.png"
+    },
+    {
+      "ticker": "ABVX",
+      "name": "Abivax SA Sponsored ADR",
+      "when": "",
+      "logo": "data/earnings/logos/ABVX.png"
+    },
+    {
+      "ticker": "KMTS",
+      "name": "Kestra Medical Technologies Ltd.",
+      "when": "after",
+      "logo": "data/earnings/logos/KMTS.png"
+    }
+  ],
   "more": 0,
   "upcoming": [
-    {
-      "date": "2026-12-14",
-      "label": "14/12",
-      "dow": "ב׳",
-      "count": 3,
-      "tickers": [
-        "ORCL",
-        "ABVX",
-        "KMTS"
-      ]
-    },
     {
       "date": "2026-12-15",
       "label": "15/12",
@@ -485,7 +499,7 @@
     "DRI": "2026-12-18"
   },
   "_meta": {
-    "updatedAt": "13/12/2026 23:46",
+    "updatedAt": "14/12/2026 00:01",
     "source": "tradingview"
   }
 }
