@@ -5,7 +5,7 @@
     {
       "ticker": "ORCL",
       "name": "Oracle Corporation",
-      "capB": 313.4
+      "capB": 319.3
     }
   ],
   "reactions": {
@@ -37,17 +37,6 @@
             "baseDate": "2026-12-09"
           },
           {
-            "ticker": "PL",
-            "name": "Planet Labs PBC Class A",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/PL.png",
-            "chg": -4.13,
-            "price": 11.85,
-            "reactDate": "2026-12-11",
-            "baseDate": "2026-12-10"
-          },
-          {
             "ticker": "BIRK",
             "name": "Birkenstock Holding plc",
             "when": "before",
@@ -57,6 +46,17 @@
             "price": 25.01,
             "reactDate": "2026-12-10",
             "baseDate": "2026-12-09"
+          },
+          {
+            "ticker": "PL",
+            "name": "Planet Labs PBC Class A",
+            "when": "after",
+            "status": "final",
+            "logo": "data/earnings/logos/PL.png",
+            "chg": -4.13,
+            "price": 11.85,
+            "reactDate": "2026-12-11",
+            "baseDate": "2026-12-10"
           },
           {
             "ticker": "FIZZ",
@@ -499,7 +499,7 @@
     "DRI": "2026-12-18"
   },
   "_meta": {
-    "updatedAt": "14/12/2026 16:46",
+    "updatedAt": "14/12/2026 17:01",
     "source": "tradingview"
   }
 }
