@@ -2,8 +2,8 @@
  "meta": {
   "version": 1,
   "created": "2026-08-01",
-  "last_updated": "2026-12-05",
-  "weeks_count": 19,
+  "last_updated": "2026-12-12",
+  "weeks_count": 20,
   "note": "שבועות 1-3 שוחזרו מהשיחה (22.8) לאחר איפוס סביבה — ערכי ליבה מלאים, פירוט חלקי",
   "weekly_checklist_v3": {
    "updated": "2026-09-19",
@@ -15244,6 +15244,1279 @@
      "date": "2026-12-11",
      "dow": "שישי",
      "tickers": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "data_date": "2026-12-11",
+   "source": "csv_drive_rotation_2026-12-12",
+   "spx_perf": {
+    "1w": -3.16,
+    "1m": -7.26,
+    "3m": -7.72,
+    "6m": -4.44,
+    "ytd": 3.22,
+    "1y": 2.39
+   },
+   "spx_levels": {
+    "close": 7066.17,
+    "ma20": 7267.542,
+    "ma50": 7509.6762,
+    "ma200": 7372.57,
+    "hi52": 7818.93,
+    "off_hi52": -9.63
+   },
+   "spx_breadth": {
+    "ma5": 16,
+    "ma20": 25,
+    "ma50": 40,
+    "ma100": 41,
+    "ma150": 46,
+    "ma200": 49
+   },
+   "week_no": 20,
+   "sectors": {
+    "XLK": {
+     "name_he": "טכנולוגיה",
+     "index_sym": "SRIT",
+     "close": 5822.17,
+     "perf": {
+      "1d": 1.21,
+      "1w": -2.66,
+      "1m": -11.33,
+      "3m": -16.84,
+      "6m": -12.47,
+      "ytd": 2.43,
+      "1y": 0.16
+     },
+     "rank": {
+      "1w": 3,
+      "1m": 11,
+      "3m": 11,
+      "6m": 11,
+      "1y": 7
+     },
+     "rank_gap": 0,
+     "rank_1m_wow": 0,
+     "ma": {
+      "ma20": 6047.8605,
+      "ma50": 6593.2562,
+      "ma100": 6760.8902,
+      "ma200": 6464.7085
+     },
+     "above_ma200": false,
+     "above_ma50": false,
+     "hi52": 7494.8,
+     "off_hi52": -22.32,
+     "pct_above_ma5": 26,
+     "pct_above_ma20": 29,
+     "pct_above_ma50": 26,
+     "pct_above_ma100": 33,
+     "pct_above_ma200": 41,
+     "pct_above_ma50_prev": 32,
+     "breadth_delta_wow": -6,
+     "breadth_direction": "falling",
+     "crs_val": 0.8239,
+     "crs_ma": 0.8334,
+     "crs_gap_pct": -1.14,
+     "crs_gap_pct_5d_ago": -2.62,
+     "crs_state": "falling_narrowing",
+     "new_highs_3m": null,
+     "new_lows_3m": null,
+     "bearish_div_count": null,
+     "bullish_div_count": null,
+     "squeeze_count": null,
+     "iv_rank": null,
+     "score_components": {
+      "rank_momentum": 11,
+      "breadth": 2,
+      "highs_lows": null,
+      "crs": 0,
+      "signals": null,
+      "raw": 13,
+      "max": 70
+     },
+     "rotation_score": 19,
+     "rotation_score_prev": 27,
+     "quadrant": "lagging",
+     "quadrant_prev": "lagging",
+     "flags": [],
+     "industries_note": "5,822 — ירדה פחות מהמדד (<span dir=\"ltr\">−2.7%</span>) אבל נשארה 11% מתחת בחודש ו-22% מתחת לשיא; רוחב 32%→26%. ה-CRS מתחת לממוצע אך הפער מצטמצם (<span dir=\"ltr\">−2.6%</span> ← <span dir=\"ltr\">−1.1%</span>).",
+     "verdict": {
+      "status": "out",
+      "cls": "broken",
+      "verdict": "מפגר — מתחת לכל הממוצעים",
+      "checks": [
+       "n0",
+       "p",
+       "n",
+       "n"
+      ]
+     }
+    },
+    "XLV": {
+     "name_he": "בריאות",
+     "index_sym": "SRHC",
+     "close": 2088.55,
+     "perf": {
+      "1d": -0.09,
+      "1w": -3.23,
+      "1m": -5.15,
+      "3m": 8.5,
+      "6m": 16.55,
+      "ytd": 15.65,
+      "1y": 16.97
+     },
+     "rank": {
+      "1w": 4,
+      "1m": 5,
+      "3m": 2,
+      "6m": 1,
+      "1y": 2
+     },
+     "rank_gap": -4,
+     "rank_1m_wow": 3,
+     "ma": {
+      "ma20": 2129.672,
+      "ma50": 2101.98,
+      "ma100": 2031.8927,
+      "ma200": 1895.0447
+     },
+     "above_ma200": true,
+     "above_ma50": false,
+     "hi52": 2210.66,
+     "off_hi52": -5.52,
+     "pct_above_ma5": 17,
+     "pct_above_ma20": 25,
+     "pct_above_ma50": 47,
+     "pct_above_ma100": 56,
+     "pct_above_ma200": 78,
+     "pct_above_ma50_prev": 69,
+     "breadth_delta_wow": -22,
+     "breadth_direction": "collapsing",
+     "crs_val": 0.2956,
+     "crs_ma": 0.2928,
+     "crs_gap_pct": 0.93,
+     "crs_gap_pct_5d_ago": 1.41,
+     "crs_state": "inflecting_down",
+     "new_highs_3m": null,
+     "new_lows_3m": null,
+     "bearish_div_count": null,
+     "bullish_div_count": null,
+     "squeeze_count": null,
+     "iv_rank": null,
+     "score_components": {
+      "rank_momentum": 13,
+      "breadth": 4,
+      "highs_lows": null,
+      "crs": 3,
+      "signals": null,
+      "raw": 20,
+      "max": 70
+     },
+     "rotation_score": 29,
+     "rotation_score_prev": 37,
+     "quadrant": "weakening",
+     "quadrant_prev": "weakening",
+     "flags": [],
+     "industries_note": "2,089 — נקודה וחצי מעל הקו שנקבע (2,087) וכבר מתחת לממוצע 50 (2,102); הרוחב ירד מ-69% ל-47%, מתחת לרף 50%. ה-CRS מעל הממוצע אך מתגלגל מטה (<span dir=\"ltr\">+1.4%</span> ← <span dir=\"ltr\">+0.9%</span>) — אחד משני תנאי הביטול התקיים, ולכן הרמה יורדת.",
+     "verdict": {
+      "status": "held",
+      "cls": "ok",
+      "verdict": "מאושר — ירד לרמה 1 מתוך 3",
+      "checks": [
+       "n0",
+       "p",
+       "n",
+       "y"
+      ]
+     }
+    },
+    "XLF": {
+     "name_he": "פיננסים",
+     "index_sym": "SRFI",
+     "close": 901.24,
+     "perf": {
+      "1d": -0.73,
+      "1w": -3.85,
+      "1m": -7.48,
+      "3m": -5.13,
+      "6m": 3.17,
+      "ytd": -1.14,
+      "1y": -1.03
+     },
+     "rank": {
+      "1w": 7,
+      "1m": 9,
+      "3m": 7,
+      "6m": 4,
+      "1y": 8
+     },
+     "rank_gap": -5,
+     "rank_1m_wow": 1,
+     "ma": {
+      "ma20": 936.4035,
+      "ma50": 933.8724,
+      "ma100": 939.4078,
+      "ma200": 902.2115
+     },
+     "above_ma200": false,
+     "above_ma50": false,
+     "hi52": 983.56,
+     "off_hi52": -8.37,
+     "pct_above_ma5": 0,
+     "pct_above_ma20": 9,
+     "pct_above_ma50": 22,
+     "pct_above_ma100": 28,
+     "pct_above_ma200": 42,
+     "pct_above_ma50_prev": 58,
+     "breadth_delta_wow": -36,
+     "breadth_direction": "collapsing",
+     "crs_val": 0.1275,
+     "crs_ma": 0.1288,
+     "crs_gap_pct": -0.96,
+     "crs_gap_pct_5d_ago": -0.25,
+     "crs_state": "falling",
+     "new_highs_3m": null,
+     "new_lows_3m": null,
+     "bearish_div_count": null,
+     "bullish_div_count": null,
+     "squeeze_count": null,
+     "iv_rank": null,
+     "score_components": {
+      "rank_momentum": 10,
+      "breadth": 0,
+      "highs_lows": null,
+      "crs": 0,
+      "signals": null,
+      "raw": 10,
+      "max": 70
+     },
+     "rotation_score": 14,
+     "rotation_score_prev": 14,
+     "quadrant": "weakening",
+     "quadrant_prev": "weakening",
+     "flags": [],
+     "industries_note": "901 — סגירה שבועית מתחת לקו הביטול (931) ומעט מתחת לקו 200 (902); רוחב 58%→22%. ה-CRS נשאר מתחת לממוצע והתרחק ממנו (<span dir=\"ltr\">−0.3%</span> ← <span dir=\"ltr\">−1.0%</span>) — וטו ה-CRS של השבוע שעבר התברר כמוצדק.",
+     "verdict": {
+      "status": "out",
+      "cls": "broken",
+      "verdict": "נשבר — הבחינה בוטלה",
+      "checks": [
+       "n0",
+       "n",
+       "n",
+       "n"
+      ]
+     }
+    },
+    "XLY": {
+     "name_he": "צריכה מחזורית",
+     "index_sym": "SRCD",
+     "close": 1885.4,
+     "perf": {
+      "1d": 0.83,
+      "1w": -3.83,
+      "1m": -5.21,
+      "3m": 0.8,
+      "6m": -0.37,
+      "ytd": -2.23,
+      "1y": -2.54
+     },
+     "rank": {
+      "1w": 6,
+      "1m": 7,
+      "3m": 3,
+      "6m": 5,
+      "1y": 9
+     },
+     "rank_gap": -2,
+     "rank_1m_wow": 0,
+     "ma": {
+      "ma20": 1934.702,
+      "ma50": 1914.7934,
+      "ma100": 1898.7278,
+      "ma200": 1891.1806
+     },
+     "above_ma200": false,
+     "above_ma50": false,
+     "hi52": 2024.18,
+     "off_hi52": -6.86,
+     "pct_above_ma5": 40,
+     "pct_above_ma20": 32,
+     "pct_above_ma50": 49,
+     "pct_above_ma100": 45,
+     "pct_above_ma200": 53,
+     "pct_above_ma50_prev": 68,
+     "breadth_delta_wow": -19,
+     "breadth_direction": "collapsing",
+     "crs_val": 0.2668,
+     "crs_ma": 0.266,
+     "crs_gap_pct": 0.31,
+     "crs_gap_pct_5d_ago": 1.25,
+     "crs_state": "inflecting_down",
+     "new_highs_3m": null,
+     "new_lows_3m": null,
+     "bearish_div_count": null,
+     "bullish_div_count": null,
+     "squeeze_count": null,
+     "iv_rank": null,
+     "score_components": {
+      "rank_momentum": 9,
+      "breadth": 4,
+      "highs_lows": null,
+      "crs": 3,
+      "signals": null,
+      "raw": 16,
+      "max": 70
+     },
+     "rotation_score": 23,
+     "rotation_score_prev": 29,
+     "quadrant": "weakening",
+     "quadrant_prev": "lagging",
+     "flags": [],
+     "industries_note": "1,885 — סגירה שבועית מתחת לקו הביטול (קו 200, 1,891 היום) ומתחת לממוצע 50 (1,915); רוחב 68%→49%. ה-CRS מתגלגל מטה וכמעט על הממוצע (<span dir=\"ltr\">+1.3%</span> ← <span dir=\"ltr\">+0.3%</span>).",
+     "verdict": {
+      "status": "out",
+      "cls": "broken",
+      "verdict": "הבחינה בוטלה — מתחת לקו 200",
+      "checks": [
+       "n0",
+       "p",
+       "n",
+       "n"
+      ]
+     }
+    },
+    "XLP": {
+     "name_he": "צריכה בסיסית",
+     "index_sym": "SRCS",
+     "close": 1001.62,
+     "perf": {
+      "1d": -0.81,
+      "1w": -3.41,
+      "1m": -2.43,
+      "3m": 8.58,
+      "6m": 5.68,
+      "ytd": 15.81,
+      "1y": 14.96
+     },
+     "rank": {
+      "1w": 5,
+      "1m": 2,
+      "3m": 1,
+      "6m": 2,
+      "1y": 3
+     },
+     "rank_gap": 0,
+     "rank_1m_wow": 1,
+     "ma": {
+      "ma20": 1027.2085,
+      "ma50": 997.85,
+      "ma100": 965.5309,
+      "ma200": 952.1486
+     },
+     "above_ma200": true,
+     "above_ma50": true,
+     "hi52": 1043.31,
+     "off_hi52": -4.0,
+     "pct_above_ma5": 9,
+     "pct_above_ma20": 24,
+     "pct_above_ma50": 61,
+     "pct_above_ma100": 67,
+     "pct_above_ma200": 67,
+     "pct_above_ma50_prev": 85,
+     "breadth_delta_wow": -24,
+     "breadth_direction": "collapsing",
+     "crs_val": 0.1417,
+     "crs_ma": 0.1411,
+     "crs_gap_pct": 0.47,
+     "crs_gap_pct_5d_ago": 1.75,
+     "crs_state": "inflecting_down",
+     "new_highs_3m": null,
+     "new_lows_3m": null,
+     "bearish_div_count": null,
+     "bullish_div_count": null,
+     "squeeze_count": null,
+     "iv_rank": null,
+     "score_components": {
+      "rank_momentum": 14,
+      "breadth": 8,
+      "highs_lows": null,
+      "crs": 3,
+      "signals": null,
+      "raw": 25,
+      "max": 70
+     },
+     "rotation_score": 36,
+     "rotation_score_prev": 37,
+     "quadrant": "weakening",
+     "quadrant_prev": "weakening",
+     "flags": [],
+     "industries_note": "1,002 — מעט מעל קו הביטול (ממוצע 50, 998) אחרי ירידה של 3.4%; רוחב 85%→61%. ה-CRS עדיין מעל הממוצע אבל מתגלגל מטה ומתקרב אליו (<span dir=\"ltr\">+1.8%</span> ← <span dir=\"ltr\">+0.5%</span>).",
+     "verdict": {
+      "status": "held",
+      "cls": "ok",
+      "verdict": "מאושר — רמה 1 מתוך 3",
+      "checks": [
+       "n0",
+       "p",
+       "p",
+       "y"
+      ]
+     }
+    },
+    "XLE": {
+     "name_he": "אנרגיה",
+     "index_sym": "SREN",
+     "close": 897.11,
+     "perf": {
+      "1d": -4.85,
+      "1w": -6.48,
+      "1m": -7.76,
+      "3m": -9.65,
+      "6m": 3.55,
+      "ytd": 30.52,
+      "1y": 28.43
+     },
+     "rank": {
+      "1w": 11,
+      "1m": 10,
+      "3m": 9,
+      "6m": 3,
+      "1y": 1
+     },
+     "rank_gap": -7,
+     "rank_1m_wow": -4,
+     "ma": {
+      "ma20": 947.3945,
+      "ma50": 986.8326,
+      "ma100": 967.5783,
+      "ma200": 921.2591
+     },
+     "above_ma200": false,
+     "above_ma50": false,
+     "hi52": 1076.5,
+     "off_hi52": -16.66,
+     "pct_above_ma5": 0,
+     "pct_above_ma20": 0,
+     "pct_above_ma50": 0,
+     "pct_above_ma100": 5,
+     "pct_above_ma200": 24,
+     "pct_above_ma50_prev": 19,
+     "breadth_delta_wow": -19,
+     "breadth_direction": "collapsing",
+     "crs_val": 0.127,
+     "crs_ma": 0.1303,
+     "crs_gap_pct": -2.6,
+     "crs_gap_pct_5d_ago": 1.53,
+     "crs_state": "falling",
+     "new_highs_3m": null,
+     "new_lows_3m": null,
+     "bearish_div_count": null,
+     "bullish_div_count": null,
+     "squeeze_count": null,
+     "iv_rank": null,
+     "score_components": {
+      "rank_momentum": 0,
+      "breadth": 0,
+      "highs_lows": null,
+      "crs": 0,
+      "signals": null,
+      "raw": 0,
+      "max": 70
+     },
+     "rotation_score": 0,
+     "rotation_score_prev": 54,
+     "quadrant": "weakening",
+     "quadrant_prev": "weakening",
+     "flags": [],
+     "industries_note": "897 — הירידה הגדולה של השבוע (<span dir=\"ltr\">−6.5%</span>), מתחת לכל הממוצעים כולל קו 200 (921); רוחב 19%→0%. ה-CRS חצה מטה את הממוצע (<span dir=\"ltr\">+1.5%</span> ← <span dir=\"ltr\">−2.6%</span>) — חציית המעלה של השבוע שעבר התבטלה תוך שבוע, כמו הקודמת.",
+     "verdict": {
+      "status": "out",
+      "cls": "broken",
+      "verdict": "נשבר — אין מניה מעל ממוצע 50",
+      "checks": [
+       "n",
+       "n",
+       "n",
+       "n"
+      ]
+     }
+    },
+    "XLI": {
+     "name_he": "תעשייה",
+     "index_sym": "SRIN",
+     "close": 1381.17,
+     "perf": {
+      "1d": 0.66,
+      "1w": -4.21,
+      "1m": -4.5,
+      "3m": -5.15,
+      "6m": -6.67,
+      "ytd": 5.18,
+      "1y": 3.7
+     },
+     "rank": {
+      "1w": 8,
+      "1m": 4,
+      "3m": 8,
+      "6m": 9,
+      "1y": 6
+     },
+     "rank_gap": 5,
+     "rank_1m_wow": -2,
+     "ma": {
+      "ma20": 1399.8495,
+      "ma50": 1413.9126,
+      "ma100": 1455.6663,
+      "ma200": 1460.9955
+     },
+     "above_ma200": false,
+     "above_ma50": false,
+     "hi52": 1577.25,
+     "off_hi52": -12.43,
+     "pct_above_ma5": 18,
+     "pct_above_ma20": 29,
+     "pct_above_ma50": 54,
+     "pct_above_ma100": 48,
+     "pct_above_ma200": 54,
+     "pct_above_ma50_prev": 77,
+     "breadth_delta_wow": -23,
+     "breadth_direction": "collapsing",
+     "crs_val": 0.1955,
+     "crs_ma": 0.1924,
+     "crs_gap_pct": 1.57,
+     "crs_gap_pct_5d_ago": 3.53,
+     "crs_state": "inflecting_down",
+     "new_highs_3m": null,
+     "new_lows_3m": null,
+     "bearish_div_count": null,
+     "bullish_div_count": null,
+     "squeeze_count": null,
+     "iv_rank": null,
+     "score_components": {
+      "rank_momentum": 13,
+      "breadth": 8,
+      "highs_lows": null,
+      "crs": 3,
+      "signals": null,
+      "raw": 24,
+      "max": 70
+     },
+     "rotation_score": 34,
+     "rotation_score_prev": 89,
+     "quadrant": "lagging",
+     "quadrant_prev": "improving",
+     "flags": [],
+     "industries_note": "1,381 — ירידה של 4.2% שמחקה את העלייה של השבוע שעבר; סגירה מתחת לממוצע 50 (1,414), רוחב 77%→54%. ה-CRS מעל הממוצע אך הפער הצטמצם ביותר מחצי (<span dir=\"ltr\">+3.5%</span> ← <span dir=\"ltr\">+1.6%</span>).",
+     "verdict": {
+      "status": "out",
+      "cls": "broken",
+      "verdict": "חזר אל מחוץ למודל — מתחת לממוצע 50",
+      "checks": [
+       "n",
+       "p",
+       "p",
+       "n"
+      ]
+     }
+    },
+    "XLB": {
+     "name_he": "חומרים",
+     "index_sym": "SRMA",
+     "close": 626.63,
+     "perf": {
+      "1d": 0.13,
+      "1w": -5.14,
+      "1m": -6.26,
+      "3m": -2.24,
+      "6m": -1.82,
+      "ytd": 9.09,
+      "1y": 10.51
+     },
+     "rank": {
+      "1w": 9,
+      "1m": 8,
+      "3m": 6,
+      "6m": 6,
+      "1y": 4
+     },
+     "rank_gap": -2,
+     "rank_1m_wow": 1,
+     "ma": {
+      "ma20": 640.418,
+      "ma50": 644.6758,
+      "ma100": 646.1459,
+      "ma200": 642.1403
+     },
+     "above_ma200": false,
+     "above_ma50": false,
+     "hi52": 677.14,
+     "off_hi52": -7.46,
+     "pct_above_ma5": 8,
+     "pct_above_ma20": 13,
+     "pct_above_ma50": 33,
+     "pct_above_ma100": 33,
+     "pct_above_ma200": 46,
+     "pct_above_ma50_prev": 67,
+     "breadth_delta_wow": -34,
+     "breadth_direction": "collapsing",
+     "crs_val": 0.0887,
+     "crs_ma": 0.0881,
+     "crs_gap_pct": 0.71,
+     "crs_gap_pct_5d_ago": 2.95,
+     "crs_state": "inflecting_down",
+     "new_highs_3m": null,
+     "new_lows_3m": null,
+     "bearish_div_count": null,
+     "bullish_div_count": null,
+     "squeeze_count": null,
+     "iv_rank": null,
+     "score_components": {
+      "rank_momentum": 12,
+      "breadth": 0,
+      "highs_lows": null,
+      "crs": 3,
+      "signals": null,
+      "raw": 15,
+      "max": 70
+     },
+     "rotation_score": 21,
+     "rotation_score_prev": 39,
+     "quadrant": "lagging",
+     "quadrant_prev": "weakening",
+     "flags": [],
+     "industries_note": "627 — סגירה שבועית מתחת לקו הביטול (643) ומתחת לכל הממוצעים; רוחב 67%→33%. ה-CRS עדיין מעט מעל הממוצע אבל מתגלגל מטה בחדות (<span dir=\"ltr\">+3.0%</span> ← <span dir=\"ltr\">+0.7%</span>), והדולר צמוד לשיא.",
+     "verdict": {
+      "status": "out",
+      "cls": "broken",
+      "verdict": "נשבר — הסיווג בוטל אחרי שבוע",
+      "checks": [
+       "n",
+       "p",
+       "n",
+       "n"
+      ]
+     }
+    },
+    "XLRE": {
+     "name_he": "נדל\"ן",
+     "index_sym": "SRRE",
+     "close": 277.36,
+     "perf": {
+      "1d": 0.43,
+      "1w": -1.85,
+      "1m": -2.51,
+      "3m": 0.34,
+      "6m": -2.44,
+      "ytd": 8.76,
+      "1y": 8.11
+     },
+     "rank": {
+      "1w": 2,
+      "1m": 3,
+      "3m": 4,
+      "6m": 7,
+      "1y": 5
+     },
+     "rank_gap": 4,
+     "rank_1m_wow": 2,
+     "ma": {
+      "ma20": 278.468,
+      "ma50": 274.6078,
+      "ma100": 277.4858,
+      "ma200": 277.342
+     },
+     "above_ma200": true,
+     "above_ma50": true,
+     "hi52": 293.1,
+     "off_hi52": -5.37,
+     "pct_above_ma5": 13,
+     "pct_above_ma20": 37,
+     "pct_above_ma50": 60,
+     "pct_above_ma100": 37,
+     "pct_above_ma200": 40,
+     "pct_above_ma50_prev": 90,
+     "breadth_delta_wow": -30,
+     "breadth_direction": "collapsing",
+     "crs_val": 0.0393,
+     "crs_ma": 0.0383,
+     "crs_gap_pct": 2.55,
+     "crs_gap_pct_5d_ago": 1.9,
+     "crs_state": "rising",
+     "new_highs_3m": null,
+     "new_lows_3m": null,
+     "bearish_div_count": null,
+     "bullish_div_count": null,
+     "squeeze_count": null,
+     "iv_rank": null,
+     "score_components": {
+      "rank_momentum": 25,
+      "breadth": 8,
+      "highs_lows": null,
+      "crs": 12,
+      "signals": null,
+      "raw": 45,
+      "max": 70
+     },
+     "rotation_score": 64,
+     "rotation_score_prev": 56,
+     "quadrant": "improving",
+     "quadrant_prev": "improving",
+     "flags": [],
+     "industries_note": "277.4 — בדיוק על קו הביטול (קו 200, 277.3); רוחב 90%→60%. ה-CRS מעל הממוצע ומתרחב (<span dir=\"ltr\">+1.9%</span> ← <span dir=\"ltr\">+2.6%</span>) וריבית השוק ירדה מתחת לממוצע 20 — אבל המחיר על הקו והמדד מתחת לקו 200, ולכן הרמה לא עולה.",
+     "verdict": {
+      "status": "held",
+      "cls": "ok",
+      "verdict": "מאושר — רמה 1 מתוך 3, על הקו",
+      "checks": [
+       "y",
+       "y",
+       "p",
+       "y"
+      ]
+     }
+    },
+    "XLU": {
+     "name_he": "תשתיות",
+     "index_sym": "SRUT",
+     "close": 421.96,
+     "perf": {
+      "1d": -2.56,
+      "1w": -5.95,
+      "1m": -5.15,
+      "3m": -1.4,
+      "6m": -5.17,
+      "ytd": -2.73,
+      "1y": -2.89
+     },
+     "rank": {
+      "1w": 10,
+      "1m": 6,
+      "3m": 5,
+      "6m": 8,
+      "1y": 10
+     },
+     "rank_gap": 2,
+     "rank_1m_wow": -5,
+     "ma": {
+      "ma20": 441.07,
+      "ma50": 434.646,
+      "ma100": 434.2003,
+      "ma200": 448.0577
+     },
+     "above_ma200": false,
+     "above_ma50": false,
+     "hi52": 482.91,
+     "off_hi52": -12.62,
+     "pct_above_ma5": 0,
+     "pct_above_ma20": 7,
+     "pct_above_ma50": 27,
+     "pct_above_ma100": 23,
+     "pct_above_ma200": 13,
+     "pct_above_ma50_prev": 93,
+     "breadth_delta_wow": -66,
+     "breadth_direction": "collapsing",
+     "crs_val": 0.0597,
+     "crs_ma": 0.0606,
+     "crs_gap_pct": -1.46,
+     "crs_gap_pct_5d_ago": 2.2,
+     "crs_state": "falling",
+     "new_highs_3m": null,
+     "new_lows_3m": null,
+     "bearish_div_count": null,
+     "bullish_div_count": null,
+     "squeeze_count": null,
+     "iv_rank": null,
+     "score_components": {
+      "rank_momentum": 8,
+      "breadth": 0,
+      "highs_lows": null,
+      "crs": 0,
+      "signals": null,
+      "raw": 8,
+      "max": 70
+     },
+     "rotation_score": 11,
+     "rotation_score_prev": 93,
+     "quadrant": "lagging",
+     "quadrant_prev": "improving",
+     "flags": [],
+     "industries_note": "422 — ירידה של 6% אל מתחת לממוצע 50 (435) ולקו 200 (448); הרוחב נפל מ-93% ל-27%, הירידה הגדולה בשוק. ה-CRS חצה מטה את הממוצע (<span dir=\"ltr\">+2.2%</span> ← <span dir=\"ltr\">−1.5%</span>), למרות שריבית השוק ירדה.",
+     "verdict": {
+      "status": "out",
+      "cls": "broken",
+      "verdict": "חזר אל מחוץ למודל — הרוחב נפל",
+      "checks": [
+       "p",
+       "n",
+       "n",
+       "n"
+      ]
+     }
+    },
+    "XLC": {
+     "name_he": "תקשורת",
+     "index_sym": "SRTS",
+     "close": 411.99,
+     "perf": {
+      "1d": 1.04,
+      "1w": -0.08,
+      "1m": -1.81,
+      "3m": -10.66,
+      "6m": -11.08,
+      "ytd": -8.93,
+      "1y": -8.3
+     },
+     "rank": {
+      "1w": 1,
+      "1m": 1,
+      "3m": 10,
+      "6m": 10,
+      "1y": 11
+     },
+     "rank_gap": 9,
+     "rank_1m_wow": 3,
+     "ma": {
+      "ma20": 410.465,
+      "ma50": 429.5118,
+      "ma100": 444.4194,
+      "ma200": 454.9041
+     },
+     "above_ma200": false,
+     "above_ma50": false,
+     "hi52": 508.66,
+     "off_hi52": -19.0,
+     "pct_above_ma5": 32,
+     "pct_above_ma20": 73,
+     "pct_above_ma50": 64,
+     "pct_above_ma100": 59,
+     "pct_above_ma200": 55,
+     "pct_above_ma50_prev": 59,
+     "breadth_delta_wow": 5,
+     "breadth_direction": "rising",
+     "crs_val": 0.0583,
+     "crs_ma": 0.0564,
+     "crs_gap_pct": 3.32,
+     "crs_gap_pct_5d_ago": 1.28,
+     "crs_state": "rising",
+     "new_highs_3m": null,
+     "new_lows_3m": null,
+     "bearish_div_count": null,
+     "bullish_div_count": null,
+     "squeeze_count": null,
+     "iv_rank": null,
+     "score_components": {
+      "rank_momentum": 30,
+      "breadth": 16,
+      "highs_lows": null,
+      "crs": 12,
+      "signals": null,
+      "raw": 58,
+      "max": 70
+     },
+     "rotation_score": 83,
+     "rotation_score_prev": 66,
+     "quadrant": "improving",
+     "quadrant_prev": "improving",
+     "flags": [],
+     "industries_note": "412 — כמעט בלי שינוי בשבוע שבו המדד ירד 3.2%; הסקטור היחיד שהרוחב שלו עלה (59%→64%). ה-CRS מעל הממוצע ומתרחב (<span dir=\"ltr\">+1.3%</span> ← <span dir=\"ltr\">+3.3%</span>), אבל המחיר מתחת לממוצע 50 (430) ו-19% מתחת לשיא.",
+     "verdict": {
+      "status": "out",
+      "cls": "bounce",
+      "verdict": "ריבאונד — החזקה של השבוע, מתחת לממוצע 50",
+      "checks": [
+       "n0",
+       "y",
+       "p",
+       "n"
+      ]
+     }
+    }
+   },
+   "intermarket": {
+    "data": {
+     "us10y": {
+      "close": 4.88,
+      "1d": -0.81,
+      "1w": -2.79,
+      "1m": -2.2,
+      "3m": -1.81,
+      "ma20": 4.9915,
+      "ma50": 5.0356,
+      "ma200": 4.6632,
+      "hi52": 5.31,
+      "lo52": 3.96,
+      "off_hi52": -8.1,
+      "sym": "TNX"
+     },
+     "dxy": {
+      "close": 105.51,
+      "1d": -0.15,
+      "1w": 0.58,
+      "1m": 2.54,
+      "3m": 6.45,
+      "ma20": 104.361,
+      "ma50": 103.0124,
+      "ma200": 100.5635,
+      "hi52": 105.67,
+      "lo52": 96.21,
+      "off_hi52": -0.15,
+      "sym": "DXY"
+     },
+     "oil": {
+      "close": 77.2,
+      "1d": -5.75,
+      "1w": -7.16,
+      "1m": -9.63,
+      "3m": -11.95,
+      "ma20": 83.093,
+      "ma50": 88.938,
+      "ma200": 79.8625,
+      "hi52": 102.21,
+      "lo52": 55.84,
+      "off_hi52": -24.47,
+      "sym": "CLF27"
+     },
+     "gold": {
+      "close": 3720.6,
+      "1d": -0.04,
+      "1w": -0.95,
+      "1m": -7.0,
+      "3m": -15.61,
+      "ma20": 3703.68,
+      "ma50": 3934.772,
+      "ma200": 4397.5815,
+      "hi52": 5508.6,
+      "lo52": 3515.4,
+      "off_hi52": -32.46,
+      "sym": "GCZ26"
+     }
+    },
+    "read_he": "הבין-שוקי מאשר את רוב הטבלה: הנפט מתחת לכל הממוצעים מאשר את החולשה באנרגיה, והדולר הצמוד לשיא מאשר את הביטול בחומרים ובתעשייה. הסתירה היחידה היא בריבית השוק — היא ירדה אל מתחת ל-5% ולשני הממוצעים הקצרים, מה שתומך בנדל\"ן, אבל התשתיות ירדו 6% באותו שבוע. בגלל הסתירה התמיכה של הריבית נספרת לנדל\"ן בלבד, ולתשתיות כחלקית."
+   },
+   "radar": {
+    "breadth": "65/111 קבוצות עם שינוי אלפא חיובי; מפת חום 7/111 חיוביות בחודש",
+    "inflows": [
+     {
+      "industry": "Hotels & Motels",
+      "alpha_chg": 9.42,
+      "alpha": 16.28
+     },
+     {
+      "industry": "Transportation - Airline",
+      "alpha_chg": 9.38,
+      "alpha": -3.07
+     },
+     {
+      "industry": "Medical Instruments",
+      "alpha_chg": 4.35,
+      "alpha": -6.35
+     },
+     {
+      "industry": "Semi Analog & Mixed",
+      "alpha_chg": 4.29,
+      "alpha": 3.46
+     },
+     {
+      "industry": "Communications Components",
+      "alpha_chg": 3.54,
+      "alpha": -2.71
+     },
+     {
+      "industry": "Auto - Domestic",
+      "alpha_chg": 3.13,
+      "alpha": -33.0
+     },
+     {
+      "industry": "Advertising Marketing Services",
+      "alpha_chg": 2.92,
+      "alpha": -23.0
+     },
+     {
+      "industry": "Electronics - Semiconductors",
+      "alpha_chg": 2.47,
+      "alpha": -21.36
+     },
+     {
+      "industry": "Medical Services",
+      "alpha_chg": 2.41,
+      "alpha": 4.61
+     },
+     {
+      "industry": "Aerospace - Defense Equipment",
+      "alpha_chg": 2.37,
+      "alpha": -7.55
+     }
+    ],
+    "outflows": [
+     {
+      "industry": "Oil - US Exploration & Product",
+      "alpha_chg": -9.59,
+      "alpha": -7.83
+     },
+     {
+      "industry": "Transportation - Ship",
+      "alpha_chg": -6.95,
+      "alpha": 16.16
+     },
+     {
+      "industry": "Oil - Field Services",
+      "alpha_chg": -6.69,
+      "alpha": -25.18
+     },
+     {
+      "industry": "Oil - International Integrated",
+      "alpha_chg": -6.38,
+      "alpha": -6.71
+     },
+     {
+      "industry": "Oil - US Integrated",
+      "alpha_chg": -5.82,
+      "alpha": -8.01
+     },
+     {
+      "industry": "Oil - Refining and Marketing",
+      "alpha_chg": -4.97,
+      "alpha": 36.62
+     },
+     {
+      "industry": "Machinery - Electrical",
+      "alpha_chg": -4.78,
+      "alpha": -24.77
+     },
+     {
+      "industry": "Oil - Production & Pipeline",
+      "alpha_chg": -4.44,
+      "alpha": 3.26
+     },
+     {
+      "industry": "Oil Field Machinery & Equip",
+      "alpha_chg": -3.68,
+      "alpha": -15.14
+     },
+     {
+      "industry": "Oil - US Royalty Trusts",
+      "alpha_chg": -3.31,
+      "alpha": -1.32
+     }
+    ]
+   },
+   "earnings_season": {
+    "week_of_season": 8,
+    "season_over": true,
+    "next_week_frozen": [],
+    "caution": [
+     "XLK (ORCL, MU, ACN, JBL)",
+     "XLY (NKE, LEN, CCL, DRI, KMX)",
+     "XLP (GIS)"
+    ],
+    "reactions": {},
+    "reactions_note": "מחוץ לעונת הדוחות; עונת Q4 תיפתח באמצע ינואר.",
+    "macro_next_week": "מדד מחירי היצרן ביום שלישי 15.12 (לפי לוח האתר); פקיעה רבעונית ביום שישי 18.12"
+   },
+   "recommendations": [
+    {
+     "action": "approved_level_1",
+     "sector": "XLP",
+     "trigger": "מאושר, רמת אישור 1 מתוך 3, בלי שינוי (1002, רוחב 85→61, CRS +1.8→+0.5 מתגלגל מטה). ביטול: סגירה שבועית <998 (ממוצע 50), או CRS חוצה מטה + רוחב<50",
+     "confidence": "low"
+    },
+    {
+     "action": "approved_level_1",
+     "sector": "XLRE",
+     "trigger": "מאושר, רמת אישור 1 מתוך 3, על קו הביטול (277.4 מול 277.3, רוחב 90→60, CRS +2.6 מתרחב, ריבית 4.88 מתחת לממוצע 20). רמה 2: סגירה שבועית >278.5 (ממוצע 20) + רוחב>70 + ריבית <4.99. ביטול: סגירה שבועית <277 (קו 200)",
+     "confidence": "low"
+    },
+    {
+     "action": "approved_level_1",
+     "sector": "XLV",
+     "trigger": "מאושר, ירד מרמה 2 לרמה 1 מתוך 3 (2089, מתחת לממוצע 50 ב-2102, רוחב 69→47, CRS +1.4→+0.9 מתגלגל מטה). רמה 2: סגירה שבועית >2102 + רוחב>50 + CRS מתרחב. ביטול: סגירה שבועית <2087 + רוחב<50",
+     "confidence": "low"
+    },
+    {
+     "action": "out_of_model",
+     "sector": "XLB",
+     "trigger": "הסיווג \"מאושר\" בוטל (627<643, רוחב 67→33, CRS +3.0→+0.7; דולר נגד). חזרה למעקב: סגירה שבועית >645 (ממוצע 50) + רוחב>50 + CRS מתרחב מעל הממוצע; מועמדות רק בשבוע שני",
+     "confidence": "medium"
+    },
+    {
+     "action": "out_of_model",
+     "sector": "XLY",
+     "trigger": "הבחינה בוטלה (1885<1890, רוחב 68→49, CRS +0.3). חזרה למעקב: סגירה שבועית >1915 (ממוצע 50) + רוחב>60 + CRS מתרחב מעל הממוצע",
+     "confidence": "medium"
+    },
+    {
+     "action": "out_of_model",
+     "sector": "XLF",
+     "trigger": "הבחינה בוטלה (901<931, מתחת לקו 200 ב-902, רוחב 58→22, CRS −1.0). חזרה למעקב: סגירה שבועית >934 (ממוצע 50) + CRS חוצה מעלה + רוחב>50",
+     "confidence": "high"
+    },
+    {
+     "action": "out_of_model",
+     "sector": "XLU",
+     "trigger": "חזרו אל מחוץ למודל (422<431, רוחב 93→27, CRS +2.2→−1.5 חצה מטה). חזרה למעקב: סגירה שבועית >435 (ממוצע 50) + CRS חוצה מעלה + רוחב>50; מועמדות רק מעל 448 (קו 200)",
+     "confidence": "medium"
+    },
+    {
+     "action": "out_of_model",
+     "sector": "XLI",
+     "trigger": "חזרה אל מחוץ למודל (1381<1417, רוחב 77→54, CRS +3.5→+1.6 מתגלגל מטה; דולר נגד). חזרה למעקב: סגירה שבועית >1414 (ממוצע 50) + CRS מתרחב; מועמדות רק מעל 1461 (קו 200)",
+     "confidence": "medium"
+    },
+    {
+     "action": "out_of_model",
+     "sector": "XLC",
+     "trigger": "ריבאונד, החזקה של השבוע (412, רוחב 59→64, CRS +1.3→+3.3 מתרחב; מתחת לממוצע 50). חזרה למעקב: סגירה שבועית >430 (ממוצע 50); מועמדות רק מעל 455 (קו 200) + שבוע שני",
+     "confidence": "medium"
+    },
+    {
+     "action": "out_of_model",
+     "sector": "XLE",
+     "trigger": "נשבר (897, מתחת לקו 200 ב-921, רוחב 0, CRS +1.5→−2.6 חצה מטה; נפט 77.2 מתחת לכל הממוצעים). חזרה למעקב: סגירה שבועית >947 (ממוצע 20) + נפט >79.9 (קו 200) + רוחב>30 + שבוע שני של CRS מעל הממוצע",
+     "confidence": "high"
+    },
+    {
+     "action": "out_of_model",
+     "sector": "XLK",
+     "trigger": "מפגר (5822, רוחב 32→26, CRS −2.6→−1.1 מצטמצם). חזרה: סגירה שבועית >6048 (ממוצע 20) + רוחב>50 + CRS חוצה מלמטה",
+     "confidence": "high"
+    }
+   ],
+   "signals": {
+    "distribution": [
+     "XLE: <span dir=\"ltr\">−6.5%</span> בשבוע, רוחב 19→0, ה-CRS חצה מטה (+1.5→−2.6); שמונה מעשר היציאות הגדולות במכ\"ם",
+     "XLU: <span dir=\"ltr\">−6.0%</span> בשבוע, רוחב 93→27, ה-CRS חצה מטה (+2.2→−1.5)",
+     "XLB: סגירה מתחת לקו 200, רוחב 67→33 — האישור בוטל",
+     "XLF: מתחת לקו 200, רוחב 58→22; בנקים אזוריים בתחתית מפת החום",
+     "S&P 500: מתחת לכל הממוצעים, רוחב 64→40"
+    ],
+    "accumulation": [
+     "XLC: כמעט בלי שינוי בשבוע של <span dir=\"ltr\">−3.2%</span> במדד, רוחב 59→64, CRS +1.3→+3.3",
+     "XLRE: ירד פחות מהמדד, CRS +1.9→+2.6 — אבל רוחב 90→60",
+     "מלונות וחברות תעופה: הכניסות הגדולות במכ\"ם (+9.4 כל אחת) על רקע ירידת הנפט"
+    ]
+   },
+   "notes": "שבוע 20 — S&P 7,066 (−3.16%), מתחת לכל הממוצעים (ממוצע 20 ב-7,268, קו 200 ב-7,373); רוחב 64→40. כל 11 הסקטורים ירדו. הפד העלה ריבית ל-4.00%–4.25% ואותת על שתי העלאות ב-2027; CPI לפי הצפי (3.7%). ריבית השוק ירדה ל-4.88 (מתחת לממוצע 20 ו-50), דולר 105.5 צמוד לשיא, נפט 77.2 (−7.2%, מתחת לקו 200), זהב 3,721. בוטלו: חומרים (אושרו לפני שבוע; 627<643) — פספוס; צריכה מחזורית (1,885<1,890) ופיננסים (901<931) יצאו מהבחינה; תשתיות (422<431, רוחב 93→27, CRS חצה מטה) ותעשייה (1,381<1,417) יצאו מהמעקב. נשארו מאושרים, כולם רמה 1 ובמרחק של פחות מחצי אחוז מהקו: צריכה בסיסית (1,002 מול 998), נדל\"ן (277.4 מול 277.3, CRS מתרחב) ובריאות (ירדה מרמה 2; 2,089 מול 2,087, רוחב 47). תקשורת החזקה של השבוע (−0.1%, רוחב 59→64, CRS +3.3) אבל מתחת לממוצע 50 (430). אנרגיה נשברה (−6.5%, רוחב 0, CRS חצה מטה). טכנולוגיה מפגרת, CRS מצטמצם. הסקטור הבא: אין עם 4 מתוך 5; הקרובה ביותר תקשורת. לפנינו: PPI ב-15.12, אורקל ומייקרון, פקיעה רבעונית 18.12.",
+   "lessons": [
+    "סקטור לא עולה מ\"בבחינה\" ל\"מאושר\" כשגם המדד עצמו מתחת לקו 200 וגם המאקרו של הסקטור נגדו — במצב כזה הוא נשאר בבחינה גם אם תנאי המחיר, הרוחב וה-CRS התקיימו (חומרים, 5.12→12.12)."
+   ],
+   "earnings_next_week": [
+    {
+     "date": "2026-12-14",
+     "dow": "שני",
+     "tickers": [
+      [
+       "ORCL",
+       ""
+      ],
+      [
+       "ABVX",
+       ""
+      ],
+      [
+       "KMTS",
+       "after"
+      ]
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "dow": "שלישי",
+     "tickers": [
+      [
+       "HEI",
+       "after"
+      ],
+      [
+       "NDSN",
+       "after"
+      ],
+      [
+       "WOR",
+       "after"
+      ]
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "dow": "רביעי",
+     "tickers": [
+      [
+       "JBL",
+       "before"
+      ],
+      [
+       "LEN",
+       "after"
+      ],
+      [
+       "TTC",
+       "before"
+      ],
+      [
+       "ABM",
+       "before"
+      ],
+      [
+       "MLKN",
+       "after"
+      ]
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "dow": "חמישי",
+     "tickers": [
+      [
+       "MU",
+       "after"
+      ],
+      [
+       "ACN",
+       "before"
+      ],
+      [
+       "CTAS",
+       "before"
+      ],
+      [
+       "NKE",
+       "after"
+      ],
+      [
+       "GIS",
+       "before"
+      ],
+      [
+       "FDS",
+       "before"
+      ],
+      [
+       "KMX",
+       "before"
+      ],
+      [
+       "BB",
+       "after"
+      ]
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "dow": "שישי",
+     "tickers": [
+      [
+       "CCL",
+       "before"
+      ],
+      [
+       "DRI",
+       "before"
+      ]
+     ]
     }
    ]
   }

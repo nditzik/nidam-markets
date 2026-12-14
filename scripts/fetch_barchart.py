@@ -228,7 +228,10 @@ def run_imap():
             is_review = SUBJECT_MARK in subject
             # 21.11.2026: מ-12.11 הנושא הוא "סיכום טרום-מסחר (Barchart) | <תאריך>: <כותרת>" (במקום
             # "טרום מסחר בוול סטריט | …") — המהדורה הגיעה כל יום, אבל האתר והבריאות הראו "לא הגיע מאז 11.11".
-            is_premkt = (PREMKT_MARK in subject or (PREMKT_RE.search(subject) is not None and "Barchart" in subject)) and not is_review
+            # 14.12.2026: מ-9.12 הנושא הוא "סיכום טרום-מסחר | 14.12.2026: <כותרת>" — בלי "Barchart" בנושא, ולכן
+            # 9.12, 10.12 ו-14.12 לא נקלטו (האתר נשאר על 8.12). הנושא שמתחיל ב"סיכום טרום-מסחר" מספיק.
+            is_premkt = (PREMKT_MARK in subject or (PREMKT_RE.search(subject) is not None and
+                         ("Barchart" in subject or re.match(r"\s*סיכום\s+טרום", subject)))) and not is_review
             if not (is_review or is_premkt):
                 continue
             msg = imap_util.full(imap, h["id"])

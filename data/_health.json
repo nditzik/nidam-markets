@@ -1,46 +1,46 @@
 {
-  "generatedAt": "11/12/2026 20:16",
+  "generatedAt": "14/12/2026 15:01",
   "today": [
     {
-      "label": "סריקת תיקון",
-      "tab": "candidates",
-      "time": "05:30",
+      "label": "Barchart בוקר",
+      "tab": "morning",
+      "time": "06:01",
       "arrived": true
     },
     {
       "label": "תדרוך בוקר",
       "tab": "briefing",
-      "time": "06:05",
-      "arrived": true
-    },
-    {
-      "label": "Barchart בוקר",
-      "tab": "morning",
-      "time": "06:07",
-      "arrived": true
-    },
-    {
-      "label": "תדרוך אחה\"צ",
-      "tab": "briefing",
-      "time": "15:07",
+      "time": "06:09",
       "arrived": true
     },
     {
       "label": "מדדים",
       "tab": "indices",
-      "time": "20:15",
+      "time": "15:00",
       "arrived": true
     },
     {
       "label": "מומנטום",
       "tab": "momentum",
-      "time": "20:15",
+      "time": "15:00",
       "arrived": true
+    },
+    {
+      "label": "תדרוך אחה\"צ",
+      "tab": "briefing",
+      "time": "15:05",
+      "arrived": false
     },
     {
       "label": "Barchart טרום מסחר",
       "tab": "morning",
       "time": "14:47",
+      "arrived": false
+    },
+    {
+      "label": "סריקת תיקון",
+      "tab": "candidates",
+      "time": "05:30",
       "arrived": false
     }
   ],
@@ -48,7 +48,7 @@
     {
       "key": "indices",
       "label": "מדדים",
-      "updatedAt": "11/12/2026 20:15",
+      "updatedAt": "14/12/2026 15:00",
       "ageHours": 0.0,
       "status": "ok",
       "detail": ""
@@ -56,7 +56,7 @@
     {
       "key": "momentum",
       "label": "מומנטום",
-      "updatedAt": "11/12/2026 20:15",
+      "updatedAt": "14/12/2026 15:00",
       "ageHours": 0.0,
       "status": "ok",
       "detail": ""
@@ -64,8 +64,8 @@
     {
       "key": "morning",
       "label": "Barchart בוקר",
-      "updatedAt": "11/12/2026 06:07",
-      "ageHours": 14.2,
+      "updatedAt": "14/12/2026 06:01",
+      "ageHours": 9.0,
       "status": "ok",
       "detail": ""
     },
@@ -73,39 +73,39 @@
       "key": "premkt",
       "label": "Barchart טרום מסחר",
       "updatedAt": "08/12/2026 14:47",
-      "ageHours": 77.5,
-      "status": "stale",
+      "ageHours": 144.2,
+      "status": "down",
       "detail": ""
     },
     {
       "key": "briefing",
       "label": "תדרוך משקיעים",
-      "updatedAt": "11/12/2026 15:15",
-      "ageHours": 5.0,
+      "updatedAt": "14/12/2026 06:15",
+      "ageHours": 8.8,
       "status": "ok",
       "detail": ""
     },
     {
       "key": "candidates",
       "label": "סריקת תיקון",
-      "updatedAt": "11/12/2026 05:30",
-      "ageHours": 14.8,
-      "status": "ok",
+      "updatedAt": "12/12/2026 05:30",
+      "ageHours": 57.5,
+      "status": "stale",
       "detail": ""
     },
     {
       "key": "advice",
       "label": "בדיקת ניסוח",
       "status": "ok",
-      "updatedAt": "11/12/2026 20:16",
-      "detail": "בדיקה אוטומטית של ניסוח (לא בדיקה משפטית) · נבדקו 2897 פריטים ב-11/12/2026 20:16 · בתוכן המוצג כרגע לא נמצאו ניסוחים לבדיקה · בארכיון הציבורי 71 מתוך 154 קבצים כוללים ניסוחי מסחר ישנים (מוצגים בנוסחם המקורי, מסומנים 'נוסח ארכיוני') · לא כולל: חלון הניתוח הטכני (נבנה בדפדפן), תדרוכי הבוקר ו-Barchart (תוכן צד שלישי), הודעות הטלגרם, טקסטים קבועים של האתר"
+      "updatedAt": "14/12/2026 15:01",
+      "detail": "בדיקה אוטומטית של ניסוח (לא בדיקה משפטית) · נבדקו 2925 פריטים ב-14/12/2026 15:01 · בתוכן המוצג כרגע לא נמצאו ניסוחים לבדיקה · בארכיון הציבורי 71 מתוך 156 קבצים כוללים ניסוחי מסחר ישנים (מוצגים בנוסחם המקורי, מסומנים 'נוסח ארכיוני') · לא כולל: חלון הניתוח הטכני (נבנה בדפדפן), תדרוכי הבוקר ו-Barchart (תוכן צד שלישי), הודעות הטלגרם, טקסטים קבועים של האתר"
     }
   ],
   "adviceLint": {
     "n": 0,
     "items": [],
     "archive": {
-      "files": 154,
+      "files": 156,
       "flagged": 71,
       "hits": 1211,
       "byKind": {
@@ -115,9 +115,9 @@
       }
     },
     "scope": {
-      "checked": 2897,
-      "archiveFiles": 154,
-      "archiveBlocks": 19734,
+      "checked": 2925,
+      "archiveFiles": 156,
+      "archiveBlocks": 20112,
       "includes": [
         "הניתוח היומי והעדכונים",
         "סיכום השבוע והצפי",
