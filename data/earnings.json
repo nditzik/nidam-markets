@@ -1,15 +1,28 @@
 {
-  "today": "2026-12-14",
+  "today": "2026-12-15",
   "todayCount": 3,
   "todayBig": [
     {
-      "ticker": "ORCL",
-      "name": "Oracle Corporation",
-      "capB": 302.2
+      "ticker": "HEI",
+      "name": "HEICO Corporation",
+      "capB": 42.6
     }
   ],
   "reactions": {
     "days": [
+      {
+        "date": "2026-12-14",
+        "label": "14.12",
+        "items": [
+          {
+            "ticker": "KMTS",
+            "name": "Kestra Medical Technologies Ltd.",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/KMTS.png"
+          }
+        ]
+      },
       {
         "date": "2026-12-10",
         "label": "10.12",
@@ -154,114 +167,32 @@
             "baseDate": "2026-12-08"
           }
         ]
-      },
-      {
-        "date": "2026-12-08",
-        "label": "8.12",
-        "items": [
-          {
-            "ticker": "SNPS",
-            "name": "Synopsys, Inc.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/SNPS.png",
-            "chg": 8.94,
-            "price": 457.33,
-            "reactDate": "2026-12-09",
-            "baseDate": "2026-12-08"
-          },
-          {
-            "ticker": "AZO",
-            "name": "AutoZone, Inc.",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/AZO.png",
-            "chg": -6.74,
-            "price": 3018.95,
-            "reactDate": "2026-12-08",
-            "baseDate": "2026-12-07"
-          },
-          {
-            "ticker": "SUNB",
-            "name": "Sunbelt Rentals Holdings Inc",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/SUNB.png",
-            "chg": 3.93,
-            "price": 83.81,
-            "reactDate": "2026-12-08",
-            "baseDate": "2026-12-07"
-          },
-          {
-            "ticker": "CASY",
-            "name": "Casey's General Stores, Inc.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/CASY.png",
-            "chg": 2.42,
-            "price": 737.91,
-            "reactDate": "2026-12-09",
-            "baseDate": "2026-12-08"
-          },
-          {
-            "ticker": "SAIL",
-            "name": "SailPoint, Inc.",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/SAIL.png",
-            "chg": 11.12,
-            "price": 26.19,
-            "reactDate": "2026-12-08",
-            "baseDate": "2026-12-07"
-          },
-          {
-            "ticker": "LULU",
-            "name": "lululemon athletica inc.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/LULU.png",
-            "chg": 3.66,
-            "price": 99.64,
-            "reactDate": "2026-12-09",
-            "baseDate": "2026-12-08"
-          }
-        ]
       }
     ]
   },
   "reporting": [
     {
-      "ticker": "ORCL",
-      "name": "Oracle Corporation",
-      "when": "",
-      "logo": "data/earnings/logos/ORCL.png"
-    },
-    {
-      "ticker": "ABVX",
-      "name": "Abivax SA Sponsored ADR",
-      "when": "",
-      "logo": "data/earnings/logos/ABVX.png"
-    },
-    {
-      "ticker": "KMTS",
-      "name": "Kestra Medical Technologies Ltd.",
+      "ticker": "HEI",
+      "name": "HEICO Corporation",
       "when": "after",
-      "logo": "data/earnings/logos/KMTS.png"
+      "logo": "data/earnings/logos/HEI.png",
+      "logoBg": "dark"
+    },
+    {
+      "ticker": "NDSN",
+      "name": "Nordson Corporation",
+      "when": "after",
+      "logo": "data/earnings/logos/NDSN.png"
+    },
+    {
+      "ticker": "WOR",
+      "name": "Worthington Enterprises, Inc.",
+      "when": "after",
+      "logo": "data/earnings/logos/WOR.png"
     }
   ],
   "more": 0,
   "upcoming": [
-    {
-      "date": "2026-12-15",
-      "label": "15/12",
-      "dow": "ג׳",
-      "count": 3,
-      "tickers": [
-        "HEI",
-        "NDSN",
-        "WOR"
-      ]
-    },
     {
       "date": "2026-12-16",
       "label": "16/12",
@@ -476,9 +407,6 @@
     }
   ],
   "window": {
-    "ORCL": "2026-12-14",
-    "ABVX": "2026-12-14",
-    "KMTS": "2026-12-14",
     "HEI": "2026-12-15",
     "NDSN": "2026-12-15",
     "WOR": "2026-12-15",
@@ -496,10 +424,13 @@
     "KMX": "2026-12-17",
     "BB": "2026-12-17",
     "CCL": "2026-12-18",
-    "DRI": "2026-12-18"
+    "DRI": "2026-12-18",
+    "PAYX": "2026-12-22",
+    "KBH": "2026-12-22",
+    "EPAC": "2026-12-22"
   },
   "_meta": {
-    "updatedAt": "14/12/2026 15:01",
+    "updatedAt": "15/12/2026 06:16",
     "source": "tradingview"
   }
 }
