@@ -15,6 +15,13 @@
         "label": "14.12",
         "items": [
           {
+            "ticker": "ORCL",
+            "name": "Oracle Corporation",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/ORCL.png"
+          },
+          {
             "ticker": "KMTS",
             "name": "Kestra Medical Technologies Ltd.",
             "when": "after",
@@ -94,6 +101,79 @@
             "baseDate": "2026-12-09"
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "label": "9.12",
+        "items": [
+          {
+            "ticker": "AVGO",
+            "name": "Broadcom Inc.",
+            "when": "after",
+            "status": "final",
+            "logo": "data/earnings/logos/AVGO.png",
+            "chg": 1.99,
+            "price": 322.66,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
+          },
+          {
+            "ticker": "ADBE",
+            "name": "Adobe Inc.",
+            "when": "after",
+            "status": "final",
+            "logo": "data/earnings/logos/ADBE.png",
+            "chg": -1.96,
+            "price": 204.02,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
+          },
+          {
+            "ticker": "CHWY",
+            "name": "Chewy, Inc. Class A",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/CHWY.png",
+            "logoBg": "dark",
+            "chg": 28.25,
+            "price": 26.38,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
+          },
+          {
+            "ticker": "CPB",
+            "name": "Campbell's Company",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/CPB.png",
+            "chg": -4.3,
+            "price": 21.83,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
+          },
+          {
+            "ticker": "MTN",
+            "name": "Vail Resorts, Inc.",
+            "when": "after",
+            "status": "final",
+            "logo": "data/earnings/logos/MTN.png",
+            "chg": -3.82,
+            "price": 131.91,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
+          },
+          {
+            "ticker": "PLAB",
+            "name": "Photronics, Inc.",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/PLAB.png",
+            "chg": -22.92,
+            "price": 19.5,
+            "reactDate": "2026-12-09",
+            "baseDate": "2026-12-08"
+          }
+        ]
       }
     ]
   },
@@ -168,7 +248,7 @@
         {
           "ticker": "ORCL",
           "name": "Oracle Corporation",
-          "when": "",
+          "when": "after",
           "logo": "data/earnings/logos/ORCL.png"
         },
         {
@@ -357,7 +437,7 @@
     "EPAC": "2026-12-22"
   },
   "_meta": {
-    "updatedAt": "15/12/2026 11:31",
+    "updatedAt": "15/12/2026 11:46",
     "source": "tradingview"
   }
 }
