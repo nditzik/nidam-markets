@@ -161,8 +161,11 @@
     // ראשי מ-Yahoo: SPY/QQQ/IWM/VIX/DXY + אג"ח 10Y (לא היה בסורק — עד עכשיו 15 דק' מהקובץ) + ברנט.
     // גיבוי מ-Yahoo: החוזים ודולר/שקל — הסורק נשאר ראשי שם (חי), Yahoo נכנס רק כשהוא לא ענה.
     var YQK = { SPY: "spy", QQQ: "qqq", IWM: "iwm", "^VIX": "vix", "DX-Y.NYB": "dxy", "^TNX": "tnx", "BZ=F": "brent", "ES=F": "es", "NQ=F": "nq", "ILS=X": "usdils" };
-    var Y_BACKUP = { es: 1, nq: 1, usdils: 1 }, yOk = {}, sOk = {};
-    var onFail = reqs.filter(function (r) { return /america|BRN1/.test(JSON.stringify(r)); });
+    // np240 (15.12.2026, איציק: "באתר החוזים עולים מעל אחוז" כשהם עלו ~0.65%): ה-change של הסורק ל-ES1!/NQ1! הוא
+    // מול סגירת הסשן ב-17:00 ניו יורק (כולל התנועה שאחרי הדוחות של הערב), לא מול הסטלמנט — לכן החוזים ראשיים מ-Yahoo
+    // (כמו fetch_market.py), והסורק רק כשה-Worker לא עונה.
+    var Y_BACKUP = { usdils: 1 }, yOk = {}, sOk = {};
+    var onFail = reqs.filter(function (r) { return /america|BRN1|ES1/.test(JSON.stringify(r)); });
     reqs = reqs.filter(function (r) { return onFail.indexOf(r) < 0; });
     yqLive(Object.keys(YQK)).then(function (q) {
       Object.keys(YQK).forEach(function (s) {
@@ -1038,7 +1041,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np239";
+  var TA_VER = "np240";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
