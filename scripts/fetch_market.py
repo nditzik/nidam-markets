@@ -146,6 +146,10 @@ def night_log(sym, q):
     except Exception:
         log = {"about": "דגימות המסחר הלילי של נאסד\"ק (api.nasdaq.com) כל 15 דק'; day = יום המסחר בניו יורק שהלילה קודם לו", "days": {}}
     t = datetime.fromtimestamp(q["at"], NY)
+    # 15.12.2026: "Global Trading Session" של נאסד"ק מכסה גם את הפרה-מרקט והאפטר-מרקט — היומן של 9–14.12 ערבב
+    # 21:00 של אתמול עד 19:46 של היום. מעכשיו רק הסשן הלילי עצמו (20:00–04:00 ניו יורק); הימים הקודמים ב-legacyMixed.
+    if 4 <= t.hour < 20:
+        return
     day = (t + timedelta(days=1)).date() if t.hour >= 20 else t.date()
     d = log["days"].setdefault(day.isoformat(), {}).setdefault(sym, {"first": q["price"], "firstAt": t.strftime("%H:%M"), "lo": q["price"], "hi": q["price"], "n": 0})
     d.update({"last": q["price"], "lastChg": q["chg"], "lastAt": t.strftime("%H:%M"),
