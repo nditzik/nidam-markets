@@ -165,11 +165,19 @@
     // מול סגירת הסשן ב-17:00 ניו יורק (כולל התנועה שאחרי הדוחות של הערב), לא מול הסטלמנט — לכן החוזים ראשיים מ-Yahoo
     // (כמו fetch_market.py), והסורק רק כשה-Worker לא עונה.
     var Y_BACKUP = { usdils: 1 }, yOk = {}, sOk = {};
+    // np241 (15.12.2026, איציק: "שוב החוזים לא נכונים" — +0.06% כשהם עלו ~0.7%): לחוזים אין פרה/אפטר/לילי —
+    // הנר האחרון (ext) הוא פשוט המחיר העדכני, וה-extChg שלו מול מחיר של כמה דקות קודם. השינוי תמיד מול הסגירה הקודמת (prev).
+    var FUT = { es: 1, nq: 1 };
+    function futPick(q) {
+      if (!q || q.price == null) return null;
+      var px = q.ext != null ? q.ext : q.price;
+      return [px, q.prev ? (px / q.prev - 1) * 100 : q.chg];
+    }
     var onFail = reqs.filter(function (r) { return /america|BRN1|ES1/.test(JSON.stringify(r)); });
     reqs = reqs.filter(function (r) { return onFail.indexOf(r) < 0; });
     yqLive(Object.keys(YQK)).then(function (q) {
       Object.keys(YQK).forEach(function (s) {
-        var k = YQK[s], it = byKey[k], v = yqPick(q[s], ses, night && !Y_BACKUP[k]);
+        var k = YQK[s], it = byKey[k], v = FUT[k] ? futPick(q[s]) : yqPick(q[s], ses, night && !Y_BACKUP[k]);
         if (!it || !v || (Y_BACKUP[k] && sOk[k])) return;
         it.nightY = !!v[2];
         if (!Y_BACKUP[k]) yOk[k] = 1;
@@ -1041,7 +1049,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np240";
+  var TA_VER = "np241";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
