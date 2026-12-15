@@ -18,21 +18,21 @@
             "ticker": "ORCL",
             "name": "Oracle Corporation",
             "when": "after",
-            "status": "na",
+            "status": "pending",
             "logo": "data/earnings/logos/ORCL.png"
           },
           {
             "ticker": "ABVX",
             "name": "Abivax SA Sponsored ADR",
             "when": "after",
-            "status": "na",
+            "status": "pending",
             "logo": "data/earnings/logos/ABVX.png"
           },
           {
             "ticker": "KMTS",
             "name": "Kestra Medical Technologies Ltd.",
             "when": "after",
-            "status": "na",
+            "status": "pending",
             "logo": "data/earnings/logos/KMTS.png"
           }
         ]
@@ -45,8 +45,12 @@
             "ticker": "VZLA",
             "name": "Vizsla Silver Corp.",
             "when": "after",
-            "status": "na",
-            "logo": "data/earnings/logos/VZLA.png"
+            "status": "final",
+            "logo": "data/earnings/logos/VZLA.png",
+            "chg": -3.53,
+            "price": 3.01,
+            "reactDate": "2026-12-14",
+            "baseDate": "2026-12-11"
           }
         ]
       },
@@ -58,43 +62,67 @@
             "ticker": "COST",
             "name": "Costco Wholesale Corporation",
             "when": "after",
-            "status": "na",
-            "logo": "data/earnings/logos/COST.png"
+            "status": "final",
+            "logo": "data/earnings/logos/COST.png",
+            "chg": -1.64,
+            "price": 1048.88,
+            "reactDate": "2026-12-11",
+            "baseDate": "2026-12-10"
           },
           {
             "ticker": "CIEN",
             "name": "Ciena Corporation",
             "when": "before",
-            "status": "na",
-            "logo": "data/earnings/logos/CIEN.png"
+            "status": "final",
+            "logo": "data/earnings/logos/CIEN.png",
+            "chg": -11.61,
+            "price": 233.57,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
           },
           {
             "ticker": "BIRK",
             "name": "Birkenstock Holding plc",
             "when": "before",
-            "status": "na",
-            "logo": "data/earnings/logos/BIRK.png"
+            "status": "final",
+            "logo": "data/earnings/logos/BIRK.png",
+            "chg": -23.05,
+            "price": 25.01,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
           },
           {
             "ticker": "PL",
             "name": "Planet Labs PBC Class A",
             "when": "after",
-            "status": "na",
-            "logo": "data/earnings/logos/PL.png"
+            "status": "final",
+            "logo": "data/earnings/logos/PL.png",
+            "chg": -4.13,
+            "price": 11.85,
+            "reactDate": "2026-12-11",
+            "baseDate": "2026-12-10"
           },
           {
             "ticker": "FIZZ",
             "name": "National Beverage Corp.",
             "when": "after",
-            "status": "na",
-            "logo": "data/earnings/logos/FIZZ.png"
+            "status": "final",
+            "logo": "data/earnings/logos/FIZZ.png",
+            "chg": -11.16,
+            "price": 35.19,
+            "reactDate": "2026-12-11",
+            "baseDate": "2026-12-10"
           },
           {
             "ticker": "UEC",
             "name": "Uranium Energy Corp.",
             "when": "before",
-            "status": "na",
-            "logo": "data/earnings/logos/UEC.png"
+            "status": "final",
+            "logo": "data/earnings/logos/UEC.png",
+            "chg": -15.83,
+            "price": 5.05,
+            "reactDate": "2026-12-10",
+            "baseDate": "2026-12-09"
           }
         ]
       }
@@ -360,7 +388,7 @@
     "EPAC": "2026-12-22"
   },
   "_meta": {
-    "updatedAt": "15/12/2026 15:32",
+    "updatedAt": "15/12/2026 15:46",
     "source": "tradingview"
   }
 }
