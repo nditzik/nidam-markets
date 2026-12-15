@@ -1,0 +1,1059 @@
+{
+ "tradeDay": "2026-12-14",
+ "meta": {
+  "tradeDay": "2026-12-14",
+  "subject": "Screeners – 15.12.2026",
+  "downloadedAt": "2026-12-15T04:21:00Z",
+  "files": {
+   "momentum": {
+    "src": "stocks-screener-4-technical-pillars-12-14-2026.csv",
+    "rows": 2
+   },
+   "phoenix": {
+    "src": "stocks-screener-phoenix-rising-12-14-2026.csv",
+    "rows": 6
+   },
+   "breakout": {
+    "src": "stocks-screener-breakout-candidates-12-14-2026.csv",
+    "rows": 12
+   }
+  },
+  "relayedAt": "2026-12-15T04:31:12Z"
+ },
+ "market": {
+  "spyDate": "2026-12-14",
+  "spy": 697.43,
+  "ma50": 747.47,
+  "ma20": 722.45,
+  "aboveMa50": false,
+  "meter": 31,
+  "meterDate": "2026-12-14",
+  "verdict": "חולשה מצטברת — להישאר בהגנה",
+  "gate": "הגנתי",
+  "vix": 24.61,
+  "vixState": "red",
+  "spxOffHigh": -10.67
+ },
+ "cats": {
+  "momentum": [
+   {
+    "sym": "SEPN",
+    "name": "Septerna Inc",
+    "industry": "Medical - Biomedical",
+    "last": 50.02,
+    "d5": 0.69,
+    "nh": 8.0,
+    "trend": "Buy",
+    "opPct": 100,
+    "opSide": "Buy",
+    "opRaw": "100% Buy",
+    "alpha": 86.64,
+    "rsi": 60.59,
+    "ma100": 41.2,
+    "offHi": -6.22,
+    "m1": 17.42,
+    "m3": 26.47,
+    "y1": 96.62,
+    "score": 100,
+    "checks": [
+     {
+      "label": "עוצמה > 50",
+      "state": "ok",
+      "value": "87"
+     },
+     {
+      "label": "חוות דעת קנייה ≥ 99%",
+      "state": "ok",
+      "value": "100% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "ok",
+    "flags": [],
+    "levels": {
+     "hi52": 53.34,
+     "ma100": 41.2,
+     "trigger": 53.34,
+     "triggerHe": "פריצת השיא 53.34 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (41.20)"
+    },
+    "rank": 1
+   },
+   {
+    "sym": "AMC",
+    "name": "AMC Entertainment Holdings",
+    "industry": "Leisure & Recreation Services",
+    "last": 3.74,
+    "d5": 0.48,
+    "nh": 5.0,
+    "trend": "Buy",
+    "opPct": 100,
+    "opSide": "Buy",
+    "opRaw": "100% Buy",
+    "alpha": 103.03,
+    "rsi": 65.4,
+    "ma100": 2.89,
+    "offHi": -3.86,
+    "m1": 15.08,
+    "m3": 49.6,
+    "y1": 76.42,
+    "score": 84,
+    "checks": [
+     {
+      "label": "עוצמה > 50",
+      "state": "ok",
+      "value": "103"
+     },
+     {
+      "label": "חוות דעת קנייה ≥ 99%",
+      "state": "ok",
+      "value": "100% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "ok",
+    "flags": [
+     "מחיר מתחת ל-$5"
+    ],
+    "levels": {
+     "hi52": 3.89,
+     "ma100": 2.89,
+     "trigger": 3.89,
+     "triggerHe": "פריצת השיא 3.89 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (2.89)"
+    },
+    "rank": 2
+   }
+  ],
+  "breakout": [
+   {
+    "sym": "CVNA",
+    "name": "Carvana Company Cl A",
+    "industry": "Internet Commerce",
+    "last": 78.21,
+    "d5": 3.73,
+    "nh": 9.0,
+    "trend": "Buy",
+    "opPct": 56,
+    "opSide": "Buy",
+    "opRaw": "56% Buy",
+    "alpha": -1.65,
+    "rsi": 62.04,
+    "ma100": 68.27,
+    "offHi": -19.68,
+    "m1": 8.07,
+    "m3": 10.36,
+    "y1": -14.18,
+    "score": 89,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "-2"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "ok",
+      "value": "56% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "ok",
+    "flags": [],
+    "levels": {
+     "hi52": 97.37,
+     "ma100": 68.27,
+     "trigger": 97.37,
+     "triggerHe": "פריצת השיא 97.37 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (68.27)"
+    },
+    "rank": 1
+   },
+   {
+    "sym": "STOK",
+    "name": "Stoke Therapeutics Inc",
+    "industry": "Medical - Biomedical",
+    "last": 34.88,
+    "d5": -1.86,
+    "nh": 8.0,
+    "trend": "Buy",
+    "opPct": 40,
+    "opSide": "Buy",
+    "opRaw": "40% Buy",
+    "alpha": -3.23,
+    "rsi": 61.83,
+    "ma100": 29.26,
+    "offHi": -13.28,
+    "m1": 30.73,
+    "m3": 17.84,
+    "y1": 7.69,
+    "score": 87,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "-3"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "ok",
+      "value": "40% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "ok",
+    "flags": [],
+    "levels": {
+     "hi52": 40.22,
+     "ma100": 29.26,
+     "trigger": 40.22,
+     "triggerHe": "פריצת השיא 40.22 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (29.26)"
+    },
+    "rank": 2
+   },
+   {
+    "sym": "NEO",
+    "name": "Neogenomics Inc",
+    "industry": "Medical - Biomedical",
+    "last": 17.38,
+    "d5": -0.19,
+    "nh": 7.0,
+    "trend": "Buy",
+    "opPct": 56,
+    "opSide": "Buy",
+    "opRaw": "56% Buy",
+    "alpha": 48.3,
+    "rsi": 54.27,
+    "ma100": 16.95,
+    "offHi": -13.75,
+    "m1": 8.49,
+    "m3": -5.59,
+    "y1": 46.67,
+    "score": 85,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "48"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "ok",
+      "value": "56% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "ok",
+    "flags": [],
+    "levels": {
+     "hi52": 20.15,
+     "ma100": 16.95,
+     "trigger": 20.15,
+     "triggerHe": "פריצת השיא 20.15 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (16.95)"
+    },
+    "rank": 3
+   },
+   {
+    "sym": "PRAX",
+    "name": "Praxis Precision Medicines Inc",
+    "industry": "Medical - Biomedical",
+    "last": 363.1,
+    "d5": -29.79,
+    "nh": 7.0,
+    "trend": "Buy",
+    "opPct": 56,
+    "opSide": "Buy",
+    "opRaw": "56% Buy",
+    "alpha": 44.65,
+    "rsi": 54.76,
+    "ma100": 320.63,
+    "offHi": -11.17,
+    "m1": 10.66,
+    "m3": 9.85,
+    "y1": 35.08,
+    "score": 85,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "45"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "ok",
+      "value": "56% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "ok",
+    "flags": [],
+    "levels": {
+     "hi52": 408.76,
+     "ma100": 320.63,
+     "trigger": 408.76,
+     "triggerHe": "פריצת השיא 408.76 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (320.63)"
+    },
+    "rank": 4
+   },
+   {
+    "sym": "EAT",
+    "name": "Brinker International",
+    "industry": "Retail - Restaurants",
+    "last": 216.72,
+    "d5": -1.24,
+    "nh": 10.0,
+    "trend": "Buy",
+    "opPct": 72,
+    "opSide": "Buy",
+    "opRaw": "72% Buy",
+    "alpha": 46.52,
+    "rsi": 56.79,
+    "ma100": 210.82,
+    "offHi": -15.01,
+    "m1": 9.27,
+    "m3": 1.2,
+    "y1": 50.03,
+    "score": 83,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "47"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "warn",
+      "value": "72% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "warn",
+    "flags": [],
+    "levels": {
+     "hi52": 254.99,
+     "ma100": 210.82,
+     "trigger": 254.99,
+     "triggerHe": "פריצת השיא 254.99 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (210.82)"
+    },
+    "rank": 5
+   },
+   {
+    "sym": "PRG",
+    "name": "PROG Holdings Inc",
+    "industry": "Finance - Consumer Loans",
+    "last": 43.43,
+    "d5": -0.98,
+    "nh": 10.0,
+    "trend": "Buy",
+    "opPct": 72,
+    "opSide": "Buy",
+    "opRaw": "72% Buy",
+    "alpha": 45.75,
+    "rsi": 59.05,
+    "ma100": 37.9,
+    "offHi": -9.01,
+    "m1": 13.16,
+    "m3": 16.19,
+    "y1": 43.05,
+    "score": 83,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "46"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "warn",
+      "value": "72% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "warn",
+    "flags": [],
+    "levels": {
+     "hi52": 47.73,
+     "ma100": 37.9,
+     "trigger": 47.73,
+     "triggerHe": "פריצת השיא 47.73 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (37.90)"
+    },
+    "rank": 6
+   },
+   {
+    "sym": "DMRA",
+    "name": "Damora Therapeutics Inc",
+    "industry": "Medical - Biomedical",
+    "last": 31.98,
+    "d5": 4.92,
+    "nh": 10.0,
+    "trend": "Buy",
+    "opPct": 40,
+    "opSide": "Buy",
+    "opRaw": "40% Buy",
+    "alpha": 41.93,
+    "rsi": 73.83,
+    "ma100": 25.18,
+    "offHi": -16.56,
+    "m1": 48.06,
+    "m3": 12.65,
+    "y1": -0.06,
+    "score": 73,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "42"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "ok",
+      "value": "40% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "ok",
+    "flags": [
+     "מד חום 74 — חם מדי, מהר מדי"
+    ],
+    "levels": {
+     "hi52": 38.33,
+     "ma100": 25.18,
+     "trigger": 38.33,
+     "triggerHe": "פריצת השיא 38.33 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (25.18)"
+    },
+    "rank": 7
+   },
+   {
+    "sym": "ITRI",
+    "name": "Itron Inc",
+    "industry": "Electronic Test Equipment",
+    "last": 99.48,
+    "d5": -3.38,
+    "nh": 9.0,
+    "trend": "Buy",
+    "opPct": 72,
+    "opSide": "Buy",
+    "opRaw": "72% Buy",
+    "alpha": 8.28,
+    "rsi": 49.71,
+    "ma100": 95.55,
+    "offHi": -8.06,
+    "m1": 3.56,
+    "m3": 8.26,
+    "y1": 3.43,
+    "score": 72,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "8"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "warn",
+      "value": "72% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "warn",
+    "flags": [
+     "מד חום 50 — המגמה עוד לא מאושרת"
+    ],
+    "levels": {
+     "hi52": 108.2,
+     "ma100": 95.55,
+     "trigger": 108.2,
+     "triggerHe": "פריצת השיא 108.20 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (95.55)"
+    },
+    "rank": 8
+   },
+   {
+    "sym": "RL",
+    "name": "Ralph Lauren Corp",
+    "industry": "Textile - Apparel",
+    "last": 385.06,
+    "d5": -2.73,
+    "nh": 5.0,
+    "trend": "Buy",
+    "opPct": 72,
+    "opSide": "Buy",
+    "opRaw": "72% Buy",
+    "alpha": 6.98,
+    "rsi": 46.76,
+    "ma100": 375.08,
+    "offHi": -8.67,
+    "m1": -0.32,
+    "m3": 12.78,
+    "y1": 4.01,
+    "score": 65,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "7"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "warn",
+      "value": "72% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "warn",
+    "flags": [
+     "מד חום 47 — המגמה עוד לא מאושרת"
+    ],
+    "levels": {
+     "hi52": 421.61,
+     "ma100": 375.08,
+     "trigger": 421.61,
+     "triggerHe": "פריצת השיא 421.61 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (375.08)"
+    },
+    "rank": 9
+   },
+   {
+    "sym": "GXO",
+    "name": "Gxo Logistics Inc",
+    "industry": "Transportation - Air Freight",
+    "last": 55.4,
+    "d5": -3.01,
+    "nh": 4.0,
+    "trend": "Buy",
+    "opPct": 72,
+    "opSide": "Buy",
+    "opRaw": "72% Buy",
+    "alpha": 7.32,
+    "rsi": 49.36,
+    "ma100": 49.99,
+    "offHi": -17.13,
+    "m1": 1.41,
+    "m3": 18.05,
+    "y1": 4.25,
+    "score": 63,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "7"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "warn",
+      "value": "72% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "warn",
+    "flags": [
+     "מד חום 49 — המגמה עוד לא מאושרת"
+    ],
+    "levels": {
+     "hi52": 66.85,
+     "ma100": 49.99,
+     "trigger": 66.85,
+     "triggerHe": "פריצת השיא 66.85 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (49.99)"
+    },
+    "rank": 10
+   },
+   {
+    "sym": "CCL",
+    "name": "Carnival Corporation Ltd",
+    "industry": "Leisure & Recreation Services",
+    "last": 28.42,
+    "d5": 0.0,
+    "nh": 4.0,
+    "trend": "Buy",
+    "opPct": 72,
+    "opSide": "Buy",
+    "opRaw": "72% Buy",
+    "alpha": -3.29,
+    "rsi": 48.4,
+    "ma100": 26.74,
+    "offHi": -16.49,
+    "m1": -2.77,
+    "m3": 25.98,
+    "y1": 2.9,
+    "score": 63,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "-3"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "warn",
+      "value": "72% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "warn",
+    "flags": [
+     "מד חום 48 — המגמה עוד לא מאושרת",
+     "מדווחת ב-2026-12-18"
+    ],
+    "levels": {
+     "hi52": 34.03,
+     "ma100": 26.74,
+     "trigger": 34.03,
+     "triggerHe": "פריצת השיא 34.03 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (26.74)"
+    },
+    "rank": 11
+   },
+   {
+    "sym": "CMCO",
+    "name": "Columbus Mckinnon",
+    "industry": "Machinery - Material Handling",
+    "last": 18.23,
+    "d5": -1.5,
+    "nh": 4.0,
+    "trend": "Buy",
+    "opPct": 72,
+    "opSide": "Buy",
+    "opRaw": "72% Buy",
+    "alpha": 7.76,
+    "rsi": 45.82,
+    "ma100": 17.73,
+    "offHi": -25.29,
+    "m1": -11.93,
+    "m3": 10.82,
+    "y1": 2.01,
+    "score": 55,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "8"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "warn",
+      "value": "72% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "warn",
+    "flags": [
+     "מד חום 46 — המגמה עוד לא מאושרת",
+     "25% מתחת לשיא 52 שבועות"
+    ],
+    "levels": {
+     "hi52": 24.4,
+     "ma100": 17.73,
+     "trigger": 24.4,
+     "triggerHe": "פריצת השיא 24.40 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (17.73)"
+    },
+    "rank": 12
+   }
+  ],
+  "phoenix": [
+   {
+    "sym": "TTD",
+    "name": "Trade Desk Inc",
+    "industry": "Internet - Services",
+    "last": 14.61,
+    "d5": 0.42,
+    "nh": 4.0,
+    "trend": "Buy",
+    "opPct": 24,
+    "opSide": "Sell",
+    "opRaw": "24% Sell",
+    "alpha": -54.69,
+    "rsi": 51.31,
+    "ma100": 14.1,
+    "offHi": -64.28,
+    "m1": -6.82,
+    "m3": -2.4,
+    "y1": -60.14,
+    "score": 75,
+    "checks": [
+     {
+      "label": "עוצמה מתחת ל-50",
+      "state": "ok",
+      "value": "-55"
+     },
+     {
+      "label": "חוות דעת מכירה",
+      "state": "ok",
+      "value": "24% Sell"
+     },
+     {
+      "label": "קו המגמה בקנייה (המפתח)",
+      "state": "ok",
+      "value": "Buy"
+     },
+     {
+      "label": "מעל ממוצע 100 (תנאי התבנית)",
+      "state": "ok",
+      "value": "14.61 מול 14.10"
+     }
+    ],
+    "status": "ok",
+    "flags": [
+     "64% מתחת לשיא 52 שבועות"
+    ],
+    "levels": {
+     "hi52": 40.9,
+     "ma100": 14.1,
+     "trigger": 14.1,
+     "triggerHe": "מחיר הסגירה מעל ממוצע 100 (14.10)",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (14.10)"
+    },
+    "rank": 1
+   },
+   {
+    "sym": "CBRE",
+    "name": "CBRE Group",
+    "industry": "Real Estate Operations",
+    "last": 131.84,
+    "d5": -4.92,
+    "nh": 5.0,
+    "trend": "Buy",
+    "opPct": 56,
+    "opSide": "Sell",
+    "opRaw": "56% Sell",
+    "alpha": -16.88,
+    "rsi": 45.5,
+    "ma100": 138.33,
+    "offHi": -24.35,
+    "m1": -0.96,
+    "m3": -6.43,
+    "y1": -17.38,
+    "score": 70,
+    "checks": [
+     {
+      "label": "עוצמה מתחת ל-50",
+      "state": "ok",
+      "value": "-17"
+     },
+     {
+      "label": "חוות דעת מכירה",
+      "state": "ok",
+      "value": "56% Sell"
+     },
+     {
+      "label": "קו המגמה בקנייה (המפתח)",
+      "state": "ok",
+      "value": "Buy"
+     },
+     {
+      "label": "מעל ממוצע 100 (תנאי התבנית)",
+      "state": "warn",
+      "value": "131.84 מול 138.33"
+     }
+    ],
+    "status": "warn",
+    "flags": [
+     "מתחת לממוצע 100 (138.33) — התבנית עוד לא הושלמה"
+    ],
+    "levels": {
+     "hi52": 174.28,
+     "ma100": 138.33,
+     "trigger": 138.33,
+     "triggerHe": "מחיר הסגירה מעל ממוצע 100 (138.33)",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (138.33)"
+    },
+    "rank": 2
+   },
+   {
+    "sym": "PINS",
+    "name": "Pinterest Inc",
+    "industry": "Internet - Software",
+    "last": 19.6,
+    "d5": -0.66,
+    "nh": 7.0,
+    "trend": "Buy",
+    "opPct": 56,
+    "opSide": "Sell",
+    "opRaw": "56% Sell",
+    "alpha": -23.89,
+    "rsi": 47.39,
+    "ma100": 20.91,
+    "offHi": -29.33,
+    "m1": 2.35,
+    "m3": -0.46,
+    "y1": -24.59,
+    "score": 67,
+    "checks": [
+     {
+      "label": "עוצמה מתחת ל-50",
+      "state": "ok",
+      "value": "-24"
+     },
+     {
+      "label": "חוות דעת מכירה",
+      "state": "ok",
+      "value": "56% Sell"
+     },
+     {
+      "label": "קו המגמה בקנייה (המפתח)",
+      "state": "ok",
+      "value": "Buy"
+     },
+     {
+      "label": "מעל ממוצע 100 (תנאי התבנית)",
+      "state": "warn",
+      "value": "19.60 מול 20.91"
+     }
+    ],
+    "status": "warn",
+    "flags": [
+     "29% מתחת לשיא 52 שבועות",
+     "מתחת לממוצע 100 (20.91) — התבנית עוד לא הושלמה"
+    ],
+    "levels": {
+     "hi52": 27.73,
+     "ma100": 20.91,
+     "trigger": 20.91,
+     "triggerHe": "מחיר הסגירה מעל ממוצע 100 (20.91)",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (20.91)"
+    },
+    "rank": 3
+   },
+   {
+    "sym": "ERII",
+    "name": "Energy Recovery Inc",
+    "industry": "Pollution Controls",
+    "last": 6.96,
+    "d5": -0.1,
+    "nh": 6.0,
+    "trend": "Buy",
+    "opPct": 72,
+    "opSide": "Sell",
+    "opRaw": "72% Sell",
+    "alpha": -37.84,
+    "rsi": 47.08,
+    "ma100": 7.34,
+    "offHi": -57.3,
+    "m1": -4.26,
+    "m3": -1.83,
+    "y1": -51.9,
+    "score": 65,
+    "checks": [
+     {
+      "label": "עוצמה מתחת ל-50",
+      "state": "ok",
+      "value": "-38"
+     },
+     {
+      "label": "חוות דעת מכירה",
+      "state": "ok",
+      "value": "72% Sell"
+     },
+     {
+      "label": "קו המגמה בקנייה (המפתח)",
+      "state": "ok",
+      "value": "Buy"
+     },
+     {
+      "label": "מעל ממוצע 100 (תנאי התבנית)",
+      "state": "warn",
+      "value": "6.96 מול 7.34"
+     }
+    ],
+    "status": "warn",
+    "flags": [
+     "57% מתחת לשיא 52 שבועות",
+     "מתחת לממוצע 100 (7.34) — התבנית עוד לא הושלמה"
+    ],
+    "levels": {
+     "hi52": 16.3,
+     "ma100": 7.34,
+     "trigger": 7.34,
+     "triggerHe": "מחיר הסגירה מעל ממוצע 100 (7.34)",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (7.34)"
+    },
+    "rank": 4
+   },
+   {
+    "sym": "SLVM",
+    "name": "Sylvamo Corp",
+    "industry": "Paper & Related Products",
+    "last": 35.02,
+    "d5": -0.43,
+    "nh": 2.0,
+    "trend": "Buy",
+    "opPct": 40,
+    "opSide": "Sell",
+    "opRaw": "40% Sell",
+    "alpha": -29.54,
+    "rsi": 45.16,
+    "ma100": 35.72,
+    "offHi": -38.35,
+    "m1": -9.11,
+    "m3": -0.65,
+    "y1": -30.16,
+    "score": 54,
+    "checks": [
+     {
+      "label": "עוצמה מתחת ל-50",
+      "state": "ok",
+      "value": "-30"
+     },
+     {
+      "label": "חוות דעת מכירה",
+      "state": "ok",
+      "value": "40% Sell"
+     },
+     {
+      "label": "קו המגמה בקנייה (המפתח)",
+      "state": "ok",
+      "value": "Buy"
+     },
+     {
+      "label": "מעל ממוצע 100 (תנאי התבנית)",
+      "state": "warn",
+      "value": "35.02 מול 35.72"
+     }
+    ],
+    "status": "warn",
+    "flags": [
+     "38% מתחת לשיא 52 שבועות",
+     "מתחת לממוצע 100 (35.72) — התבנית עוד לא הושלמה"
+    ],
+    "levels": {
+     "hi52": 56.8,
+     "ma100": 35.72,
+     "trigger": 35.72,
+     "triggerHe": "מחיר הסגירה מעל ממוצע 100 (35.72)",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (35.72)"
+    },
+    "rank": 5
+   },
+   {
+    "sym": "GEVO",
+    "name": "Gevo Inc",
+    "industry": "Other Alt Energy",
+    "last": 1.44,
+    "d5": -0.16,
+    "nh": 2.0,
+    "trend": "Buy",
+    "opPct": 40,
+    "opSide": "Sell",
+    "opRaw": "40% Sell",
+    "alpha": -39.77,
+    "rsi": 41.04,
+    "ma100": 1.4858,
+    "offHi": -51.52,
+    "m1": -21.31,
+    "m3": -9.43,
+    "y1": -37.93,
+    "score": 46,
+    "checks": [
+     {
+      "label": "עוצמה מתחת ל-50",
+      "state": "ok",
+      "value": "-40"
+     },
+     {
+      "label": "חוות דעת מכירה",
+      "state": "ok",
+      "value": "40% Sell"
+     },
+     {
+      "label": "קו המגמה בקנייה (המפתח)",
+      "state": "ok",
+      "value": "Buy"
+     },
+     {
+      "label": "מעל ממוצע 100 (תנאי התבנית)",
+      "state": "warn",
+      "value": "1.44 מול 1.49"
+     }
+    ],
+    "status": "warn",
+    "flags": [
+     "52% מתחת לשיא 52 שבועות",
+     "מתחת לממוצע 100 (1.49) — התבנית עוד לא הושלמה",
+     "מחיר מתחת ל-$5"
+    ],
+    "levels": {
+     "hi52": 2.97,
+     "ma100": 1.4858,
+     "trigger": 1.4858,
+     "triggerHe": "מחיר הסגירה מעל ממוצע 100 (1.49)",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (1.49)"
+    },
+    "rank": 6
+   }
+  ]
+ },
+ "total": 20,
+ "passed": 20,
+ "builtAt": "2026-12-15T04:31:12Z",
+ "notesAt": null,
+ "featured": [
+  "SEPN",
+  "CVNA",
+  "TTD",
+  "STOK",
+  "NEO"
+ ]
+}
