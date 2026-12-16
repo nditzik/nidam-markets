@@ -3081,3 +3081,9 @@ b.ta-mid, :root:not([data-theme="light"]) b.ta-mid { color: var(--text-soft); }
 .mg-teaser .mg-pic.chart { width: 280px; }
 .mg-pic.chart img { flex: none; height: auto; min-height: 0; max-height: none; object-fit: contain; }
 @media (max-width: 700px) { .mg-pic.chart, .mg-teaser .mg-pic.chart { width: 100%; } .mg-pic.chart img { height: auto; max-height: none; } }
+
+/* np242 (16.12.2026): גרף הגיליון בדף הכתבה — ברוחב מלא מתחת לטקסט הפס, לחיץ לגודל מלא */
+.mg-hero.has-pic.pic-big { flex-direction: column; }
+.mg-hero.pic-big .mg-pic.big { width: 100%; max-width: 920px; order: 3; align-self: center; }
+.mg-pic.big a { display: block; cursor: zoom-in; }
+.mg-pic.big img { width: 100%; height: auto; max-height: none; min-height: 0; object-fit: contain; }
