@@ -486,9 +486,13 @@
     /* np232 (2.12.2026, איציק: "להוסיף תמונה לכתבה, גם בבית וגם בכתבה"): image {src, alt, credit, pos} בקובץ הגיליון —
        תמונה בצד הפס (מעליו בטלפון) עם שורת קרדיט. רק תמונה ברישיון חופשי / נחלת הכלל, עם קרדיט. */
     var im = a.image && a.image.src ? a.image : null;
-    var pic = im ? '<figure class="mg-pic' + (im.kind === "chart" ? " chart" : "") + '"><img src="' + esc(im.src) + '" alt="' + esc(im.alt || "") + '" loading="lazy"' +
-      (im.pos ? ' style="object-position:' + esc(im.pos) + '"' : "") + ">" + (im.credit ? "<figcaption>" + magTx(im.credit) + "</figcaption>" : "") + "</figure>" : "";
-    return '<div class="mg-hero' + (im ? " has-pic" : "") + '">' + pic + '<div class="mg-hero-tx">' +
+    /* np242 (16.12.2026, איציק: "קשה לקרוא, בכתבה שיהיה גדול יותר"): גרף (kind:"chart") בדף הכתבה — ברוחב מלא מתחת לטקסט,
+       ולחיצה פותחת אותו בגודל מלא; בבית נשאר בצד הפס. */
+    var big = full && im && im.kind === "chart";
+    var img = im ? '<img src="' + esc(im.src) + '" alt="' + esc(im.alt || "") + '" loading="lazy"' + (im.pos ? ' style="object-position:' + esc(im.pos) + '"' : "") + ">" : "";
+    if (big) img = '<a href="' + esc(im.src) + '" target="_blank" rel="noopener" title="פתיחה בגודל מלא">' + img + "</a>";
+    var pic = im ? '<figure class="mg-pic' + (im.kind === "chart" ? " chart" : "") + (big ? " big" : "") + '">' + img + (im.credit ? "<figcaption>" + magTx(im.credit) + "</figcaption>" : "") + "</figure>" : "";
+    return '<div class="mg-hero' + (im ? " has-pic" : "") + (big ? " pic-big" : "") + '">' + pic + '<div class="mg-hero-tx">' +
       '<div class="mg-tags">' + (!full && magIsNew(a) ? '<span class="mg-tag mg-new">גיליון חדש</span>' : "") + '<span class="mg-tag fill">' + esc(a.kindLabel || "כתבה") + (a.sym ? ' · <span class="num" dir="ltr">' + esc(a.sym) + "</span>" : "") + "</span>" +
         '<span class="mg-tag">מידע בלבד, לא המלצה</span>' + (a.tags || []).map(function (t) { return '<span class="mg-tag">' + esc(t) + "</span>"; }).join("") + "</div>" +
       (full ? '<h2 class="mg-h">' + esc(a.title) + "</h2>" : '<h3 class="mg-h">' + esc(a.title) + "</h3>") +
@@ -1049,7 +1053,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np241";
+  var TA_VER = "np242";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
