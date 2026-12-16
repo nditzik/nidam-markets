@@ -1,15 +1,85 @@
 {
-  "today": "2026-12-16",
-  "todayCount": 5,
+  "today": "2026-12-17",
+  "todayCount": 8,
   "todayBig": [
     {
-      "ticker": "JBL",
-      "name": "Jabil Inc.",
-      "capB": 29.5
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "capB": 1027.0
+    },
+    {
+      "ticker": "ACN",
+      "name": "Accenture Plc Class A",
+      "capB": 130.4
+    },
+    {
+      "ticker": "CTAS",
+      "name": "Cintas Corporation",
+      "capB": 86.4
+    },
+    {
+      "ticker": "NKE",
+      "name": "NIKE, Inc. Class B",
+      "capB": 49.9
     }
   ],
   "reactions": {
     "days": [
+      {
+        "date": "2026-12-16",
+        "label": "16.12",
+        "items": [
+          {
+            "ticker": "JBL",
+            "name": "Jabil Inc.",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/JBL.png",
+            "logoBg": "dark",
+            "chg": 20.99,
+            "price": 287.42,
+            "reactDate": "2026-12-16",
+            "baseDate": "2026-12-15"
+          },
+          {
+            "ticker": "LEN",
+            "name": "Lennar Corporation Class A",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/LEN.png"
+          },
+          {
+            "ticker": "TTC",
+            "name": "Toro Company",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/TTC.png",
+            "chg": -3.43,
+            "price": 95.81,
+            "reactDate": "2026-12-16",
+            "baseDate": "2026-12-15"
+          },
+          {
+            "ticker": "ABM",
+            "name": "ABM Industries Incorporated",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/ABM.png",
+            "logoBg": "dark",
+            "chg": -2.53,
+            "price": 51.19,
+            "reactDate": "2026-12-16",
+            "baseDate": "2026-12-15"
+          },
+          {
+            "ticker": "MLKN",
+            "name": "MillerKnoll, Inc.",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/MLKN.png"
+          }
+        ]
+      },
       {
         "date": "2026-12-15",
         "label": "15.12",
@@ -88,76 +158,65 @@
             "baseDate": "2026-12-14"
           }
         ]
-      },
-      {
-        "date": "2026-12-11",
-        "label": "11.12",
-        "items": [
-          {
-            "ticker": "VZLA",
-            "name": "Vizsla Silver Corp.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/VZLA.png",
-            "chg": -3.53,
-            "price": 3.01,
-            "reactDate": "2026-12-14",
-            "baseDate": "2026-12-11"
-          }
-        ]
       }
     ]
   },
   "reporting": [
     {
-      "ticker": "JBL",
-      "name": "Jabil Inc.",
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "when": "after",
+      "logo": "data/earnings/logos/MU.png"
+    },
+    {
+      "ticker": "ACN",
+      "name": "Accenture Plc Class A",
       "when": "before",
-      "logo": "data/earnings/logos/JBL.png",
+      "logo": "data/earnings/logos/ACN.png"
+    },
+    {
+      "ticker": "CTAS",
+      "name": "Cintas Corporation",
+      "when": "before",
+      "logo": "data/earnings/logos/CTAS.png",
       "logoBg": "dark"
     },
     {
-      "ticker": "LEN",
-      "name": "Lennar Corporation Class A",
+      "ticker": "NKE",
+      "name": "NIKE, Inc. Class B",
       "when": "after",
-      "logo": "data/earnings/logos/LEN.png"
-    },
-    {
-      "ticker": "TTC",
-      "name": "Toro Company",
-      "when": "before",
-      "logo": "data/earnings/logos/TTC.png"
-    },
-    {
-      "ticker": "ABM",
-      "name": "ABM Industries Incorporated",
-      "when": "before",
-      "logo": "data/earnings/logos/ABM.png",
+      "logo": "data/earnings/logos/NKE.png",
       "logoBg": "dark"
     },
     {
-      "ticker": "MLKN",
-      "name": "MillerKnoll, Inc.",
+      "ticker": "GIS",
+      "name": "General Mills, Inc.",
+      "when": "before",
+      "logo": "data/earnings/logos/GIS.png"
+    },
+    {
+      "ticker": "FDS",
+      "name": "FactSet Research Systems Inc.",
+      "when": "before",
+      "logo": "data/earnings/logos/FDS.png"
+    },
+    {
+      "ticker": "KMX",
+      "name": "CarMax, Inc.",
+      "when": "before",
+      "logo": "data/earnings/logos/KMX.png",
+      "logoBg": "dark"
+    },
+    {
+      "ticker": "BB",
+      "name": "BlackBerry Limited",
       "when": "after",
-      "logo": "data/earnings/logos/MLKN.png"
+      "logo": "data/earnings/logos/BB.png",
+      "logoBg": "dark"
     }
   ],
   "more": 0,
   "upcoming": [
-    {
-      "date": "2026-12-17",
-      "label": "17/12",
-      "dow": "ה׳",
-      "count": 8,
-      "tickers": [
-        "MU",
-        "ACN",
-        "CTAS",
-        "NKE",
-        "GIS",
-        "FDS"
-      ]
-    },
     {
       "date": "2026-12-18",
       "label": "18/12",
@@ -345,11 +404,6 @@
     }
   ],
   "window": {
-    "JBL": "2026-12-16",
-    "LEN": "2026-12-16",
-    "TTC": "2026-12-16",
-    "ABM": "2026-12-16",
-    "MLKN": "2026-12-16",
     "MU": "2026-12-17",
     "ACN": "2026-12-17",
     "CTAS": "2026-12-17",
@@ -364,7 +418,7 @@
     "KBH": "2026-12-22"
   },
   "_meta": {
-    "updatedAt": "16/12/2026 23:46",
+    "updatedAt": "17/12/2026 00:06",
     "source": "tradingview"
   }
 }
