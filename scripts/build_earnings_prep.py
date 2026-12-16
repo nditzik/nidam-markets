@@ -27,6 +27,7 @@ from datetime import datetime, timedelta, timezone, date
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from iltime import IL, NY  # noqa: E402
+from yahoo_fix import fill_last  # 16.12.2026: הנר היומי הריק של Yahoo בשעות המסחר הלילי
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -100,7 +101,7 @@ class Net:
 
     def bars(self, sym):
         u = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?interval=1d&range=2y"
-        res = json.loads(self._get(u))["chart"]["result"][0]
+        res = fill_last(json.loads(self._get(u))["chart"]["result"][0])
         q = res["indicators"]["quote"][0]
         out = []
         for t, c, v in zip(res["timestamp"], q["close"], q["volume"]):

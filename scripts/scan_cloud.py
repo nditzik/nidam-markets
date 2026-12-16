@@ -26,6 +26,7 @@ from datetime import datetime, timedelta, timezone
 
 import scan_candidates as sc   # sys.path[0] = scripts/
 from iltime import IL
+from yahoo_fix import fill_last  # 16.12.2026: הנר היומי הריק של Yahoo בשעות המסחר הלילי
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -72,7 +73,7 @@ def yahoo(sym, day, fetch=None):
                 req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
                 with urllib.request.urlopen(req, timeout=25) as r:
                     res = json.loads(r.read().decode())
-            res = res["chart"]["result"][0]
+            res = fill_last(res["chart"]["result"][0])
             q = res["indicators"]["quote"][0]
             off = (res.get("meta") or {}).get("gmtoffset") or 0
             out = []

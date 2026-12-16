@@ -24,6 +24,7 @@ from datetime import datetime, timedelta, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gh_api import gh_headers  # noqa: E402
 from iltime import IL, NY  # noqa: E402
+from yahoo_fix import fill_last  # 16.12.2026: הנר היומי הריק של Yahoo בשעות המסחר הלילי
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -154,7 +155,7 @@ def reaction(fetch, sym, d, when, now):
     """תגובת המניה לדוח: לפני הפתיחה = סגירת יום הדוח מול היום שלפניו; אחרי הסגירה = סגירת
     יום המסחר הבא מול יום הדוח (כמו reactions() ב-fetch_earnings). None = עוד לא נסגר / חסר."""
     url = "https://query1.finance.yahoo.com/v8/finance/chart/" + sym.replace(".", "-") + "?interval=1d&range=1mo"
-    res = json.loads(fetch(url, None, None))["chart"]["result"][0]
+    res = fill_last(json.loads(fetch(url, None, None))["chart"]["result"][0])
     days = [datetime.fromtimestamp(t, timezone.utc).astimezone(NY).date() for t in res["timestamp"]]
     closes = res["indicators"]["quote"][0]["close"]
     bars = [(dd, c) for dd, c in zip(days, closes) if c]
