@@ -1,19 +1,61 @@
 {
-  "today": "2026-12-15",
-  "todayCount": 3,
+  "today": "2026-12-16",
+  "todayCount": 5,
   "todayBig": [
     {
-      "ticker": "HEI",
-      "name": "HEICO Corporation",
-      "capB": 42.6
+      "ticker": "JBL",
+      "name": "Jabil Inc.",
+      "capB": 24.4
     }
   ],
   "reactions": {
     "days": [
       {
+        "date": "2026-12-15",
+        "label": "15.12",
+        "items": [
+          {
+            "ticker": "HEI",
+            "name": "HEICO Corporation",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/HEI.png",
+            "logoBg": "dark"
+          },
+          {
+            "ticker": "NDSN",
+            "name": "Nordson Corporation",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/NDSN.png"
+          },
+          {
+            "ticker": "WOR",
+            "name": "Worthington Enterprises, Inc.",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/WOR.png"
+          }
+        ]
+      },
+      {
         "date": "2026-12-14",
         "label": "14.12",
         "items": [
+          {
+            "ticker": "ORCL",
+            "name": "Oracle Corporation",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/ORCL.png"
+          },
+          {
+            "ticker": "ABVX",
+            "name": "Abivax SA Sponsored ADR",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/ABVX.png"
+          },
           {
             "ticker": "KMTS",
             "name": "Kestra Medical Technologies Ltd.",
@@ -24,147 +66,19 @@
         ]
       },
       {
-        "date": "2026-12-10",
-        "label": "10.12",
+        "date": "2026-12-11",
+        "label": "11.12",
         "items": [
           {
-            "ticker": "COST",
-            "name": "Costco Wholesale Corporation",
+            "ticker": "VZLA",
+            "name": "Vizsla Silver Corp.",
             "when": "after",
             "status": "final",
-            "logo": "data/earnings/logos/COST.png",
-            "chg": -1.64,
-            "price": 1048.88,
-            "reactDate": "2026-12-11",
-            "baseDate": "2026-12-10"
-          },
-          {
-            "ticker": "CIEN",
-            "name": "Ciena Corporation",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/CIEN.png",
-            "chg": -11.61,
-            "price": 233.57,
-            "reactDate": "2026-12-10",
-            "baseDate": "2026-12-09"
-          },
-          {
-            "ticker": "BIRK",
-            "name": "Birkenstock Holding plc",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/BIRK.png",
-            "chg": -23.05,
-            "price": 25.01,
-            "reactDate": "2026-12-10",
-            "baseDate": "2026-12-09"
-          },
-          {
-            "ticker": "PL",
-            "name": "Planet Labs PBC Class A",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/PL.png",
-            "chg": -4.13,
-            "price": 11.85,
-            "reactDate": "2026-12-11",
-            "baseDate": "2026-12-10"
-          },
-          {
-            "ticker": "FIZZ",
-            "name": "National Beverage Corp.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/FIZZ.png",
-            "chg": -11.16,
-            "price": 35.19,
-            "reactDate": "2026-12-11",
-            "baseDate": "2026-12-10"
-          },
-          {
-            "ticker": "UEC",
-            "name": "Uranium Energy Corp.",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/UEC.png",
-            "chg": -15.83,
-            "price": 5.05,
-            "reactDate": "2026-12-10",
-            "baseDate": "2026-12-09"
-          }
-        ]
-      },
-      {
-        "date": "2026-12-09",
-        "label": "9.12",
-        "items": [
-          {
-            "ticker": "AVGO",
-            "name": "Broadcom Inc.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/AVGO.png",
-            "chg": 1.99,
-            "price": 322.66,
-            "reactDate": "2026-12-10",
-            "baseDate": "2026-12-09"
-          },
-          {
-            "ticker": "ADBE",
-            "name": "Adobe Inc.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/ADBE.png",
-            "chg": -1.96,
-            "price": 204.02,
-            "reactDate": "2026-12-10",
-            "baseDate": "2026-12-09"
-          },
-          {
-            "ticker": "CHWY",
-            "name": "Chewy, Inc. Class A",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/CHWY.png",
-            "logoBg": "dark",
-            "chg": 28.25,
-            "price": 26.38,
-            "reactDate": "2026-12-09",
-            "baseDate": "2026-12-08"
-          },
-          {
-            "ticker": "CPB",
-            "name": "Campbell's Company",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/CPB.png",
-            "chg": -4.3,
-            "price": 21.83,
-            "reactDate": "2026-12-09",
-            "baseDate": "2026-12-08"
-          },
-          {
-            "ticker": "MTN",
-            "name": "Vail Resorts, Inc.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/MTN.png",
-            "chg": -3.82,
-            "price": 131.91,
-            "reactDate": "2026-12-10",
-            "baseDate": "2026-12-09"
-          },
-          {
-            "ticker": "PLAB",
-            "name": "Photronics, Inc.",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/PLAB.png",
-            "chg": -22.92,
-            "price": 19.5,
-            "reactDate": "2026-12-09",
-            "baseDate": "2026-12-08"
+            "logo": "data/earnings/logos/VZLA.png",
+            "chg": -3.53,
+            "price": 3.01,
+            "reactDate": "2026-12-14",
+            "baseDate": "2026-12-11"
           }
         ]
       }
@@ -172,40 +86,40 @@
   },
   "reporting": [
     {
-      "ticker": "HEI",
-      "name": "HEICO Corporation",
-      "when": "after",
-      "logo": "data/earnings/logos/HEI.png",
+      "ticker": "JBL",
+      "name": "Jabil Inc.",
+      "when": "before",
+      "logo": "data/earnings/logos/JBL.png",
       "logoBg": "dark"
     },
     {
-      "ticker": "NDSN",
-      "name": "Nordson Corporation",
+      "ticker": "LEN",
+      "name": "Lennar Corporation Class A",
       "when": "after",
-      "logo": "data/earnings/logos/NDSN.png"
+      "logo": "data/earnings/logos/LEN.png"
     },
     {
-      "ticker": "WOR",
-      "name": "Worthington Enterprises, Inc.",
+      "ticker": "TTC",
+      "name": "Toro Company",
+      "when": "before",
+      "logo": "data/earnings/logos/TTC.png"
+    },
+    {
+      "ticker": "ABM",
+      "name": "ABM Industries Incorporated",
+      "when": "before",
+      "logo": "data/earnings/logos/ABM.png",
+      "logoBg": "dark"
+    },
+    {
+      "ticker": "MLKN",
+      "name": "MillerKnoll, Inc.",
       "when": "after",
-      "logo": "data/earnings/logos/WOR.png"
+      "logo": "data/earnings/logos/MLKN.png"
     }
   ],
   "more": 0,
   "upcoming": [
-    {
-      "date": "2026-12-16",
-      "label": "16/12",
-      "dow": "ד׳",
-      "count": 5,
-      "tickers": [
-        "JBL",
-        "LEN",
-        "TTC",
-        "ABM",
-        "MLKN"
-      ]
-    },
     {
       "date": "2026-12-17",
       "label": "17/12",
@@ -241,13 +155,13 @@
         {
           "ticker": "ORCL",
           "name": "Oracle Corporation",
-          "when": "",
+          "when": "after",
           "logo": "data/earnings/logos/ORCL.png"
         },
         {
           "ticker": "ABVX",
           "name": "Abivax SA Sponsored ADR",
-          "when": "",
+          "when": "after",
           "logo": "data/earnings/logos/ABVX.png"
         },
         {
@@ -407,9 +321,6 @@
     }
   ],
   "window": {
-    "HEI": "2026-12-15",
-    "NDSN": "2026-12-15",
-    "WOR": "2026-12-15",
     "JBL": "2026-12-16",
     "LEN": "2026-12-16",
     "TTC": "2026-12-16",
@@ -426,11 +337,10 @@
     "CCL": "2026-12-18",
     "DRI": "2026-12-18",
     "PAYX": "2026-12-22",
-    "KBH": "2026-12-22",
-    "EPAC": "2026-12-22"
+    "KBH": "2026-12-22"
   },
   "_meta": {
-    "updatedAt": "15/12/2026 07:16",
+    "updatedAt": "16/12/2026 05:46",
     "source": "tradingview"
   }
 }
