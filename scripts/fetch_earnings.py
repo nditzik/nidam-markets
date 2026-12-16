@@ -303,6 +303,15 @@ def yahoo_bars(sym):
     return bars, bool(final_last)
 
 
+def local_bars(sym):
+    """נרות סגורים מ-data/bars/SYM.json (fetch_bars) — [(date, close)]; None כשאין קובץ."""
+    try:
+        with open(os.path.join(ROOT, "data", "bars", sym + ".json"), encoding="utf-8") as f:
+            return [(b[0], float(b[4])) for b in json.load(f).get("bars", []) if b[4] is not None] or None
+    except Exception:
+        return None
+
+
 def react_one(bars, final_last, k, when):
     """תגובה סגירה-מול-סגירה למדווחת ביום k. מחזיר dict חלקי."""
     if when == "after":
@@ -351,12 +360,21 @@ def reactions(by_date, today, capk):
             when = _when(r)
             it = {"ticker": sym, "name": (r.get("Name") or "").strip(), "when": when, "status": "na"}
             add_logo(it, sym)
-            try:
-                got = yahoo_bars(sym)
-                if got:
-                    it.update(react_one(got[0], got[1], k, when))
-            except Exception as e:
-                print(f"[react skip] {sym}: {e}")
+            # 16.12.2026: ORCL (דיווח 14.12) הייתה final ‎+9.9% עד 02:46 ואז חזרה ל-"pending" — ה-Yahoo של
+            # הלילה (23/5) החזיר נרות בלי יום התגובה. קודם הנרות הסגורים של האתר (data/bars, נר סגור בלבד);
+            # Yahoo רק כשאין בהם את יום התגובה.
+            loc = local_bars(sym)
+            if loc:
+                res = react_one(loc, True, k, when)
+                if res.get("status") == "final":
+                    it.update(res)
+            if it["status"] != "final":
+                try:
+                    got = yahoo_bars(sym)
+                    if got:
+                        it.update(react_one(got[0], got[1], k, when))
+                except Exception as e:
+                    print(f"[react skip] {sym}: {e}")
             items.append(it)
         if not items:
             continue
