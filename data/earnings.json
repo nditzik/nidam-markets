@@ -5,7 +5,7 @@
     {
       "ticker": "JBL",
       "name": "Jabil Inc.",
-      "capB": 24.4
+      "capB": 27.6
     }
   ],
   "reactions": {
@@ -18,23 +18,35 @@
             "ticker": "HEI",
             "name": "HEICO Corporation",
             "when": "after",
-            "status": "pending",
+            "status": "live",
             "logo": "data/earnings/logos/HEI.png",
-            "logoBg": "dark"
+            "logoBg": "dark",
+            "chg": -6.96,
+            "price": 332.61,
+            "reactDate": "2026-12-16",
+            "baseDate": "2026-12-15"
           },
           {
             "ticker": "NDSN",
             "name": "Nordson Corporation",
             "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/NDSN.png"
+            "status": "live",
+            "logo": "data/earnings/logos/NDSN.png",
+            "chg": 1.57,
+            "price": 324.11,
+            "reactDate": "2026-12-16",
+            "baseDate": "2026-12-15"
           },
           {
             "ticker": "WOR",
             "name": "Worthington Enterprises, Inc.",
             "when": "after",
-            "status": "pending",
-            "logo": "data/earnings/logos/WOR.png"
+            "status": "live",
+            "logo": "data/earnings/logos/WOR.png",
+            "chg": 17.22,
+            "price": 63.65,
+            "reactDate": "2026-12-16",
+            "baseDate": "2026-12-15"
           }
         ]
       },
@@ -352,7 +364,7 @@
     "KBH": "2026-12-22"
   },
   "_meta": {
-    "updatedAt": "16/12/2026 07:01",
+    "updatedAt": "16/12/2026 17:02",
     "source": "tradingview"
   }
 }
