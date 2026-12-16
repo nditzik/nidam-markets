@@ -103,6 +103,12 @@ jobs:
         run: python scripts/fetch_barchart.py
         continue-on-error: true
 
+      # בדיקה זמנית (16.12.2026): נרות Yahoo בזמן המסחר הלילי — להסיר אחרי הבדיקה
+      - name: Probe Yahoo overnight candles (temporary)
+        run: python scripts/tools/probe_yahoo_night.py
+        continue-on-error: true
+        timeout-minutes: 2
+
       # --- סריקת המועמדים בענן (9.10.2026): רצה פעם אחת לכל יום מומנטום חדש, על נרות Yahoo ---
       - name: Scan candidates (cloud)
         run: python scripts/scan_cloud.py
