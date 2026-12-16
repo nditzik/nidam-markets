@@ -1,0 +1,433 @@
+<!--np-disc--><div id="np-disc" role="note" style="direction:rtl;text-align:right;font:13px/1.55 'IBM Plex Sans Hebrew',Arial,sans-serif;color:inherit;background:rgba(127,127,127,.12);border:1px solid rgba(127,127,127,.4);border-radius:6px;padding:10px 14px;margin:8px 8px 14px"><div style="margin:0"><b>הבהרה.</b> דוח זה מציג מידע וניתוחים כלליים לצורכי מחקר ולימוד. מפעיל האתר אינו בעל רישיון ייעוץ השקעות. התוכן אינו מותאם לנתוניך ולצרכיך ואינו תחליף לייעוץ השקעות אישי. הנתונים והניתוחים עשויים להיות מעוכבים או שגויים. השקעה כרוכה בסיכון להפסד. <a href="https://nditzik.github.io/nidam-markets/legal.html" target="_top" style="color:inherit;text-decoration:underline">הבהרות, סיכונים וגילוי עניין אישי</a></div><div style="margin:4px 0 0">הנתונים והניתוח מתייחסים למועד הפרסום (<span dir="ltr">14.12.2026</span>) ואינם תמונת מצב עדכנית.</div></div><!--/np-disc-->
+<title>ORCL דוח רבעון Q2 FY27</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&display=swap">
+<style>
+/* Layout: single reading column, action titles, navy + one accent, generous white */
+:root{
+  --bg:#ffffff; --fg:#0b1f3a; --muted:#5a6b82; --rule:#d9dfe8; --soft:#f3f6fa;
+  --navy:#051c2c; --accent:#2251ff; --accent2:#00a9f4; --pos:#1a8f5a; --neg:#c43d3d; --warn:#b7791f;
+  --font:'Heebo',"Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ --bg:#0e1623; --fg:#eef2f8; --muted:#a3b0c4; --rule:#2a3648; --soft:#162032; --navy:#1b2a44; --accent:#6f8fff; --accent2:#4cc3ff; --pos:#4fc48a; --neg:#ef7676; --warn:#e0a94a; color-scheme:dark }
+}
+:root[data-theme="dark"]{ --bg:#0e1623; --fg:#eef2f8; --muted:#a3b0c4; --rule:#2a3648; --soft:#162032; --navy:#1b2a44; --accent:#6f8fff; --accent2:#4cc3ff; --pos:#4fc48a; --neg:#ef7676; --warn:#e0a94a; color-scheme:dark }
+
+html{direction:rtl}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:17px;line-height:1.7;margin:0}
+.wrap{max-width:900px;margin:0 auto;padding-block:0 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{text-wrap:balance;line-height:1.25;margin:0}
+p{margin:0}
+.num{font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate;display:inline-block}
+
+.cover{background:#051c2c;color:#fff;padding-block:48px 40px}
+.cover .wrap{padding-bottom:0}
+.cover .logo{height:64px;width:auto;display:block;margin-bottom:24px;max-width:100%;box-sizing:border-box;object-fit:contain;background:#fff;border-radius:10px;padding:14px 18px}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#4cc3ff;font-weight:500}
+.cover h1{font-size:clamp(30px,5vw,46px);font-weight:800;margin-top:14px;color:#fff}
+.cover .sub{font-size:19px;color:#c9d6e8;margin-top:14px;max-width:38em;font-weight:300}
+.cover .meta{margin-top:28px;font-size:14px;color:#9fb0c8;display:flex;flex-wrap:wrap;gap:8px 24px}
+
+section{padding-block:44px 0}
+.sec-label{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:500;margin-bottom:8px}
+h2{font-size:clamp(22px,3.2vw,30px);font-weight:700;margin-bottom:18px;max-width:28em}
+h3{font-size:18px;font-weight:700;margin-bottom:6px}
+.lead{font-size:19px;max-width:38em}
+.body{max-width:38em}
+.body + .body{margin-top:12px}
+.rule{height:1px;background:var(--rule);margin-top:44px}
+
+.takeaway{border-right:4px solid var(--accent);background:var(--soft);padding:18px 22px;margin-top:22px;max-width:40em}
+.takeaway .t{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:500;margin-bottom:4px}
+
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:8px}
+.kpi{border-top:3px solid var(--navy);padding:14px 2px 6px}
+.kpi .v{font-size:32px;font-weight:800;line-height:1.1}
+.kpi .l{font-size:14px;color:var(--muted);margin-top:4px}
+.kpi .d{font-size:14px;margin-top:6px;font-weight:500}
+.up{color:var(--pos)} .down{color:var(--neg)} .flat{color:var(--warn)}
+@media (max-width:620px){.kpis{grid-template-columns:repeat(2,1fr)}.kpi .v{font-size:26px}}
+
+figure{margin:22px 0 0;max-width:100%}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.chart{width:100%;height:auto;display:block}
+.chart text{font-family:var(--font)}
+
+.tbl{overflow-x:auto;margin-top:18px}
+table{border-collapse:collapse;width:100%;font-size:15.5px;min-width:520px}
+th,td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--rule)}
+th{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+td.n{font-variant-numeric:tabular-nums;direction:ltr;text-align:right}
+tr.hl td{font-weight:700}
+table.vs td{vertical-align:top;font-size:15px;line-height:1.55}
+table.vs td:nth-child(2){border-right:3px solid var(--pos)}
+table.vs td:nth-child(3){border-right:3px solid var(--neg)}
+
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:20px}
+.col h3{font-size:17px}
+.col p{font-size:15.5px}
+.col .idx{display:inline-block;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;text-align:center;line-height:28px;font-weight:700;font-size:14px;margin-bottom:10px}
+@media (max-width:700px){.cols{grid-template-columns:1fr}}
+
+.risks{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.risk{border:1px solid var(--rule);padding:16px 18px}
+.risk h3{font-size:16px}
+.risk p{font-size:15px;color:var(--muted)}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:3px;margin-bottom:8px}
+.b-h{background:#fdebeb;color:#9a2b2b}.b-m{background:#fff4df;color:#8a5a0e}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .b-h,:root:not([data-theme="light"]) .b-m{background:var(--soft)}}
+:root[data-theme="dark"] .b-h,:root[data-theme="dark"] .b-m{background:var(--soft)}
+@media (max-width:620px){.risks{grid-template-columns:1fr}}
+
+dl{display:grid;grid-template-columns:max-content 1fr;gap:10px 20px;margin:18px 0 0;font-size:15.5px}
+dt{font-weight:700;white-space:nowrap}
+dd{margin:0}
+@media (max-width:560px){dl{grid-template-columns:1fr;gap:4px}dd{margin-bottom:10px;color:var(--muted)}}
+
+.tl{list-style:none;padding:0;margin:18px 0 0;border-right:2px solid var(--rule)}
+.tl li{position:relative;padding:0 22px 16px 0}
+.tl li::before{content:"";position:absolute;right:-7px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+.tl .when{font-size:13px;color:var(--muted)}
+.tl .what{font-weight:500}
+
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--muted);line-height:1.6}
+footer p+p{margin-top:8px}
+.b-l{background:#e6f6ec;color:#1b6b3a}
+</style>
+
+
+<header class="cover">
+  <div class="wrap">
+    <img class="logo" src="data:image/png;base64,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" alt="Oracle">
+    <div class="eyebrow">Oracle Corporation · NYSE: ORCL · תוצאות רבעון שני, שנת כספים 2027</div>
+    <h1>ענן התשתית צמח ב-146% והרבעון עקף את התחזית בכמעט מיליארד דולר. אבל החברה שרפה 24 מיליארד דולר ברבעון אחד, וצבר ההזמנות ירד לראשונה</h1>
+    <p class="sub">סיכום דוח הרבעון שפורסם ב-14 בדצמבר 2026.</p>
+    <div class="meta">
+      <span>תקופת הדוח: ספטמבר–נובמבר 2026</span>
+      <span>מקורות: הודעת החברה וטבלאות כספיות, תמלול שיחת המשקיעים</span>
+      <span>עודכן: 16.12.2026</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- 1 -->
+<section>
+  <div class="sec-label">1 · רקע</div>
+  <h2>חברת מסדי הנתונים הוותיקה הפכה לאחת מספקיות כוח המחשוב הגדולות לעולם ה-AI, ומממנת את המעבר בחוב ובהנפקות</h2>
+  <p class="lead">Oracle נוסדה ב-1977 על ידי <strong>לארי אליסון</strong> (היום יו"ר ו-CTO), והתפרסמה בזכות מסד הנתונים שלה, שמריץ את מערכות הליבה של בנקים, ממשלות וחברות ענק. מאז ספטמבר 2025 מנהלים אותה שני מנכ"לים: <strong>קליי מגוירק</strong> (ענן התשתית) ו<strong>מייק סיציליה</strong> (אפליקציות). לחברה ארבעה מנועים: <strong>ענן תשתית (OCI)</strong>, שמשכיר כוח מחשוב ו-GPU; <strong>אפליקציות ענן</strong> (Fusion ו-NetSuite); <strong>רישוי ותמיכה בתוכנה</strong> הישנה; וחומרה ושירותים.</p>
+  <p class="body" style="margin-top:14px">בשנתיים האחרונות אורקל חתמה על חוזי ענק לאספקת כוח מחשוב ל-AI. הגדול שבהם, עם OpenAI, הוא לפי ה-Motley Fool כמחצית מצבר ההזמנות. כדי לעמוד בהם היא בונה מרכזי נתונים בהיקף של ג'יגה-וואטים, ומשקיעה בהם כ-$90–95 מיליארד השנה. זה הופך אותה מחברת תוכנה רווחית עם תזרים חזק לחברת תשתית עתירת הון, עם חוב של כ-$135 מיליארד.</p>
+
+  <div class="cols">
+    <div class="col">
+      <h3>AWS, ‏Azure ו-Google Cloud</h3>
+      <p>ענקיות הענן הגדולות. הן בונות מרכזי נתונים בעצמן, אבל, באופן מפתיע, גוגל ו-Meta גם שוכרות כוח מחשוב מאורקל. מיקרוסופט, לעומת זאת, לא חידשה את החוזה שלה.</p>
+    </div>
+    <div class="col">
+      <h3>CoreWeave וניאו-עננים</h3>
+      <p>חברות ענן חדשות שמתמחות בהשכרת GPU ל-AI. הן מתחרות על אותם לקוחות (OpenAI, מעבדות AI), ונשענות גם הן על חוב.</p>
+    </div>
+    <div class="col">
+      <h3>SAP, ‏Workday ו-Salesforce</h3>
+      <p>המתחרות באפליקציות לארגונים (כספים, משאבי אנוש, מכירות). כאן אורקל צומחת לאט אבל ביציבות, בעזרת העברת לקוחות ותיקים לענן.</p>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 2 -->
+<section>
+  <div class="sec-label">2 · השורה התחתונה ב-30 שניות</div>
+  <h2>ביצוע מצוין, מעל הציפיות בכל שורה. השאלות על הכסף נשארו, אבל התשובות השתפרו</h2>
+  <p class="lead">ההכנסות הגיעו ל-$22.1B, צמיחה של 38% (צפי: $21.3B). הרווח המתואם למניה היה $2.04 (צפי: $1.89). ענן התשתית צמח ב-146% ל-$10.0B, האצה רביעית ברציפות. מנגד, צבר ההזמנות (RPO) ירד ל-$638B, מ-$664B ברבעון הקודם, והתזרים החופשי היה שלילי: מינוס $24.4B. ההנהלה הודיעה שהחברה "ממומנת במלואה" עד 2030, ולא תצטרך לגייס עוד הון.</p>
+  <div class="takeaway">
+    <div class="t">מה שחשוב להבין</div>
+    <p>הדוח הזה עוסק פחות בביקוש, ויותר ביכולת לבנות ולממן. אורקל הוכיחה שהיא יודעת לבנות מהר: רוב ה-GPU נמסרו לפחות 6 שבועות לפני הזמן, וזו הסיבה לעקיפה בהכנסות. מנגד, הבנייה המהירה הקדימה הוצאות ענק, ומכאן שריפת המזומנים. מה שהרגיע את השוק: פירוט מדויק של איך החברה תממן את ההשקעות בלי לגייס עוד הון, ותחזית לתזרים חיובי במחצית השנייה של שנת הכספים 2028.</p>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 3 -->
+<section>
+  <div class="sec-label">3 · המספרים המרכזיים</div>
+  <h2>ההכנסות מואצות, הרווחיות יציבה, והמזומנים זורמים החוצה</h2>
+  <div class="kpis">
+    <div class="kpi"><div class="v num">$22.1B</div><div class="l">הכנסות</div><div class="d up">+38% · הצפי: $21.3B</div></div>
+    <div class="kpi"><div class="v num">$2.04</div><div class="l">רווח מתואם למניה</div><div class="d up">+33%* · הצפי: $1.89</div></div>
+    <div class="kpi"><div class="v num">$10.0B</div><div class="l">ענן תשתית (OCI)</div><div class="d up">+146% · היה 121% ברבעון הקודם</div></div>
+    <div class="kpi"><div class="v num">$638B</div><div class="l">צבר הזמנות (RPO)</div><div class="d down">−$26B מהרבעון הקודם · +$115B משנה שעברה</div></div>
+    <div class="kpi"><div class="v num">42%</div><div class="l">רווחיות תפעולית מתואמת</div><div class="d">ללא שינוי · צפויה לרדת מעט</div></div>
+    <div class="kpi"><div class="v num">−$24.4B</div><div class="l">תזרים חופשי</div><div class="d down">השקעות של כ-$31B ברבעון</div></div>
+  </div>
+  <p class="body" style="margin-top:22px;color:var(--muted);font-size:15px">* בניכוי רווח חד-פעמי לפני שנה ממכירת החזקה בחברת השבבים Ampere. הרווח החשבונאי (GAAP) למניה ירד ל-$1.58, מ-$2.10, בעיקר בגלל אותו רווח חד-פעמי. התזרים מפעילות היה $6.4B (+210%). מספר המניות המדולל עלה בכ-6% בשנה, בגלל הנפקות מניות. החוב עומד על כ-$135B, והמזומן על כ-$35B, כלומר חוב נטו של כ-$100B (חישוב שלי). הוצאות הריבית עלו ב-45%, ל-$1.5B ברבעון.</p>
+</section>
+
+<div class="rule"></div>
+
+<!-- 4 -->
+<section>
+  <div class="sec-label">4 · מנועי הצמיחה</div>
+  <h2>קצב הצמיחה עלה מ-14% לפני שנה ל-38%, והתחזית מדברת על עד 40%</h2>
+  <p class="body">בגרף: ההכנסות בכל רבעון, במיליארדי דולרים. העמודה האחרונה היא תחזית החברה לרבעון השלישי (דצמבר 2026–פברואר 2027): צמיחה של 36%–40% בדולרים.</p>
+
+  <figure>
+    <svg class="chart" viewBox="0 0 820 360" role="img" aria-label="הכנסות לפי רבעון">
+<line x1="40" y1="300" x2="790" y2="300" stroke="var(--muted)"/>
+<rect x="60" y="147" width="80" height="153" fill="var(--accent)"/>
+<text x="100" y="138" font-size="15" font-weight="700" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">$16.1B</text>
+<text x="100" y="324" font-size="14" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">Q2'26</text>
+<rect x="185" y="137" width="80" height="163" fill="var(--accent)"/>
+<text x="225" y="128" font-size="15" font-weight="700" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">$17.2B</text>
+<text x="225" y="324" font-size="14" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">Q3'26</text>
+<rect x="310" y="118" width="80" height="182" fill="var(--accent)"/>
+<text x="350" y="109" font-size="15" font-weight="700" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">$19.2B</text>
+<text x="350" y="324" font-size="14" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">Q4'26</text>
+<rect x="435" y="117" width="80" height="183" fill="var(--accent)"/>
+<text x="475" y="108" font-size="15" font-weight="700" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">$19.3B</text>
+<text x="475" y="324" font-size="14" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">Q1'27</text>
+<rect x="560" y="90" width="80" height="210" fill="var(--accent)"/>
+<text x="600" y="81" font-size="15" font-weight="700" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed">$22.1B</text>
+<text x="600" y="324" font-size="14" fill="var(--fg)" text-anchor="middle" direction="ltr" unicode-bidi="embed" font-weight="700">Q2'27</text>
+<rect x="685" y="75" width="80" height="225" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="725" y="66" font-size="15" font-weight="700" fill="var(--muted)" text-anchor="middle" direction="ltr" unicode-bidi="embed">~$23.7B</text>
+<text x="725" y="324" font-size="14" fill="var(--muted)" text-anchor="middle" direction="ltr" unicode-bidi="embed">Q3'27E</text>
+</svg>
+    <figcaption>הכנסות לפי רבעון (שנת הכספים מסתיימת בסוף מאי). Q3'27E היא אמצע התחזית, שחושב מתוך שיעור הצמיחה הצפוי (‎$23.4B–$24.1B). מקור: טבלאות החברה.</figcaption>
+  </figure>
+
+  <div class="cols">
+    <div class="col">
+      <span class="idx">1</span>
+      <h3>ענן תשתית: ‏$10.0B (+146%)</h3>
+      <p>45% מההכנסות, לעומת 25% לפני שנה. 77 פרויקטים נמסרו ב-7 מדינות. בחצי שנה נמסר יותר כוח מחשוב מבכל שנת 2026. גם הענן "הרגיל" (מחשוב ואחסון בלי GPU) צמח ב-63%, וניצולת צי ה-GPU עומדת על 98%.</p>
+    </div>
+    <div class="col">
+      <span class="idx">2</span>
+      <h3>מסדי נתונים: ‏+24%</h3>
+      <p>מסד הנתונים של אורקל שרץ בתוך העננים של המתחרות (Azure, ‏AWS ו-Google) צמח ב-208%. זה מנוע שקט: לקוחות ותיקים עוברים לענן בלי לעזוב את אורקל, ומשלמים יותר.</p>
+    </div>
+    <div class="col">
+      <span class="idx">3</span>
+      <h3>אפליקציות ענן: ‏$4.3B (+10%)</h3>
+      <p>צמיחה יציבה. Fusion ואפליקציות התעשייה צומחות מהר יותר. לקוח שעובר מתוכנה מקומית לענן משלם פי 3–4. השימוש ב-AI בתוך Fusion עבר טריליון טוקנים ברבעון (+41%). מנגד, התוכנה המסורתית ירדה ב-4%.</p>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 5 -->
+<section>
+  <div class="sec-label">5 · מאיפה יגיע הכסף</div>
+  <h2>"ממומנים במלואם עד 2030": כך אורקל מתכננת לחסוך כ-$110 מיליארד בהשקעות מראש</h2>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>מקור</th><th>סכום</th><th>מה זה אומר</th></tr></thead>
+      <tbody>
+        <tr class="hl"><td>מקדמות מלקוחות</td><td class="n">~$40B</td><td>לקוחות משלמים מראש על כוח מחשוב עתידי. ברבעון הראשון נגבו $11.4B, וברבעון השני כמעט כלום. לכן התזרים "קופצני"</td></tr>
+        <tr class="hl"><td>חומרה שהלקוח מביא (BYOH)</td><td class="n">~$45B</td><td>הלקוח קונה בעצמו את השבבים, ואורקל מתקינה ומפעילה. פחות השקעה, אבל גם כ-30% פחות הכנסות לכל פרויקט</td></tr>
+        <tr class="hl"><td>מימון מספקים</td><td class="n">~$25B</td><td>ספקי החומרה נותנים אשראי. אחד ההסכמים: ‏$15.7B, בריבית קבועה של 5.5% ל-5 שנים</td></tr>
+        <tr><td>גיוס הון (הושלם)</td><td class="n">$20B</td><td>‏$10B במניות (86.2 מיליון מניות ב-$116) ו-$10B באג"ח. לפני כן: 141 מיליון מניות בהנפקה שוטפת</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="takeaway">
+    <div class="t">למה זה משנה למשקיע</div>
+    <p>עד לפני הדוח, החשש הגדול סביב אורקל היה שהיא תצטרך לגייס עוד ועוד הון, ולדלל את בעלי המניות. ההנהלה הבטיחה עכשיו שלא: מספר המניות "לא ישתנה מהותית". היעדים: תזרים חופשי חיובי במחצית השנייה של שנת הכספים 2028, יותר מ-$30B תזרים חופשי ב-2029, ויחס חוב נטו ל-EBITDA של פחות מ-3.5. החלק הפחות נוח: גם המקדמות וגם מימון הספקים הם בעצם התחייבויות, והחברה כבר נושאת חוב של כ-$135B.</p>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 6 -->
+<section>
+  <div class="sec-label">6 · התחזית</div>
+  <h2>יותר מ-$90 מיליארד השנה, ו-$225 מיליארד ב-2030</h2>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>מדד</th><th>Q3 FY27</th><th>שנת כספים 2027</th><th>השוואה</th></tr></thead>
+      <tbody>
+        <tr class="hl"><td>הכנסות</td><td class="n">+36%–40% · ~$23.4–24.1B</td><td class="n">מעל $90B</td><td>ללא שינוי, עם דגש על ה"מעל"</td></tr>
+        <tr><td>הכנסות ענן</td><td class="n">+75%–81%</td><td>—</td><td>—</td></tr>
+        <tr class="hl"><td>רווח מתואם למניה</td><td class="n">$2.03–$2.11</td><td class="n">מעל $8.10</td><td>שודרג מ-$8.10</td></tr>
+        <tr><td>השקעות הוניות</td><td>נמוכות יותר</td><td class="n">$90–95B</td><td>יציאת מזומנים נטו: כ-$70B</td></tr>
+        <tr><td>תזרים חופשי</td><td colspan="2">כ-מינוס $5B במחצית השנייה של השנה</td><td>אחרי מינוס $29.8B במחצית הראשונה</td></tr>
+        <tr><td>רווחיות תפעולית</td><td colspan="2">"מעט נמוכה יותר" ברבעון השלישי והרביעי</td><td>בגלל ההרצה של Shackelford</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="body">ליעד ל-2030, הכנסות של $225B ומעלה, נדרשת צמיחה שנתית ממוצעת של יותר מ-35%. מבנה הצבר: 15% ממנו צפויים להפוך להכנסה בתוך שנה (כ-$96B, חישוב שלי), ועוד 39% בשנתיים שאחריה.</p>
+  <ul class="tl">
+    <li><div class="when">ינואר 2027</div><div class="what">Shackelford (טקסס) מתחיל לספק קיבולת של שבבי Vera Rubin החדשים של NVIDIA</div></li>
+    <li><div class="when">11 במרץ 2027</div><div class="what">דוח הרבעון השלישי: האם הצבר חזר לעלות, והאם הרווחיות התפעולית נשמרה</div></li>
+    <li><div class="when">קיץ 2027</div><div class="what">Saline (מישיגן) מתחיל לספק. בוויסקונסין ובניו מקסיקו עדיין ממתינים לאישורים</div></li>
+    <li><div class="when">2028–2030</div><div class="what">תזרים חיובי במחצית השנייה של 2028, יותר מ-$30B ב-2029, והכנסות של $225B ומעלה ב-2030</div></li>
+  </ul>
+</section>
+
+<div class="rule"></div>
+
+<!-- 7 -->
+<section>
+  <div class="sec-label">7 · מה ההנהלה אמרה בשיחה</div>
+  <h2>ארבעה מסרים: ביצוע, ביקוש בשיא, יכולת להעביר קיבולת בין לקוחות, ומימון סגור</h2>
+  <div class="cols" style="grid-template-columns:1fr 1fr">
+    <div class="col">
+      <h3>"הביצוע היה עדיפות מספר 1"</h3>
+      <p>מגוירק: Abilene בטקסס נמסר במלואו, עם 455 אלף שבבי GB200 ו-832 מגה-וואט. מרגע שיש חשמל במרכז הנתונים ועד שיש הכנסה עוברים בממוצע פחות מ-35 ימים. 70% מהקיבולת ברבעון הגיעו מאתרים בינוניים (100–500 מגה-וואט), לא מאתרי הענק.</p>
+    </div>
+    <div class="col">
+      <h3>"הביקוש הגבוה אי פעם"</h3>
+      <p>מגוירק: "סביבת הביקוש הגבוהה ביותר שראינו, ממגוון רחב יותר של לקוחות". ברבעון נחתמו חוזים חדשים של $42B, עם יותר מ-3,600 לקוחות. בין החדשים: Safe Superintelligence ומעבדות AI נוספות. ל-Meta סופקו יותר מ-100 אלף GPU.</p>
+    </div>
+    <div class="col">
+      <h3>"מכרנו מחדש בפרמיה של 12%"</h3>
+      <p>מיקרוסופט החליטה לא לחדש את אשכול ה-GPU שלה. אורקל מכרה אותו ללקוח אחר במחיר גבוה ב-12%, והעבירה אותו בתוך 6.5 שעות. המסר: גם אם לקוח עוזב (רמז ל-OpenAI), הקיבולת לא הולכת לאיבוד.</p>
+    </div>
+    <div class="col">
+      <h3>"הצבר ירד בגלל רגולציה"</h3>
+      <p>סמנכ"לית הכספים הילארי מקסון: חוזים הוסרו מהצבר בעקבות כלל חדש של משרד המסחר האמריקאי, שמגביל גישה מרחוק לשבבים מתקדמים (כלומר ללקוחות שקשורים לסין). רוב הסכום נחתם מחדש בתוך הרבעון, והשאר בתחילת דצמבר.</p>
+    </div>
+  </div>
+  <div class="takeaway">
+    <div class="t">הדבר שלא נאמר במפורש</div>
+    <p>על OpenAI, הלקוחה הגדולה, ההנהלה לא נתנה אף מספר חדש: "אנחנו עוקבים מקרוב אחרי התוצאות הכספיות שלהם" ו"אין משהו חדש לומר". בנוסף, מחצית מהמימון החלופי מגיעה מ"חומרה שהלקוח מביא". לפי מה שאורקל עצמה הציגה, מודל כזה מכניס כ-30% פחות הכנסות. ההנהלה אמרה שזה כבר מגולם בתחזית, אבל לא פירטה. ועל ניו מקסיקו מגוירק הודה: "היה מסובך יותר".</p>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 8 -->
+<section>
+  <div class="sec-label">8 · מה ניתן ללמוד משיחת המשקיעים</div>
+  <h2>האנליסטים שאלו על כל נקודת תורפה: ההשקעות, OpenAI, האתרים התקועים והצבר שירד</h2>
+  <p class="body">שבעה אנליסטים (Guggenheim, ‏Wells Fargo, ‏Deutsche Bank, ‏Evercore, ‏BofA, ‏Bernstein ו-Barclays). שניים שאלו על הצבר, אחד על OpenAI, אחד על אתרים מעוכבים, אחד על המימון ואחד על הסיבה שענקיות הענן שוכרות מאורקל.</p>
+
+  <div class="cols">
+    <div class="col">
+      <span class="idx">1</span>
+      <h3>על מה חזרו שוב ושוב</h3>
+      <p>הצבר: Evercore שאל אם החוזים בוטלו, ו-BofA (טל ליאני) שאל למה הצבר ירד ב-$26B. התשובה: הכנסות של $22B "יצאו" מהצבר, חוזים הוסרו בגלל הרגולציה, ונוספו $42B חדשים.</p>
+    </div>
+    <div class="col">
+      <span class="idx">2</span>
+      <h3>המספר שהכי הפתיע</h3>
+      <p>הכנסות ענן התשתית: ‏$10.0B, צמיחה של 146%. ‏Guggenheim: "הרבה מעל אפילו ההערכות האופטימיות ביותר". המקור: מסירה מוקדמת של כוח מחשוב בכל האתרים.</p>
+    </div>
+    <div class="col">
+      <span class="idx">3</span>
+      <h3>איפה ההנהלה הייתה הכי ישירה</h3>
+      <p>Barclays שאל למה גוגל ו-Meta, שבונות בעצמן, שוכרות מאורקל. מגוירק: לבנות לשיא הביקוש יקר מדי. גם ענקיות צריכות "חיץ", והביצוע שלהן לא מושלם. "אם ל-OCI יש את הקיבולת הנכונה בזמן הנכון ובמחיר הנכון, הן יעבדו איתנו".</p>
+    </div>
+    <div class="col">
+      <span class="idx">4</span>
+      <h3>איפה ההנהלה עקפה</h3>
+      <p>Wells Fargo שאל על OpenAI. התשובה כללה שבחים למודלים החדשים, אבל אף נתון על היקף החוזה, על לוח הזמנים או על יכולת התשלום. Bernstein שאל על השפעת "חומרה שהלקוח מביא" על ההכנסות, ונענה ש"אין שום דבר חדש".</p>
+    </div>
+    <div class="col">
+      <span class="idx">5</span>
+      <h3>המשפט שכדאי לזכור</h3>
+      <p>"הייתי רוצה יכולת אינסופית להאיץ פרויקטים" (מגוירק). כלומר, ההשקעות נקבעות לפי קצב הבנייה, לא לפי הביקוש. הירידה בהשקעות במחצית השנייה היא עניין של תזמון, לא סימן להאטה.</p>
+    </div>
+    <div class="col">
+      <span class="idx">6</span>
+      <h3>הסיגנל השקט</h3>
+      <p>מקסון: בחוזים הגדולים "אין קנסות על איחור במסירה". זה מגן על אורקל אם ניו מקסיקו או ויסקונסין יתעכבו, אבל גם מראה כמה התחזיות תלויות בהיתרים ובחשמל.</p>
+    </div>
+  </div>
+
+  <div class="takeaway">
+    <div class="t">הלקח למשקיע</div>
+    <p>הביצוע ברבעון היה מרשים, והתשובות על המימון היו מפורטות יותר מאי פעם. אבל שני הסיכונים הגדולים נשארו פתוחים: התלות ב-OpenAI, ומאזן עם כ-$135B חוב. מה שישנה את התמונה: הצבר חוזר לעלות ברבעון הבא, והתזרים במחצית השנייה באמת מתקרב למינוס $5B ולא יותר.</p>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 9 -->
+<section>
+  <div class="sec-label">9 · איך השוק הגיב</div>
+  <h2>זינוק של כ-10% ביום שבו השוק ירד. אבל המניה עדיין יותר מ-55% מתחת לשיא</h2>
+  <p class="body">ב-14.12, יום הדוח, המניה נסגרה ב-$98.60. במסחר המאוחר היא עלתה רק בכ-1.3% (Motley Fool). למחרת, 15.12, היא זינקה ב-9.9% ונסגרה ב-$108.32, במחזור של כ-97 מיליון מניות, כמעט פי 3 מהממוצע. זאת ביום שבו S&amp;P 500 ירד ב-1.3% (Yahoo Finance, ‏MarketBeat).</p>
+  <p class="body">האנליסטים היו חיוביים, אבל זהירים. TD Cowen: "העננים מתחילים להתפזר". William Blair ממליץ לקנות, אבל ציין שזו הירידה הרבעונית הראשונה בצבר מזה שמונה רבעונים, ושהמניה תישאר בצל החששות סביב OpenAI. Evercore ממליץ לקנות, אבל הוריד את מחיר היעד מ-$245 ל-$200: "החששות לגבי המאזן לא ייעלמו מהר". BMO הוריד את היעד מ-$195 ל-$135 (CNBC דרך Whistlebuzz, ‏MarketBeat).</p>
+  <div class="takeaway">
+    <div class="t">איך לקרוא את זה</div>
+    <p>טווח המחירים בשנה האחרונה: $92.27–$250.25. מתחילת 2026 המניה ירדה בכ-43%. במחיר של כ-$108, שווי השוק כ-$330B (MarketBeat), והמכפיל כ-13 פעמים הרווח הצפוי לשנה (חישוב: $108 ÷ $8.10). זה מכפיל של חברת תוכנה ותיקה ואיטית, לא של חברה שצומחת ב-38%. השוק עדיין מתמחר סיכון משמעותי של חוב, תזרים ו-OpenAI. העלייה ביום שאחרי הדוח מראה שהחשש מגיוסי הון נוספים התמתן.</p>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 10 -->
+<section>
+  <div class="sec-label">10 · סיכונים שכדאי להכיר</div>
+  <h2>הסיכון המרכזי: הכול נשען על לקוח אחד גדול ועל מאזן ממונף</h2>
+  <div class="risks">
+    <div class="risk"><span class="badge b-h">גבוה</span><h3>התלות ב-OpenAI</h3><p>לפי ה-Motley Fool, כמחצית מהצבר. אם OpenAI תאט, תחפש ספקים אחרים או תתקשה לשלם, חלק גדול מהתחזית ל-2030 בסכנה.</p></div>
+    <div class="risk"><span class="badge b-h">גבוה</span><h3>חוב ותזרים שלילי</h3><p>חוב של כ-$135B, תזרים חופשי שלילי עד 2028, והוצאות ריבית שעלו ב-45%. כל עיכוב בתוכנית מגדיל את הלחץ, ויש גם התחייבויות למימון ספקים.</p></div>
+    <div class="risk"><span class="badge b-m">בינוני</span><h3>היתרים וחשמל</h3><p>ניו מקסיקו "מסובכת", וויסקונסין ממתינה לאישור. אין קנסות על איחור, אבל עיכוב דוחה הכנסות.</p></div>
+    <div class="risk"><span class="badge b-m">בינוני</span><h3>רגולציה</h3><p>כלל אחד של משרד המסחר מחק עשרות מיליארדים מהצבר. מגבלות יצוא נוספות עלולות לפגוע בלקוחות בינלאומיים.</p></div>
+    <div class="risk"><span class="badge b-m">בינוני</span><h3>רווחיות שנשחקת</h3><p>ענן ה-GPU פחות רווחי מתוכנה, ו"חומרה שהלקוח מביא" מורידה הכנסות. ההנהלה כבר צופה רווחיות תפעולית נמוכה יותר בשני הרבעונים הבאים.</p></div>
+    <div class="risk"><span class="badge b-l">נמוך</span><h3>הביקוש לכוח מחשוב</h3><p>כרגע הביקוש עולה על ההיצע, הניצולת 98%, ואשכול שהוחזר נמכר מחדש בפרמיה. כאן הסיכון נמוך, לפחות בטווח הקרוב.</p></div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 11 -->
+<section>
+  <div class="sec-label">11 · סיכונים מול הזדמנויות</div>
+  <h2>על כל סיכון יש הזדמנות מולו — ההכרעה תלויה באופק ההשקעה שלך</h2>
+  <div class="tbl">
+    <table class="vs">
+      <thead><tr><th style="width:22%">הנושא</th><th style="width:39%">ההזדמנות (התזה החיובית)</th><th style="width:39%">הסיכון (התזה השלילית)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>ענן תשתית</strong></td><td>צמיחה של 146% שמאיצה ברבעון רביעי ברציפות, ניצולת 98%, ולקוחות חדשים כמו גוגל ו-Meta.</td><td>רווחיות נמוכה מתוכנה, ותחרות מענקיות הענן ומהניאו-עננים.</td></tr>
+        <tr><td><strong>צבר הזמנות</strong></td><td>$638B, פי 7 מההכנסות השנתיות. ‏$42B חוזים חדשים ברבעון.</td><td>ירידה ראשונה מזה שמונה רבעונים, ומחציתו תלויה ב-OpenAI.</td></tr>
+        <tr><td><strong>מימון</strong></td><td>"ממומנים במלואם" עד 2030, ו-$110B שלא יוצאו מראש בזכות מקדמות, חומרת לקוחות ומימון ספקים.</td><td>חוב של כ-$135B, ותזרים שלילי עד המחצית השנייה של 2028.</td></tr>
+        <tr><td><strong>ביצוע</strong></td><td>מסירה 6 שבועות לפני הזמן, ופחות מ-35 ימים מחשמל להכנסה.</td><td>אתרים גדולים תקועים בהיתרים (ניו מקסיקו, ויסקונסין).</td></tr>
+        <tr><td><strong>מסדי נתונים ואפליקציות</strong></td><td>מסד נתונים בעננים של המתחרות (+208%), ומעבר של לקוחות ותיקים לענן (פי 3–4 הכנסה).</td><td>התוכנה המסורתית יורדת, והאפליקציות צומחות רק ב-10%.</td></tr>
+        <tr><td><strong>דילול</strong></td><td>ההנהלה מבטיחה שמספר המניות לא ישתנה מהותית מעכשיו.</td><td>כ-227 מיליון מניות חדשות הונפקו מתחילת שנת הכספים.</td></tr>
+        <tr><td><strong>התמחור</strong></td><td>כ-13 פעמים הרווח הצפוי, ויותר מ-55% מתחת לשיא.</td><td>מכפיל נמוך כי השוק לא בטוח שהרווחים יהפכו לתזרים.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="takeaway">
+    <div class="t">איך להשתמש בטבלה</div>
+    <p>משקיע לטווח קצר צריך לדעת שהמניה זזה בעיקר על חדשות מ-OpenAI, משוק האשראי ומהרגולציה, יותר מאשר על התוצאות עצמן. עלייה של 10% ביום שבו השוק ירד היא סימן לכמה הסנטימנט היה שלילי. משקיע לטווח ארוך צריך לעקוב אחרי שלושה מדדים: הצבר (האם חוזר לעלות), התזרים החופשי (האם מתקרב לאפס כמתוכנן), וקצב ההיתרים באתרים הגדולים. אם התוכנית תעמוד בזמנים, המכפיל הנוכחי נמוך. אם יהיו עיכובים או בעיה אצל OpenAI, החוב יכביד מאוד.</p>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- 12 -->
+<section>
+  <div class="sec-label">12 · מילון מונחים</div>
+  <h2>עשרה מונחים שחוזרים בדוח, במשפט אחד כל אחד</h2>
+  <dl>
+    <dt>OCI</dt><dd>Oracle Cloud Infrastructure: ענן התשתית של אורקל, שמשכיר כוח מחשוב, אחסון ו-GPU.</dd>
+    <dt>RPO (צבר הזמנות)</dt><dd>הכנסות חוזיות עתידיות שנחתמו ועוד לא הוכרו.</dd>
+    <dt>IaaS / SaaS</dt><dd>תשתית כשירות (שרתים בענן) / תוכנה כשירות (אפליקציות במנוי).</dd>
+    <dt>תזרים חופשי (FCF)</dt><dd>המזומן מהפעילות פחות ההשקעות בציוד ובמרכזי נתונים.</dd>
+    <dt>CapEx</dt><dd>השקעות הוניות: בנייה וציוד של מרכזי נתונים.</dd>
+    <dt>BYOH</dt><dd>Bring Your Own Hardware: הלקוח קונה את השבבים, ואורקל מפעילה אותם.</dd>
+    <dt>מימון ספקים</dt><dd>אשראי מספקי החומרה, שמאפשר לשלם על הציוד לאורך זמן.</dd>
+    <dt>Multicloud Database</dt><dd>מסד הנתונים של אורקל שרץ בתוך העננים של מיקרוסופט, אמזון וגוגל.</dd>
+    <dt>GB200 / Vera Rubin</dt><dd>מערכות שבבי ה-AI של NVIDIA, הדור הנוכחי והבא.</dd>
+    <dt>חוב נטו ל-EBITDA</dt><dd>כמה שנים של רווח תפעולי (לפני פחת) נדרשות כדי להחזיר את החוב נטו.</dd>
+  </dl>
+</section>
+
+<footer>
+  <p><strong>מקורות:</strong> Oracle: הודעה לעיתונות וטבלאות כספיות לרבעון השני, שנת כספים 2027 (14.12.2026). תמלול שיחת המשקיעים (StockOracle / FactSet). נתוני מסחר, צפי ואנליסטים: Yahoo Finance, ‏Motley Fool, ‏MarketBeat ו-Whistlebuzz (CNBC) ‏(14–15.12.2026). החוב נטו, המכפיל, תחזית ההכנסות ל-Q3 בדולרים והחלק מהצבר שיוכר בתוך שנה הם חישובים של הכותב.</p>
+  <p>מסמך זה הוא סיכום חינוכי של מידע פומבי, ואינו ייעוץ השקעות, המלצה או הצעה לרכישת ניירות ערך. הנתונים נכונים למועד הפרסום ועשויים להשתנות. כל החלטת השקעה היא באחריות הקורא בלבד.</p>
+</footer>
+
+</main>
+
+</body>
+</html>
