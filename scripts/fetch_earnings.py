@@ -29,6 +29,7 @@ import urllib.request
 from datetime import datetime, timezone, timedelta
 from iltime import il_off   # שעון ישראל אמיתי (zoneinfo), ראו iltime.py
 from fetch_reports import logo_is_light   # לוגו לבן על שקוף → ריבוע כהה (כמו NKE בניתוח דוחות)
+from yahoo_fix import fill_last  # 16.12.2026: הנר היומי הריק של Yahoo בשעות המסחר הלילי
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_JSON = os.path.join(ROOT, "data", "earnings.json")
@@ -283,7 +284,7 @@ def yahoo_bars(sym):
            + urllib.parse.quote(sym) + "?interval=1d&range=1mo")
     req = urllib.request.Request(url, headers={"User-Agent": "nidam-markets-bot"})
     with urllib.request.urlopen(req, timeout=15) as r:
-        res = json.loads(r.read().decode("utf-8"))["chart"]["result"][0]
+        res = fill_last(json.loads(r.read().decode("utf-8"))["chart"]["result"][0])
     m = res.get("meta") or {}
     off = m.get("gmtoffset") or 0
     ts = res.get("timestamp") or []

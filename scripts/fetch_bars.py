@@ -29,6 +29,7 @@ from datetime import datetime, timezone, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from iltime import NY  # noqa: E402
+from yahoo_fix import fill_last  # 16.12.2026: הנר היומי הריק של Yahoo בשעות המסחר הלילי
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -130,7 +131,7 @@ def yahoo_bars(sym, rng, fetch=None):
             d = json.loads(r.read().decode("utf-8"))
     else:
         d = fetch(url)
-    res = d["chart"]["result"][0]
+    res = fill_last(d["chart"]["result"][0])
     m = res.get("meta") or {}
     off = m.get("gmtoffset") or 0
     ts = res.get("timestamp") or []
