@@ -1,30 +1,86 @@
 {
-  "today": "2026-12-17",
-  "todayCount": 8,
+  "today": "2026-12-18",
+  "todayCount": 2,
   "todayBig": [
     {
-      "ticker": "MU",
-      "name": "Micron Technology, Inc.",
-      "capB": 1101.4
+      "ticker": "CCL",
+      "name": "Carnival Corporation Ltd.",
+      "capB": 39.5
     },
     {
-      "ticker": "ACN",
-      "name": "Accenture Plc Class A",
-      "capB": 126.3
-    },
-    {
-      "ticker": "CTAS",
-      "name": "Cintas Corporation",
-      "capB": 89.5
-    },
-    {
-      "ticker": "NKE",
-      "name": "NIKE, Inc. Class B",
-      "capB": 50.5
+      "ticker": "DRI",
+      "name": "Darden Restaurants, Inc.",
+      "capB": 26.2
     }
   ],
   "reactions": {
     "days": [
+      {
+        "date": "2026-12-17",
+        "label": "17.12",
+        "items": [
+          {
+            "ticker": "MU",
+            "name": "Micron Technology, Inc.",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/MU.png"
+          },
+          {
+            "ticker": "ACN",
+            "name": "Accenture Plc Class A",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/ACN.png",
+            "chg": -3.13,
+            "price": 213.98,
+            "reactDate": "2026-12-17",
+            "baseDate": "2026-12-16"
+          },
+          {
+            "ticker": "CTAS",
+            "name": "Cintas Corporation",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/CTAS.png",
+            "logoBg": "dark",
+            "chg": 3.58,
+            "price": 225.39,
+            "reactDate": "2026-12-17",
+            "baseDate": "2026-12-16"
+          },
+          {
+            "ticker": "NKE",
+            "name": "NIKE, Inc. Class B",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/NKE.png",
+            "logoBg": "dark"
+          },
+          {
+            "ticker": "GIS",
+            "name": "General Mills, Inc.",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/GIS.png",
+            "chg": 1.68,
+            "price": 30.8,
+            "reactDate": "2026-12-17",
+            "baseDate": "2026-12-16"
+          },
+          {
+            "ticker": "FDS",
+            "name": "FactSet Research Systems Inc.",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/FDS.png",
+            "chg": -2.38,
+            "price": 295.31,
+            "reactDate": "2026-12-17",
+            "baseDate": "2026-12-16"
+          }
+        ]
+      },
       {
         "date": "2026-12-16",
         "label": "16.12",
@@ -116,115 +172,25 @@
             "baseDate": "2026-12-15"
           }
         ]
-      },
-      {
-        "date": "2026-12-14",
-        "label": "14.12",
-        "items": [
-          {
-            "ticker": "ORCL",
-            "name": "Oracle Corporation",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/ORCL.png",
-            "chg": 9.86,
-            "price": 108.32,
-            "reactDate": "2026-12-15",
-            "baseDate": "2026-12-14"
-          },
-          {
-            "ticker": "ABVX",
-            "name": "Abivax SA Sponsored ADR",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/ABVX.png",
-            "chg": 8.47,
-            "price": 77.31,
-            "reactDate": "2026-12-15",
-            "baseDate": "2026-12-14"
-          },
-          {
-            "ticker": "KMTS",
-            "name": "Kestra Medical Technologies Ltd.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/KMTS.png",
-            "chg": -14.23,
-            "price": 24.54,
-            "reactDate": "2026-12-15",
-            "baseDate": "2026-12-14"
-          }
-        ]
       }
     ]
   },
   "reporting": [
     {
-      "ticker": "MU",
-      "name": "Micron Technology, Inc.",
-      "when": "after",
-      "logo": "data/earnings/logos/MU.png"
-    },
-    {
-      "ticker": "ACN",
-      "name": "Accenture Plc Class A",
+      "ticker": "CCL",
+      "name": "Carnival Corporation Ltd.",
       "when": "before",
-      "logo": "data/earnings/logos/ACN.png"
+      "logo": "data/earnings/logos/CCL.png"
     },
     {
-      "ticker": "CTAS",
-      "name": "Cintas Corporation",
+      "ticker": "DRI",
+      "name": "Darden Restaurants, Inc.",
       "when": "before",
-      "logo": "data/earnings/logos/CTAS.png",
-      "logoBg": "dark"
-    },
-    {
-      "ticker": "NKE",
-      "name": "NIKE, Inc. Class B",
-      "when": "after",
-      "logo": "data/earnings/logos/NKE.png",
-      "logoBg": "dark"
-    },
-    {
-      "ticker": "GIS",
-      "name": "General Mills, Inc.",
-      "when": "before",
-      "logo": "data/earnings/logos/GIS.png"
-    },
-    {
-      "ticker": "FDS",
-      "name": "FactSet Research Systems Inc.",
-      "when": "before",
-      "logo": "data/earnings/logos/FDS.png"
-    },
-    {
-      "ticker": "KMX",
-      "name": "CarMax, Inc.",
-      "when": "before",
-      "logo": "data/earnings/logos/KMX.png",
-      "logoBg": "dark"
-    },
-    {
-      "ticker": "BB",
-      "name": "BlackBerry Limited",
-      "when": "after",
-      "logo": "data/earnings/logos/BB.png",
-      "logoBg": "dark"
+      "logo": "data/earnings/logos/DRI.png"
     }
   ],
   "more": 0,
-  "upcoming": [
-    {
-      "date": "2026-12-18",
-      "label": "18/12",
-      "dow": "ו׳",
-      "count": 2,
-      "tickers": [
-        "CCL",
-        "DRI"
-      ]
-    }
-  ],
+  "upcoming": [],
   "week": [
     {
       "date": "2026-12-14",
@@ -395,21 +361,13 @@
     }
   ],
   "window": {
-    "MU": "2026-12-17",
-    "ACN": "2026-12-17",
-    "CTAS": "2026-12-17",
-    "NKE": "2026-12-17",
-    "GIS": "2026-12-17",
-    "FDS": "2026-12-17",
-    "KMX": "2026-12-17",
-    "BB": "2026-12-17",
     "CCL": "2026-12-18",
     "DRI": "2026-12-18",
     "PAYX": "2026-12-22",
     "KBH": "2026-12-22"
   },
   "_meta": {
-    "updatedAt": "17/12/2026 23:46",
+    "updatedAt": "18/12/2026 00:01",
     "source": "tradingview"
   }
 }
