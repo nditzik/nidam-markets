@@ -118,11 +118,11 @@
       var nq = ngt && it.night && it.night.price != null && nowS - it.night.at < 2700 ? it.night : null;
       if (nq) it = { key: it.key, label: it.label, price: nq.price, chg: nq.chg, night: 1 };
       else if (it.nightY) it = { key: it.key, label: it.label, price: it.price, chg: it.chg, night: 1 };
-      else if (it.night) it = { key: it.key, label: it.label, price: it.price, chg: it.chg };
+      else if (it.night) it = { key: it.key, label: it.label, price: it.price, chg: it.chg, pmNone: it.pmNone };
       var c = it.chg, cls = c > 0 ? "up" : (c < 0 ? "down" : "");
       return '<div class="bd-q"><span class="l">' + esc(it.label) + (it.key === "vix" ? " " + vlDot(data && data.vixLight) : "") + (it.night ? ' <i class="bd-nt" title="מחיר מהמסחר הלילי של נאסד&quot;ק, מתעדכן כל רבע שעה — מחזורים דלים, פחות מייצג">לילי</i>' : "") + "</span>" +
         '<span class="v"><span class="num p" dir="ltr">' + (Math.abs(it.price) >= 1000 ? Number(it.price).toLocaleString("en-US", { maximumFractionDigits: 2 }) : fmtQuote(it.price)) + "</span>" +
-        (c == null ? "" : '<span class="num c ' + cls + '" dir="ltr">' + (c > 0 ? "+" : c < 0 ? "−" : "") + Math.abs(Number(c)).toFixed(2) + "%</span>") + "</span></div>";
+        (it.pmNone ? '<span class="num c mute" title="אין עדיין עסקאות בפרה-מרקט">—</span>' : c == null ? "" : '<span class="num c ' + cls + '" dir="ltr">' + (c > 0 ? "+" : c < 0 ? "−" : "") + Math.abs(Number(c)).toFixed(2) + "%</span>") + "</span></div>";
     }).join("");
   }
   var TICKD = null;
@@ -178,8 +178,11 @@
     yqLive(Object.keys(YQK)).then(function (q) {
       Object.keys(YQK).forEach(function (s) {
         var k = YQK[s], it = byKey[k], v = FUT[k] ? futPick(q[s]) : yqPick(q[s], ses, night && !Y_BACKUP[k]);
+        // np243: "אין עדיין עסקאות בפרה-מרקט" רק לתעודות (SPY/QQQ/IWM); מדדים, אג"ח, דולר וברנט — כמו קודם
+        if (v && v[3] && !{ spy: 1, qqq: 1, iwm: 1 }[k]) { var qq = q[s]; v = qq.extChg != null ? [qq.ext, qq.extChg] : [qq.price, qq.chg]; }
         if (!it || !v || (Y_BACKUP[k] && sOk[k])) return;
         it.nightY = !!v[2];
+        it.pmNone = !!v[3];
         if (!Y_BACKUP[k]) yOk[k] = 1;
         it.price = v[0]; if (v[1] != null) it.chg = Math.round(v[1] * 100) / 100;
       });
@@ -224,7 +227,11 @@
   function yqPick(q, ses, night) {
     if (!q || q.price == null) return null;
     if (night) return (q.extChg != null && q.et && Date.now() / 1000 - q.et < 1800) ? [q.ext, q.extChg, 1] : [q.price, q.chg];
-    if ((ses === "pre" || ses === "post") && q.extChg != null) return [q.ext, q.extChg];
+    // np243 (18.12.2026, איציק: "הסקטורים תחת פרה-מרקט והנתונים לא נכונים"): בפרה-מרקט רק נר של הבוקר
+    // (מעל 10 שעות אחרי הסגירה; האפטר-מרקט של אתמול נגמר 4 שעות אחריה). בלי עסקה עדיין — [מחיר, null, 0, 1]
+    // = "אין עדיין עסקאות בפרה-מרקט" (קודם הוצג השינוי של אתמול עם התווית "פרה-מרקט").
+    if (ses === "pre") return (q.extChg != null && q.et && q.t && q.et - q.t > 36000) ? [q.ext, q.extChg] : [q.price, null, 0, 1];
+    if (ses === "post" && q.extChg != null) return [q.ext, q.extChg];
     return [q.price, q.chg];
   }
 
@@ -234,14 +241,18 @@
     ["XLC", "תקשורת"], ["XLI", "תעשייה"], ["XLP", "צריכה בסיסית"], ["XLE", "אנרגיה"],
     ["XLB", "חומרים"], ["XLU", "תשתיות"], ["XLRE", "נדל\"ן"]
   ];
-  var HEAT = {};
+  var HEAT = {}, HEATN = {};   // np243: HEATN = תעודות בלי עסקה בפרה-מרקט עדיין
   function refreshHeat() {
     if (!document.getElementById("np-heat")) return;
     var ses = jsSession();
     // np193: קודם Yahoo דרך ה-Worker; הסורק של TradingView רק כשה-Worker לא עונה
     var etfs = SECTOR_ETFS.map(function (s) { return s[0]; }).concat(["SPY"]);
     yqLive(etfs).then(function (q) {
-      etfs.forEach(function (s) { var v = yqPick(q[s], ses); if (v && v[1] != null) HEAT[s] = Math.round(v[1] * 100) / 100; });
+      etfs.forEach(function (s) {
+        var v = yqPick(q[s], ses);
+        if (v && v[3]) { delete HEAT[s]; HEATN[s] = 1; }
+        else if (v && v[1] != null) { HEAT[s] = Math.round(v[1] * 100) / 100; delete HEATN[s]; }
+      });
       renderHeat();
       if (typeof renderRotationWheel === "function" && document.getElementById("rw-svg")) renderRotationWheel();
     }).catch(heatScan);
@@ -260,9 +271,9 @@
       .then(function (d) {
         (d.data || []).forEach(function (row) {
           var v = row.d, chg = v[2];
-          if (ses === "pre" && v[4] != null) chg = v[4];
+          if (ses === "pre") { if (v[4] == null) { delete HEAT[v[0]]; HEATN[v[0]] = 1; return; } chg = v[4]; }
           else if (ses === "post" && v[6] != null) chg = v[6];
-          if (chg != null) HEAT[v[0]] = Math.round(chg * 100) / 100;
+          if (chg != null) { HEAT[v[0]] = Math.round(chg * 100) / 100; delete HEATN[v[0]]; }
         });
         renderHeat();
         if (typeof renderRotationWheel === "function" && document.getElementById("rw-svg")) renderRotationWheel();
@@ -276,7 +287,8 @@
     var rows = SECTOR_ETFS
       .filter(function (s) { return HEAT[s[0]] != null; })
       .sort(function (a, b) { return HEAT[b[0]] - HEAT[a[0]]; });
-    if (!rows.length) { el.innerHTML = ""; return; }
+    var none = ses === "pre" ? SECTOR_ETFS.filter(function (s) { return HEATN[s[0]] && HEAT[s[0]] == null; }) : [];
+    if (!rows.length && !none.length) { el.innerHTML = ""; return; }
     var tiles = rows.map(function (s) {
       var c = HEAT[s[0]];
       var mag = Math.min(Math.abs(c) / 2, 1);   // רוויה מלאה בתנועה של 2%
@@ -286,6 +298,9 @@
         "onclick=\"__goTab('indices')\" title=\"" + s[0] + '">' +
         '<span class="ht-name">' + esc(s[1]) + "</span>" +
         '<b class="ht-chg num ' + (c >= 0 ? "up" : "down") + '" dir="ltr">' + (c > 0 ? "+" : "") + c.toFixed(2) + "%</b></button>";
+    }).join("") + none.map(function (s) {
+      return '<button class="ht-tile" style="background:var(--track)" onclick="__goTab(\'indices\')" title="' + s[0] + ' · אין עדיין עסקאות בפרה-מרקט">' +
+        '<span class="ht-name">' + esc(s[1]) + '</span><b class="ht-chg num mute">—</b></button>';
     }).join("");
     var lbl = ses === "regular" ? "עדכון חי" : ses === "pre" ? "פרה-מרקט" : ses === "post" ? "אפטר-מרקט" : "סגירה אחרונה";
     el.innerHTML = '<span class="np-k">מפת הסקטורים<br><span class="ht-ses">' + lbl + "</span></span>" +
@@ -1053,7 +1068,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np242";
+  var TA_VER = "np243";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
