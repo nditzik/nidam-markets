@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "updatedAt": "18/12/2026 08:46",
+  "updatedAt": "18/12/2026 09:01",
   "aheadDays": 14,
   "ver": 3,
   "source": "TradingView (מועדים) · Yahoo Finance (אנליסטים, אופציות, נרות)"
@@ -43,11 +43,6 @@
    "when": null
   },
   {
-   "sym": "MRK",
-   "date": "2027-02-02",
-   "when": "before"
-  },
-  {
    "sym": "GOOGL",
    "date": "2027-02-02",
    "when": null
@@ -58,12 +53,17 @@
    "when": null
   },
   {
+   "sym": "MRK",
+   "date": "2027-02-02",
+   "when": "before"
+  },
+  {
    "sym": "NVO",
    "date": "2027-02-03",
    "when": "before"
   },
   {
-   "sym": "BSX",
+   "sym": "META",
    "date": "2027-02-03",
    "when": null
   }
@@ -128,7 +128,11 @@
     "logo": "data/reports/logos/MU.png",
     "logoBg": null
    },
-   "newReport": null,
+   "newReport": {
+    "file": "data/reports/MU__2026-12-18.html",
+    "date": "2026-12-18",
+    "title": "MU דוח רבעון Q1 FY27"
+   },
    "consensus": {
     "eps": 42.24722,
     "epsLow": 39.3,
