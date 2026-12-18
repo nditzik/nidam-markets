@@ -1,20 +1,37 @@
 {
-  "today": "2026-12-18",
-  "todayCount": 2,
-  "todayBig": [
-    {
-      "ticker": "CCL",
-      "name": "Carnival Corporation Ltd.",
-      "capB": 42.0
-    },
-    {
-      "ticker": "DRI",
-      "name": "Darden Restaurants, Inc.",
-      "capB": 27.8
-    }
-  ],
+  "today": "2026-12-19",
+  "todayCount": 0,
+  "todayBig": [],
   "reactions": {
     "days": [
+      {
+        "date": "2026-12-18",
+        "label": "18.12",
+        "items": [
+          {
+            "ticker": "CCL",
+            "name": "Carnival Corporation Ltd.",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/CCL.png",
+            "chg": 6.51,
+            "price": 31.25,
+            "reactDate": "2026-12-18",
+            "baseDate": "2026-12-17"
+          },
+          {
+            "ticker": "DRI",
+            "name": "Darden Restaurants, Inc.",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/DRI.png",
+            "chg": 5.99,
+            "price": 245.37,
+            "reactDate": "2026-12-18",
+            "baseDate": "2026-12-17"
+          }
+        ]
+      },
       {
         "date": "2026-12-17",
         "label": "17.12",
@@ -140,248 +157,79 @@
             "baseDate": "2026-12-15"
           }
         ]
-      },
-      {
-        "date": "2026-12-15",
-        "label": "15.12",
-        "items": [
-          {
-            "ticker": "HEI",
-            "name": "HEICO Corporation",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/HEI.png",
-            "logoBg": "dark",
-            "chg": -5.86,
-            "price": 336.55,
-            "reactDate": "2026-12-16",
-            "baseDate": "2026-12-15"
-          },
-          {
-            "ticker": "NDSN",
-            "name": "Nordson Corporation",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/NDSN.png",
-            "chg": 2.04,
-            "price": 325.6,
-            "reactDate": "2026-12-16",
-            "baseDate": "2026-12-15"
-          },
-          {
-            "ticker": "WOR",
-            "name": "Worthington Enterprises, Inc.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/WOR.png",
-            "chg": 19.61,
-            "price": 64.95,
-            "reactDate": "2026-12-16",
-            "baseDate": "2026-12-15"
-          }
-        ]
       }
     ]
   },
-  "reporting": [
+  "reporting": [],
+  "more": 0,
+  "upcoming": [
     {
-      "ticker": "CCL",
-      "name": "Carnival Corporation Ltd.",
-      "when": "before",
-      "logo": "data/earnings/logos/CCL.png"
-    },
-    {
-      "ticker": "DRI",
-      "name": "Darden Restaurants, Inc.",
-      "when": "before",
-      "logo": "data/earnings/logos/DRI.png"
+      "date": "2026-12-22",
+      "label": "22/12",
+      "dow": "ג׳",
+      "count": 2,
+      "tickers": [
+        "PAYX",
+        "KBH"
+      ]
     }
   ],
-  "more": 0,
-  "upcoming": [],
   "week": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "dow": "שני",
-      "label": "14.12",
-      "total": 3,
-      "companies": [
-        {
-          "ticker": "ORCL",
-          "name": "Oracle Corporation",
-          "when": "after",
-          "logo": "data/earnings/logos/ORCL.png"
-        },
-        {
-          "ticker": "ABVX",
-          "name": "Abivax SA Sponsored ADR",
-          "when": "after",
-          "logo": "data/earnings/logos/ABVX.png"
-        },
-        {
-          "ticker": "KMTS",
-          "name": "Kestra Medical Technologies Ltd.",
-          "when": "after",
-          "logo": "data/earnings/logos/KMTS.png"
-        }
-      ]
+      "label": "21.12",
+      "total": 0,
+      "companies": []
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-22",
       "dow": "שלישי",
-      "label": "15.12",
-      "total": 3,
-      "companies": [
-        {
-          "ticker": "HEI",
-          "name": "HEICO Corporation",
-          "when": "after",
-          "logo": "data/earnings/logos/HEI.png",
-          "logoBg": "dark"
-        },
-        {
-          "ticker": "NDSN",
-          "name": "Nordson Corporation",
-          "when": "after",
-          "logo": "data/earnings/logos/NDSN.png"
-        },
-        {
-          "ticker": "WOR",
-          "name": "Worthington Enterprises, Inc.",
-          "when": "after",
-          "logo": "data/earnings/logos/WOR.png"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "dow": "רביעי",
-      "label": "16.12",
-      "total": 4,
-      "companies": [
-        {
-          "ticker": "JBL",
-          "name": "Jabil Inc.",
-          "when": "before",
-          "logo": "data/earnings/logos/JBL.png",
-          "logoBg": "dark"
-        },
-        {
-          "ticker": "LEN",
-          "name": "Lennar Corporation Class A",
-          "when": "after",
-          "logo": "data/earnings/logos/LEN.png"
-        },
-        {
-          "ticker": "TTC",
-          "name": "Toro Company",
-          "when": "before",
-          "logo": "data/earnings/logos/TTC.png"
-        },
-        {
-          "ticker": "ABM",
-          "name": "ABM Industries Incorporated",
-          "when": "before",
-          "logo": "data/earnings/logos/ABM.png",
-          "logoBg": "dark"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "dow": "חמישי",
-      "label": "17.12",
-      "total": 9,
-      "companies": [
-        {
-          "ticker": "MU",
-          "name": "Micron Technology, Inc.",
-          "when": "after",
-          "logo": "data/earnings/logos/MU.png"
-        },
-        {
-          "ticker": "ACN",
-          "name": "Accenture Plc Class A",
-          "when": "before",
-          "logo": "data/earnings/logos/ACN.png"
-        },
-        {
-          "ticker": "CTAS",
-          "name": "Cintas Corporation",
-          "when": "before",
-          "logo": "data/earnings/logos/CTAS.png",
-          "logoBg": "dark"
-        },
-        {
-          "ticker": "NKE",
-          "name": "NIKE, Inc. Class B",
-          "when": "after",
-          "logo": "data/earnings/logos/NKE.png",
-          "logoBg": "dark"
-        },
-        {
-          "ticker": "GIS",
-          "name": "General Mills, Inc.",
-          "when": "before",
-          "logo": "data/earnings/logos/GIS.png"
-        },
-        {
-          "ticker": "FDS",
-          "name": "FactSet Research Systems Inc.",
-          "when": "before",
-          "logo": "data/earnings/logos/FDS.png"
-        },
-        {
-          "ticker": "KMX",
-          "name": "CarMax, Inc.",
-          "when": "before",
-          "logo": "data/earnings/logos/KMX.png",
-          "logoBg": "dark"
-        },
-        {
-          "ticker": "BB",
-          "name": "BlackBerry Limited",
-          "when": "after",
-          "logo": "data/earnings/logos/BB.png",
-          "logoBg": "dark"
-        },
-        {
-          "ticker": "AVO",
-          "name": "Mission Produce, Inc.",
-          "when": "after",
-          "logo": "data/earnings/logos/AVO.png"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "dow": "שישי",
-      "label": "18.12",
+      "label": "22.12",
       "total": 2,
       "companies": [
         {
-          "ticker": "CCL",
-          "name": "Carnival Corporation Ltd.",
+          "ticker": "PAYX",
+          "name": "Paychex, Inc.",
           "when": "before",
-          "logo": "data/earnings/logos/CCL.png"
+          "logo": "data/earnings/logos/PAYX.png"
         },
         {
-          "ticker": "DRI",
-          "name": "Darden Restaurants, Inc.",
-          "when": "before",
-          "logo": "data/earnings/logos/DRI.png"
+          "ticker": "KBH",
+          "name": "KB Home",
+          "when": "after",
+          "logo": "data/earnings/logos/KBH.png"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "dow": "רביעי",
+      "label": "23.12",
+      "total": 0,
+      "companies": []
+    },
+    {
+      "date": "2026-12-24",
+      "dow": "חמישי",
+      "label": "24.12",
+      "total": 0,
+      "companies": []
+    },
+    {
+      "date": "2026-12-25",
+      "dow": "שישי",
+      "label": "25.12",
+      "total": 0,
+      "companies": []
     }
   ],
   "window": {
-    "CCL": "2026-12-18",
-    "DRI": "2026-12-18",
     "PAYX": "2026-12-22",
     "KBH": "2026-12-22"
   },
   "_meta": {
-    "updatedAt": "18/12/2026 23:46",
+    "updatedAt": "19/12/2026 00:01",
     "source": "tradingview"
   }
 }
