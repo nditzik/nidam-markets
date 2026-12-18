@@ -1,46 +1,46 @@
 {
-  "generatedAt": "16/12/2026 17:03",
+  "generatedAt": "18/12/2026 11:02",
   "today": [
-    {
-      "label": "תדרוך בוקר",
-      "tab": "briefing",
-      "time": "06:01",
-      "arrived": true
-    },
     {
       "label": "סריקת תיקון",
       "tab": "candidates",
-      "time": "06:04",
+      "time": "05:30",
       "arrived": true
     },
     {
       "label": "Barchart בוקר",
       "tab": "morning",
-      "time": "06:06",
+      "time": "05:57",
       "arrived": true
     },
     {
-      "label": "Barchart טרום מסחר",
-      "tab": "morning",
-      "time": "15:05",
+      "label": "תדרוך בוקר",
+      "tab": "briefing",
+      "time": "06:07",
       "arrived": true
     },
     {
       "label": "מדדים",
       "tab": "indices",
-      "time": "17:00",
+      "time": "11:00",
       "arrived": true
     },
     {
       "label": "מומנטום",
       "tab": "momentum",
-      "time": "17:00",
+      "time": "11:00",
       "arrived": true
     },
     {
       "label": "תדרוך אחה\"צ",
       "tab": "briefing",
-      "time": "15:06",
+      "time": "15:00",
+      "arrived": false
+    },
+    {
+      "label": "Barchart טרום מסחר",
+      "tab": "morning",
+      "time": "14:43",
       "arrived": false
     }
   ],
@@ -48,48 +48,48 @@
     {
       "key": "indices",
       "label": "מדדים",
-      "updatedAt": "16/12/2026 17:00",
-      "ageHours": 0.1,
+      "updatedAt": "18/12/2026 11:00",
+      "ageHours": 0.0,
       "status": "ok",
       "detail": ""
     },
     {
       "key": "momentum",
       "label": "מומנטום",
-      "updatedAt": "16/12/2026 17:00",
-      "ageHours": 0.1,
+      "updatedAt": "18/12/2026 11:00",
+      "ageHours": 0.0,
       "status": "ok",
       "detail": ""
     },
     {
       "key": "morning",
       "label": "Barchart בוקר",
-      "updatedAt": "16/12/2026 06:06",
-      "ageHours": 11.0,
+      "updatedAt": "18/12/2026 05:57",
+      "ageHours": 5.1,
       "status": "ok",
       "detail": ""
     },
     {
       "key": "premkt",
       "label": "Barchart טרום מסחר",
-      "updatedAt": "16/12/2026 15:05",
-      "ageHours": 2.0,
+      "updatedAt": "17/12/2026 14:43",
+      "ageHours": 20.3,
       "status": "ok",
       "detail": ""
     },
     {
       "key": "briefing",
       "label": "תדרוך משקיעים",
-      "updatedAt": "16/12/2026 06:01",
-      "ageHours": 11.0,
+      "updatedAt": "18/12/2026 06:15",
+      "ageHours": 4.8,
       "status": "ok",
       "detail": ""
     },
     {
       "key": "candidates",
       "label": "סריקת תיקון",
-      "updatedAt": "16/12/2026 06:04",
-      "ageHours": 11.0,
+      "updatedAt": "18/12/2026 05:30",
+      "ageHours": 5.5,
       "status": "ok",
       "detail": ""
     },
@@ -97,15 +97,15 @@
       "key": "advice",
       "label": "בדיקת ניסוח",
       "status": "ok",
-      "updatedAt": "16/12/2026 17:03",
-      "detail": "בדיקה אוטומטית של ניסוח (לא בדיקה משפטית) · נבדקו 2923 פריטים ב-16/12/2026 17:03 · בתוכן המוצג כרגע לא נמצאו ניסוחים לבדיקה · בארכיון הציבורי 72 מתוך 159 קבצים כוללים ניסוחי מסחר ישנים (מוצגים בנוסחם המקורי, מסומנים 'נוסח ארכיוני') · לא כולל: חלון הניתוח הטכני (נבנה בדפדפן), תדרוכי הבוקר ו-Barchart (תוכן צד שלישי), הודעות הטלגרם, טקסטים קבועים של האתר"
+      "updatedAt": "18/12/2026 11:02",
+      "detail": "בדיקה אוטומטית של ניסוח (לא בדיקה משפטית) · נבדקו 3195 פריטים ב-18/12/2026 11:02 · בתוכן המוצג כרגע לא נמצאו ניסוחים לבדיקה · בארכיון הציבורי 72 מתוך 164 קבצים כוללים ניסוחי מסחר ישנים (מוצגים בנוסחם המקורי, מסומנים 'נוסח ארכיוני') · לא כולל: חלון הניתוח הטכני (נבנה בדפדפן), תדרוכי הבוקר ו-Barchart (תוכן צד שלישי), הודעות הטלגרם, טקסטים קבועים של האתר"
     }
   ],
   "adviceLint": {
     "n": 0,
     "items": [],
     "archive": {
-      "files": 159,
+      "files": 164,
       "flagged": 72,
       "hits": 1212,
       "byKind": {
@@ -115,9 +115,9 @@
       }
     },
     "scope": {
-      "checked": 2923,
-      "archiveFiles": 159,
-      "archiveBlocks": 20487,
+      "checked": 3195,
+      "archiveFiles": 164,
+      "archiveBlocks": 21198,
       "includes": [
         "הניתוח היומי והעדכונים",
         "סיכום השבוע והצפי",
