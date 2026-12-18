@@ -10,7 +10,7 @@
     {
       "ticker": "DRI",
       "name": "Darden Restaurants, Inc.",
-      "capB": 28.0
+      "capB": 27.8
     }
   ],
   "reactions": {
@@ -23,12 +23,8 @@
             "ticker": "MU",
             "name": "Micron Technology, Inc.",
             "when": "after",
-            "status": "live",
-            "logo": "data/earnings/logos/MU.png",
-            "chg": -6.76,
-            "price": 801.7,
-            "reactDate": "2026-12-18",
-            "baseDate": "2026-12-17"
+            "status": "na",
+            "logo": "data/earnings/logos/MU.png"
           },
           {
             "ticker": "ACN",
@@ -57,13 +53,9 @@
             "ticker": "NKE",
             "name": "NIKE, Inc. Class B",
             "when": "after",
-            "status": "live",
+            "status": "na",
             "logo": "data/earnings/logos/NKE.png",
-            "logoBg": "dark",
-            "chg": -4.9,
-            "price": 32.35,
-            "reactDate": "2026-12-18",
-            "baseDate": "2026-12-17"
+            "logoBg": "dark"
           },
           {
             "ticker": "GIS",
@@ -381,7 +373,7 @@
     "KBH": "2026-12-22"
   },
   "_meta": {
-    "updatedAt": "18/12/2026 20:16",
+    "updatedAt": "18/12/2026 20:31",
     "source": "tradingview"
   }
 }
