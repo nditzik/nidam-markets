@@ -1,35 +1,23 @@
 {
-  "generatedAt": "21/12/2026 23:47",
+  "generatedAt": "22/12/2026 00:03",
   "today": [
     {
-      "label": "Barchart בוקר",
-      "tab": "morning",
-      "time": "05:59",
+      "label": "מדדים",
+      "tab": "indices",
+      "time": "00:00",
+      "arrived": true
+    },
+    {
+      "label": "מומנטום",
+      "tab": "momentum",
+      "time": "00:00",
       "arrived": true
     },
     {
       "label": "תדרוך בוקר",
       "tab": "briefing",
       "time": "06:06",
-      "arrived": true
-    },
-    {
-      "label": "Barchart טרום מסחר",
-      "tab": "morning",
-      "time": "14:58",
-      "arrived": true
-    },
-    {
-      "label": "מדדים",
-      "tab": "indices",
-      "time": "23:45",
-      "arrived": true
-    },
-    {
-      "label": "מומנטום",
-      "tab": "momentum",
-      "time": "23:45",
-      "arrived": true
+      "arrived": false
     },
     {
       "label": "תדרוך אחה\"צ",
@@ -38,9 +26,21 @@
       "arrived": false
     },
     {
+      "label": "Barchart בוקר",
+      "tab": "morning",
+      "time": "05:59",
+      "arrived": false
+    },
+    {
+      "label": "Barchart טרום מסחר",
+      "tab": "morning",
+      "time": "14:58",
+      "arrived": false
+    },
+    {
       "label": "סריקת תיקון",
       "tab": "candidates",
-      "time": "05:30",
+      "time": "23:52",
       "arrived": false
     }
   ],
@@ -48,16 +48,16 @@
     {
       "key": "indices",
       "label": "מדדים",
-      "updatedAt": "21/12/2026 23:45",
-      "ageHours": 0.0,
+      "updatedAt": "22/12/2026 00:00",
+      "ageHours": 0.1,
       "status": "ok",
       "detail": ""
     },
     {
       "key": "momentum",
       "label": "מומנטום",
-      "updatedAt": "21/12/2026 23:45",
-      "ageHours": 0.0,
+      "updatedAt": "22/12/2026 00:00",
+      "ageHours": 0.1,
       "status": "ok",
       "detail": ""
     },
@@ -65,7 +65,7 @@
       "key": "morning",
       "label": "Barchart בוקר",
       "updatedAt": "21/12/2026 05:59",
-      "ageHours": 17.8,
+      "ageHours": 18.1,
       "status": "ok",
       "detail": ""
     },
@@ -73,7 +73,7 @@
       "key": "premkt",
       "label": "Barchart טרום מסחר",
       "updatedAt": "21/12/2026 14:58",
-      "ageHours": 8.8,
+      "ageHours": 9.1,
       "status": "ok",
       "detail": ""
     },
@@ -81,24 +81,24 @@
       "key": "briefing",
       "label": "תדרוך משקיעים",
       "updatedAt": "21/12/2026 06:15",
-      "ageHours": 17.5,
+      "ageHours": 17.8,
       "status": "ok",
       "detail": ""
     },
     {
       "key": "candidates",
       "label": "סריקת תיקון",
-      "updatedAt": "19/12/2026 05:30",
-      "ageHours": 66.3,
-      "status": "stale",
+      "updatedAt": "21/12/2026 23:52",
+      "ageHours": 0.2,
+      "status": "ok",
       "detail": ""
     },
     {
       "key": "advice",
       "label": "בדיקת ניסוח",
       "status": "ok",
-      "updatedAt": "21/12/2026 23:47",
-      "detail": "בדיקה אוטומטית של ניסוח (לא בדיקה משפטית) · נבדקו 3182 פריטים ב-21/12/2026 23:47 · בתוכן המוצג כרגע לא נמצאו ניסוחים לבדיקה · בארכיון הציבורי 72 מתוך 166 קבצים כוללים ניסוחי מסחר ישנים (מוצגים בנוסחם המקורי, מסומנים 'נוסח ארכיוני') · לא כולל: חלון הניתוח הטכני (נבנה בדפדפן), תדרוכי הבוקר ו-Barchart (תוכן צד שלישי), הודעות הטלגרם, טקסטים קבועים של האתר"
+      "updatedAt": "22/12/2026 00:03",
+      "detail": "בדיקה אוטומטית של ניסוח (לא בדיקה משפטית) · נבדקו 3150 פריטים ב-22/12/2026 00:03 · בתוכן המוצג כרגע לא נמצאו ניסוחים לבדיקה · בארכיון הציבורי 72 מתוך 166 קבצים כוללים ניסוחי מסחר ישנים (מוצגים בנוסחם המקורי, מסומנים 'נוסח ארכיוני') · לא כולל: חלון הניתוח הטכני (נבנה בדפדפן), תדרוכי הבוקר ו-Barchart (תוכן צד שלישי), הודעות הטלגרם, טקסטים קבועים של האתר"
     }
   ],
   "adviceLint": {
@@ -115,7 +115,7 @@
       }
     },
     "scope": {
-      "checked": 3182,
+      "checked": 3150,
       "archiveFiles": 166,
       "archiveBlocks": 21563,
       "includes": [
