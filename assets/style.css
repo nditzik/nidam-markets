@@ -3087,3 +3087,7 @@ b.ta-mid, :root:not([data-theme="light"]) b.ta-mid { color: var(--text-soft); }
 .mg-hero.pic-big .mg-pic.big { width: 100%; max-width: 920px; order: 3; align-self: center; }
 .mg-pic.big a { display: block; cursor: zoom-in; }
 .mg-pic.big img { width: 100%; height: auto; max-height: none; min-height: 0; object-fit: contain; }
+
+/* np244 — "נכון לסגירת יום…" בפס המד: גדול ובולט יותר */
+.bd-meter .np-meter-day, .np-meter-day { font-size: 14px; font-weight: 600; color: var(--text); }
+.bd-meter .np-meter-day b, .np-meter-day b { font-weight: 700; }

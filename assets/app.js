@@ -1068,7 +1068,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np243";
+  var TA_VER = "np244";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
@@ -2967,7 +2967,7 @@
       '<div class="segl"><span>הגנתי · עד 44</span><span>זהיר · 45–65</span><span>חיובי · מ-66</span></div>' : "";
     return '<div class="ph"><h2>The Edge Meter</h2>' + meterDayHtml(d.date) + (sfx ? "" : '<a class="go" href="#indices" onclick="__goTab(\'indices\');return false">המד המלא</a>') + '</div><div class="pb">' +
       '<div class="np-score"><b class="num" style="color:' + w[1] + '">' + (s.combined != null ? s.combined : "—") + "</b>" +
-        '<span style="color:' + w[1] + '">' + w[0] + "</span>" + (DIFFS && DIFFS.combined != null && HIST && HIST.days.length > 1 ? '<span class="mute s" style="margin-inline-start:auto">אתמול: <span class="num">' + HIST.days[HIST.days.length - 2].combined + "</span></span>" : "") + "</div>" + seg +
+        '<span style="color:' + w[1] + '">' + w[0] + "</span>" + (DIFFS && DIFFS.combined != null && HIST && HIST.days.length > 1 ? '<span class="mute s" style="margin-inline-start:auto" title="הציון ביום המסחר הקודם"><span class="num"><bdi>' + (function (p) { p = String(p || "").split("-"); return p.length === 3 ? (+p[2]) + "." + (+p[1]) + "." + p[0].slice(2) : ""; })(HIST.days[HIST.days.length - 2].date) + "</bdi>: <bdi>" + HIST.days[HIST.days.length - 2].combined + "</bdi></span></span>" : "") + "</div>" + seg +
       '<svg class="meter-spark np-spark" id="meter-spark' + sfx + '" viewBox="0 0 120 30" preserveAspectRatio="none" style="cursor:pointer" role="link" aria-label="לגרף המלא בטאב מדדים" onclick="__goTab(\'indices\');var m=document.getElementById(\'meter-timeline\');if(m)m.scrollIntoView({behavior:\'smooth\',block:\'start\'});"></svg>' +
       '<div class="spark-label" id="spark-label' + sfx + '"></div>' +
       sub("טכני", "tech", s.tech) +
