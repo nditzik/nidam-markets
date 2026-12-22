@@ -1,15 +1,33 @@
 {
-  "today": "2026-12-22",
-  "todayCount": 2,
-  "todayBig": [
-    {
-      "ticker": "PAYX",
-      "name": "Paychex, Inc.",
-      "capB": 38.3
-    }
-  ],
+  "today": "2026-12-23",
+  "todayCount": 0,
+  "todayBig": [],
   "reactions": {
     "days": [
+      {
+        "date": "2026-12-22",
+        "label": "22.12",
+        "items": [
+          {
+            "ticker": "PAYX",
+            "name": "Paychex, Inc.",
+            "when": "before",
+            "status": "final",
+            "logo": "data/earnings/logos/PAYX.png",
+            "chg": 1.9,
+            "price": 109.5,
+            "reactDate": "2026-12-22",
+            "baseDate": "2026-12-21"
+          },
+          {
+            "ticker": "KBH",
+            "name": "KB Home",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/KBH.png"
+          }
+        ]
+      },
       {
         "date": "2026-12-18",
         "label": "18.12",
@@ -111,75 +129,10 @@
             "baseDate": "2026-12-16"
           }
         ]
-      },
-      {
-        "date": "2026-12-16",
-        "label": "16.12",
-        "items": [
-          {
-            "ticker": "JBL",
-            "name": "Jabil Inc.",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/JBL.png",
-            "logoBg": "dark",
-            "chg": 20.99,
-            "price": 287.42,
-            "reactDate": "2026-12-16",
-            "baseDate": "2026-12-15"
-          },
-          {
-            "ticker": "LEN",
-            "name": "Lennar Corporation Class A",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/LEN.png",
-            "chg": -5.49,
-            "price": 66.09,
-            "reactDate": "2026-12-17",
-            "baseDate": "2026-12-16"
-          },
-          {
-            "ticker": "TTC",
-            "name": "Toro Company",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/TTC.png",
-            "chg": -3.43,
-            "price": 95.81,
-            "reactDate": "2026-12-16",
-            "baseDate": "2026-12-15"
-          },
-          {
-            "ticker": "ABM",
-            "name": "ABM Industries Incorporated",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/ABM.png",
-            "logoBg": "dark",
-            "chg": -2.53,
-            "price": 51.19,
-            "reactDate": "2026-12-16",
-            "baseDate": "2026-12-15"
-          }
-        ]
       }
     ]
   },
-  "reporting": [
-    {
-      "ticker": "PAYX",
-      "name": "Paychex, Inc.",
-      "when": "before",
-      "logo": "data/earnings/logos/PAYX.png"
-    },
-    {
-      "ticker": "KBH",
-      "name": "KB Home",
-      "when": "after",
-      "logo": "data/earnings/logos/KBH.png"
-    }
-  ],
+  "reporting": [],
   "more": 0,
   "upcoming": [],
   "week": [
@@ -233,12 +186,10 @@
     }
   ],
   "window": {
-    "PAYX": "2026-12-22",
-    "KBH": "2026-12-22",
     "CHRN": "2026-12-29"
   },
   "_meta": {
-    "updatedAt": "22/12/2026 23:46",
+    "updatedAt": "23/12/2026 00:01",
     "source": "tradingview"
   }
 }
