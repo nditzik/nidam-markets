@@ -1,108 +1,110 @@
 {
- "season": "רבעון 3",
+ "season": "רבעון 4",
  "year": 2026,
- "start": "2026-10-05",
- "end": "2026-11-29",
+ "start": "2027-01-04",
+ "end": "2027-02-28",
  "anchor": {
   "sym": "JPM",
-  "date": "2026-10-13"
+  "date": "2027-01-14"
  },
  "weeks": [
   {
-   "mon": "2026-10-05",
-   "label": "5.10",
+   "mon": "2027-01-04",
+   "label": "4.1",
    "n": 4,
-   "tickers": [
-    "PEP"
-   ]
+   "tickers": []
   },
   {
-   "mon": "2026-10-12",
-   "label": "12.10",
-   "n": 25,
+   "mon": "2027-01-11",
+   "label": "11.1",
+   "n": 11,
    "tickers": [
     "JPM",
-    "JNJ",
     "BAC",
     "UNH"
    ]
   },
   {
-   "mon": "2026-10-19",
-   "label": "19.10",
-   "n": 77,
+   "mon": "2027-01-18",
+   "label": "18.1",
+   "n": 23,
    "tickers": [
-    "META",
-    "TSLA",
+    "CVX",
     "PG",
     "GE",
     "NFLX"
    ]
   },
   {
-   "mon": "2026-10-26",
-   "label": "26.10",
-   "n": 172,
+   "mon": "2027-01-25",
+   "label": "25.1",
+   "n": 88,
    "tickers": [
-    "GOOGL",
     "MSFT",
-    "AMZN",
-    "LLY",
     "V",
+    "JNJ",
+    "MA",
+    "INTC",
     "NOW"
    ]
   },
   {
-   "mon": "2026-11-02",
-   "label": "2.11",
-   "n": 144,
+   "mon": "2027-02-01",
+   "label": "1.2",
+   "n": 93,
    "tickers": [
     "AAPL",
-    "BRK.B",
-    "AMD",
-    "PLTR",
+    "GOOGL",
+    "AMZN",
+    "META",
+    "TSLA",
     "NVO"
    ]
   },
   {
-   "mon": "2026-11-09",
-   "label": "9.11",
-   "n": 10,
+   "mon": "2027-02-08",
+   "label": "8.2",
+   "n": 90,
    "tickers": [
-    "CSCO",
-    "ONDS"
+    "LLY",
+    "PEP"
    ]
   },
   {
-   "mon": "2026-11-16",
-   "label": "16.11",
-   "n": 13,
+   "mon": "2027-02-15",
+   "label": "15.2",
+   "n": 64,
+   "tickers": [
+    "WMT",
+    "CSCO",
+    "KO",
+    "PLTR"
+   ]
+  },
+  {
+   "mon": "2027-02-22",
+   "label": "22.2",
+   "n": 58,
    "tickers": [
     "NVDA",
-    "WMT",
+    "BRK.B",
     "PANW",
     "HD"
    ]
-  },
-  {
-   "mon": "2026-11-23",
-   "label": "23.11",
-   "n": 14,
-   "tickers": []
   }
  ],
  "milestones": [
   {
    "key": "banks",
    "label": "הבנקים",
-   "date": "2026-10-13",
+   "date": "2027-01-14",
    "syms": [
     "C",
-    "GS",
     "JPM",
+    "MS",
     "WFC",
     "BAC",
-    "MS"
+    "GS"
    ],
    "mine": [
     "JPM"
@@ -111,7 +113,7 @@
   {
    "key": "nflx",
    "label": "נטפליקס",
-   "date": "2026-10-20",
+   "date": "2027-01-21",
    "syms": [
     "NFLX"
    ],
@@ -120,35 +122,35 @@
    ]
   },
   {
+   "key": "mega",
+   "label": "מיקרוסופט · גוגל · מטא",
+   "date": "2027-01-26",
+   "syms": [
+    "MSFT",
+    "GOOGL",
+    "META"
+   ],
+   "mine": [
+    "META",
+    "MSFT"
+   ]
+  },
+  {
    "key": "tsla",
    "label": "טסלה",
-   "date": "2026-10-21",
+   "date": "2027-02-03",
    "syms": [
     "TSLA"
    ],
    "mine": []
   },
   {
-   "key": "mega",
-   "label": "מיקרוסופט · גוגל · מטא",
-   "date": "2026-10-21",
-   "syms": [
-    "META",
-    "GOOGL",
-    "MSFT"
-   ],
-   "mine": [
-    "META",
-    "MSFT"
-   ]
-  },
-  {
    "key": "aapl",
    "label": "אפל · אמזון",
-   "date": "2026-10-29",
+   "date": "2027-02-04",
    "syms": [
-    "AMZN",
-    "AAPL"
+    "AAPL",
+    "AMZN"
    ],
    "mine": [
     "AAPL",
@@ -156,130 +158,48 @@
    ]
   },
   {
-   "key": "nvda",
-   "label": "אנבידיה",
-   "date": "2026-11-17",
+   "key": "wmt",
+   "label": "וולמארט",
+   "date": "2027-02-18",
    "syms": [
-    "NVDA"
+    "WMT"
    ],
    "mine": [
-    "NVDA"
+    "WMT"
    ]
   },
   {
-   "key": "wmt",
-   "label": "וולמארט",
-   "date": "2026-11-19",
+   "key": "nvda",
+   "label": "אנבידיה",
+   "date": "2027-02-24",
    "syms": [
-    "WMT"
+    "NVDA"
    ],
    "mine": [
-    "WMT"
+    "NVDA"
    ]
   }
  ],
- "total": 459,
- "reported": 459,
+ "total": 431,
+ "reported": 0,
  "members": 504,
  "board": {
-  "reported": 459,
-  "epsN": 457,
-  "epsBeat": 389,
-  "epsBeatPct": 85,
-  "revN": 457,
-  "revBeat": 339,
-  "revBeatPct": 74,
-  "reactBeat": 0.39,
-  "reactBeatN": 388,
-  "reactMiss": -1.61,
-  "reactMissN": 68,
-  "sectors": [
-   {
-    "name": "טכנולוגיה",
-    "n": 91,
-    "beat": 83
-   },
-   {
-    "name": "פיננסים",
-    "n": 91,
-    "beat": 67
-   },
-   {
-    "name": "תעשייה",
-    "n": 76,
-    "beat": 67
-   },
-   {
-    "name": "בריאות",
-    "n": 51,
-    "beat": 49
-   },
-   {
-    "name": "צריכה מחזורית",
-    "n": 51,
-    "beat": 38
-   },
-   {
-    "name": "תשתיות",
-    "n": 31,
-    "beat": 28
-   },
-   {
-    "name": "חומרים",
-    "n": 26,
-    "beat": 17
-   },
-   {
-    "name": "צריכה בסיסית",
-    "n": 23,
-    "beat": 23
-   },
-   {
-    "name": "אנרגיה",
-    "n": 13,
-    "beat": 13
-   },
-   {
-    "name": "תקשורת",
-    "n": 3,
-    "beat": 3
-   }
-  ],
-  "movers": [
-   {
-    "sym": "APP",
-    "react": 31.04,
-    "eps": 6.6
-   },
-   {
-    "sym": "INTC",
-    "react": -28.58,
-    "eps": 27.9
-   },
-   {
-    "sym": "NOW",
-    "react": -26.95,
-    "eps": -2.2
-   },
-   {
-    "sym": "CTVA",
-    "react": -24.3,
-    "eps": 1528.6
-   },
-   {
-    "sym": "FIS",
-    "react": -23.67,
-    "eps": 0.6
-   },
-   {
-    "sym": "IDXX",
-    "react": 21.85,
-    "eps": 7.6
-   }
-  ]
+  "reported": 0,
+  "epsN": 0,
+  "epsBeat": 0,
+  "epsBeatPct": null,
+  "revN": 0,
+  "revBeat": 0,
+  "revBeatPct": null,
+  "reactBeat": null,
+  "reactBeatN": 0,
+  "reactMiss": null,
+  "reactMissN": 0,
+  "sectors": [],
+  "movers": []
  },
  "_meta": {
-  "updatedAt": "18/12/2026 15:31",
+  "updatedAt": "23/12/2026 07:01",
   "source": "TradingView + S&P 500 watchlist"
  }
 }
