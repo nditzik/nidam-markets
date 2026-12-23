@@ -457,7 +457,7 @@
   }
   function magMin(a) {   // זמן קריאה: מילים בכל חלקי הכתבה ÷ 200
     var t = [a.title, a.dek].concat(a.brief || [], a.questions || []);
-    (a.sections || []).forEach(function (s) { t = t.concat(s.paras || []); });
+    (a.sections || []).forEach(function (s) { (s.paras || []).forEach(function (p) { if (typeof p === "string") t.push(p); else (p.split || [p]).forEach(function (x) { t.push(x.h, x.t); }); }); });
     (a.known || []).forEach(function (k) { (k.items || []).forEach(function (i) { t.push(i.t, i.src); }); });
     (a.timeline || []).forEach(function (x) { t.push(x.txt); });
     return Math.max(1, Math.round(t.join(" ").split(/\s+/).length / 200));
@@ -576,110 +576,138 @@
     return '<div class="mg-chart"><svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="מחירי הסגירה, ' + esc(pts[0].d) + " עד " + esc(pts[pts.length - 1].d) + '">' +
       grid + '<polygon class="mg-ch-area" points="' + area + '"/>' + mark + '<polyline class="mg-ch-line" points="' + poly + '"/>' + dots + "</svg>" + lab + "</div>";
   }
-  function magPan(key, title, sub, body, fold) {
-    if (!body) return "";
-    var hd = "<h2>" + title + "</h2>" + (sub ? '<span class="mute">' + sub + "</span>" : "");
-    return fold
-      ? '<details class="pan mg-p mg-fold" id="mg-s-' + key + '" data-k="' + key + '"><summary class="ph">' + hd + '</summary><div class="pb">' + body + "</div></details>"
-      : '<section class="pan mg-p" id="mg-s-' + key + '"><div class="ph">' + hd + '</div><div class="pb">' + body + "</div></section>";
-  }
   function magMore(label, html) { return '<details class="bd-exp mg-more"><summary>' + label + "</summary>" + html + "</details>"; }
+  /* np245 (23.12.2026, איציק אישר מוקאפ https://claude.ai/artifact/ALFgEpJYgKFKpuHRrGc3JW): עיצוב חדש לדף הכתבה בלבד.
+     פתיחה כהה עם גרף מהנתונים (a.hero) → מספרים → תפריט פרקים דביק → טור קריאה אחד עם גרפיקה בפרקים
+     (section.figure) → אזור סיום. הבית לא השתנה (magHero(a,false)). המבנה ב-docs/magazine.md. */
+  function maNum(v, c) { return '<bdi dir="ltr" class="num' + (c ? " " + c : "") + '">' + esc(v) + "</bdi>"; }
+  function maTone(v) { return /^[−-]/.test(String(v)) ? "down" : /^\+/.test(String(v)) ? "up" : ""; }
+  function maPct(v) { return (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v) + "%"; }
+  function maHead(t) { return esc(t).replace(/([א-ת]+-[A-Za-z0-9.]+)/g, '<span class="ma-nw">$1</span>'); }
+  function maGroups(h) {
+    var mx = 0;
+    (h.groups || []).forEach(function (g) { (g.rows || []).forEach(function (r) { mx = Math.max(mx, r.v); }); });
+    return '<div class="ma-hc"><p class="ma-hct">' + magTx(h.title || "") + '</p><div class="ma-gs">' + (h.groups || []).map(function (g) {
+      return '<div class="ma-g"><h3>' + esc(g.name) + "</h3>" + g.rows.map(function (r, i) {
+        var k = g.rows.length - 1 - i;
+        return '<div class="ma-gr"><span class="num">' + esc(r.l) + '</span><span><i class="k' + Math.min(k, 2) + (r.est ? " est" : "") + '" style="width:' + (r.v / mx * 100).toFixed(1) + '%"></i></span>' + maNum(r.t || r.v) + "</div>";
+      }).join("") + "</div>";
+    }).join("") + "</div>" + (h.note ? '<p class="ma-hcn">' + magTx(h.note) + "</p>" : "") + "</div>";
+  }
+  function maFig(f) {
+    if (!f || !(f.rows || []).length) return "";
+    var body = "";
+    if (f.kind === "table") {
+      body = '<table class="ma-ft"><thead><tr>' + (f.head || []).map(function (h) { return '<th scope="col">' + esc(h) + "</th>"; }).join("") + "</tr></thead><tbody>" + f.rows.map(function (r) {
+        return "<tr>" + r.map(function (c, i) {
+          return i ? "<td>" + maNum(c.v, maTone(c.v) || "up") + "<small>" + magTx(c.s || "") + "</small></td>" : '<th scope="row">' + esc(c) + "</th>";
+        }).join("") + "</tr>";
+      }).join("") + "</tbody></table>";
+    } else {
+      var dv = f.kind === "diverge", mx = Math.max.apply(null, f.rows.map(function (r) { return Math.abs(r.v); }));
+      body = '<div class="ma-bars">' + f.rows.map(function (r) {
+        var w = Math.abs(r.v) / mx * (dv ? 50 : 100), t = r.t || maPct(r.v);
+        return '<div class="ma-br"><span class="ma-bn"><bdi>' + esc(r.n) + "</bdi><small>" + magTx(r.s || "") + '</small></span><span class="ma-tr' + (dv ? " mid" : "") + '"><i class="' + (dv ? (r.v > 0 ? "u" : "d") : "") + '" style="' +
+          (dv ? (r.v > 0 ? "left:50%;" : "right:50%;") : "") + "width:" + w.toFixed(1) + '%"></i></span>' + maNum(t, dv ? maTone(t) : "") + "</div>";
+      }).join("") + "</div>";
+    }
+    return '<figure class="ma-fig"><figcaption><b>' + magTx(f.title || "") + "</b>" + (f.sub ? "<span>" + magTx(f.sub) + "</span>" : "") + "</figcaption>" + body + (f.src ? '<p class="ma-src">' + magTx(f.src) + "</p>" : "") + "</figure>";
+  }
+  function maPara(p) {
+    if (typeof p === "string") return "<p>" + magTx(p) + "</p>";
+    if (p.split) return '<div class="ma-split">' + p.split.map(function (x) { return "<div><h3>" + esc(x.h) + "</h3><p>" + magTx(x.t) + "</p></div>"; }).join("") + "</div>";
+    return "<h3>" + esc(p.h) + "</h3><p>" + magTx(p.t) + "</p>";
+  }
   function renderMagazine() {
     var el = document.getElementById("panel-magazine");
     if (!el) return;
     if (!MAG || !(MAG.issues || []).length) { emptyPanel(el, "📰", "מגזין סוף השבוע — בקרוב", "הגיליון הראשון יעלה בשבת בבוקר."); return; }
     var id = MAG_SEL && MAGA[MAG_SEL] ? MAG_SEL : MAG.current, a = MAGA[id];
     if (!a) return;
-    function srcOf(x) { return x.src ? (x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.src) + "</a>" : esc(x.src)) : ""; }
+    function srcOf(x) { return x.src ? (x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.src) + "</a>" : "<bdi>" + esc(x.src) + "</bdi>") : ""; }
+    var yr = String(a.date).slice(0, 4), tl = a.timeline || [];
+    var oneYear = tl.length && tl.every(function (x) { return new RegExp("\\." + yr + "$").test(x.d) || /^[\d–.]+$/.test(x.d) && !/\.\d{4}$/.test(x.d); });
     function tlRow(x) {
-      return '<li class="' + (x.key ? "key" : "") + '"><span class="mg-when"><b class="num" dir="ltr">' + esc(x.d) + "</b>" + (x.t ? '<span class="num" dir="ltr">' + esc(x.t) + "</span>" : "") +
-        '</span><span><span class="mg-tx">' + magTx(x.txt) + "</span>" + (x.src ? '<span class="mg-src">' + srcOf(x) + "</span>" : "") + "</span></li>";
+      var d = oneYear ? String(x.d).replace("." + yr, "") : x.d;
+      return '<li class="' + (x.key ? "key" : "") + '"><span class="ma-when">' + maNum(d) + (x.t ? "<small>" + maNum(x.t) + "</small>" : "") + "</span><span>" + magTx(x.txt) + (x.src ? "<small>" + srcOf(x) + "</small>" : "") + "</span></li>";
     }
+    // פתיחה: "X: Y" → כותרת + שורת משנה
+    var ci = String(a.title).indexOf(": "), h1 = ci > 0 && ci <= 70 ? a.title.slice(0, ci) : a.title, sub = h1 === a.title ? "" : a.title.slice(ci + 2);
+    var im = a.image && a.image.src ? a.image : null, chart = im && im.kind === "chart", side = "";
+    if (a.hero && (a.hero.groups || []).length) side = maGroups(a.hero);
+    else if (im) side = '<figure class="ma-pic' + (chart ? " chart" : "") + '">' + (chart ? '<a href="' + esc(im.src) + '" target="_blank" rel="noopener" title="פתיחה בגודל מלא">' : "") +
+      '<img src="' + esc(im.src) + '" alt="' + esc(im.alt || "") + '"' + (im.pos ? ' style="object-position:' + esc(im.pos) + '"' : "") + ">" + (chart ? "</a>" : "") + (im.credit ? "<figcaption>" + magTx(im.credit) + "</figcaption>" : "") + "</figure>";
+    var n = (a.sources || []).length;
+    var hero = '<header class="ma-hero' + (side ? (chart && !a.hero ? " wide" : " two") : "") + '"><div class="ma-meta"><b>מגזין סוף השבוע, גיליון ' + esc(a.no) + "</b><span>" + magDate(a.date, true) + "</span>" +
+      (a.updatedLabel ? "<span>עודכן " + esc(a.updatedLabel) + "</span>" : "") + "<span>" + magMin(a) + " דקות קריאה</span><span>מידע בלבד, לא המלצה</span>" +
+      (a.tags || []).map(function (t) { return "<span>" + magTx(t) + "</span>"; }).join("") +
+      (id !== MAG.current ? '<button type="button" class="mg-back" data-id="">לגיליון הנוכחי</button>' : "") + '</div><div><h2 class="ma-h">' + maHead(h1) + "</h2>" + (sub ? '<p class="ma-sub">' + magTx(sub) + "</p>" : "") +
+      (a.dek ? '<p class="ma-dek">' + magTx(a.dek) + "</p>" : "") + "</div>" + side + "</header>";
+    var nums = (a.numbers || []).length ? '<div class="ma-nums">' + a.numbers.map(function (x) {
+      return "<div>" + maNum(x.v, x.dir === "up" ? "up" : x.dir === "down" ? "down" : "") + "<b>" + magTx(x.label) + "</b>" + (x.sub ? "<small>" + magTx(x.sub) + "</small>" : "") + "</div>";
+    }).join("") + "</div>" : "";
+
     var toc = [];
-    function sec(key, title, sub, body, fold) { var h = magPan(key, title, sub, body, fold); if (h) toc.push([key, title]); return h; }
-
-    var brief = (a.brief || []).length ? '<ol class="mg-brief">' + a.brief.map(function (t, i) { return '<li><span class="num">' + (i + 1) + "</span><span>" + magTx(t) + "</span></li>"; }).join("") + "</ol>" : "";
-    var story = (a.sections || []).length ? '<div class="mg-story">' + a.sections.map(function (s) {
-      return "<div>" + (s.h ? "<h3>" + esc(s.h) + "</h3>" : "") + (s.paras || []).map(function (p) { return "<p>" + magTx(p) + "</p>"; }).join("") + "</div>";
-    }).join("") + "</div>" : "";
-    var MK = { ok: "✓", part: "◐", no: "✗" };
-    var known = (a.known || []).length ? '<div class="mg-known">' + a.known.map(function (k) {
-      return '<div class="mg-k"><div class="mg-kh"><span class="mg-mark" aria-hidden="true">' + (MK[k.mark] || "·") + "</span>" + esc(k.head) + "</div>" +
-        (k.items || []).map(function (i) { return '<div class="mg-ki"><div>' + magTx(i.t) + '</div><div class="mg-src">' + magTx(i.src || "") + "</div></div>"; }).join("") + "</div>";
-    }).join("") + "</div>" : "";
-    var tb = a.table, stock = "";
-    if (tb && (tb.rows || []).length) {
-      stock = magChart(tb) + '<div class="tbl"><table class="bd-tbl mg-tbl"><thead><tr>' + (tb.head || []).map(function (h) { return '<th scope="col">' + esc(h) + "</th>"; }).join("") + "</tr></thead><tbody>" +
-        tb.rows.map(function (r) {
-          var ch = String(r[2] || ""), cls = /^\+/.test(ch) ? "up" : /^[−-]/.test(ch) ? "down" : "";
-          return '<tr><td class="num" dir="ltr">' + esc(r[0]) + '</td><td class="num" dir="ltr">' + esc(r[1]) + '</td><td class="num ' + cls + '" dir="ltr">' + esc(ch) + '</td><td class="mg-what">' + magTx(r[3] || "") + "</td></tr>";
-        }).join("") + "</tbody></table></div>" + (tb.note ? '<p class="mg-note">' + esc(tb.note) + "</p>" : "");
-    }
-    var tl = a.timeline || [], tops = tl.filter(function (x) { return x.top; });
-    if (!tops.length) tops = tl.filter(function (x) { return x.key; });
-    if (!tops.length) tops = tl.slice(-5);
-    var tlHtml = tl.length ? '<ol class="mg-tl">' + tops.map(tlRow).join("") + "</ol>" +
-      (tl.length > tops.length ? magMore("כל " + tl.length + " האירועים, לפי הסדר", '<ol class="mg-tl">' + tl.map(tlRow).join("") + "</ol>") : "") : "";
-    var tp = a.thirdParty, tpHtml = tp && (tp.items || []).length ? (tp.lead ? '<p class="mg-lead">' + esc(tp.lead) + "</p>" : "") +
-      '<div class="mg-tp">' + tp.items.map(function (x) { return '<div class="tile"><div class="mg-tpn">' + esc(x.name) + "</div><div>" + esc(x.text) + "</div>" + (x.sub ? '<div class="mg-src"><bdi>' + esc(x.sub) + "</bdi></div>" : "") + "</div>"; }).join("") + "</div>" +
-      (tp.note ? '<p class="mg-note">' + esc(tp.note) + "</p>" : "") : "";
-    var qs = a.questions || [];
-    function qRow(q) { return '<li><span class="mg-q" aria-hidden="true">?</span><span>' + magTx(q) + "</span></li>"; }
-    var qHtml = qs.length ? '<ul class="mg-qs">' + qs.slice(0, 4).map(qRow).join("") + "</ul>" +
-      (qs.length > 4 ? magMore("עוד " + (qs.length - 4) + " שאלות", '<ul class="mg-qs">' + qs.slice(4).map(qRow).join("") + "</ul>") : "") : "";
-    var ss = a.sources || [];
-    function sChip(x) { return x.url ? '<a class="tag" href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.name) + "</a>" : '<span class="tag">' + esc(x.name) + "</span>"; }
-    var sHtml = ss.length ? '<div class="mg-srcs">' + ss.slice(0, 10).map(sChip).join("") + "</div>" +
-      (ss.length > 10 ? magMore("עוד " + (ss.length - 10) + " מקורות", '<div class="mg-srcs">' + ss.slice(10).map(sChip).join("") + "</div>") : "") : "";
-
-    var main = sec("brief", "בקצרה", "", brief) + sec("story", "מה קרה", "", story) +
-      sec("known", "מה ידוע, מה דווח ומה מוכחש", "כל טענה לצד המקור שלה", known) +
-      sec("stock", esc((tb && tb.title) || "המניה · יום אחר יום"), "", stock) +
-      sec("timeline", "ציר הזמן", tl.length + " אירועים · שעון ישראל", tlHtml, true) +
-      sec("third", esc((tp && tp.title) || "מה פרסמו אחרים"), "", tpHtml, true) +
-      sec("questions", "שאלות פתוחות", qs.length ? String(qs.length) : "", qHtml, true) +
-      sec("sources", "מקורות", ss.length ? String(ss.length) : "", sHtml, true);
-
-    var live = (a.live || []).map(function (x, i) {
-      return '<div class="mg-liv" data-sym="' + esc(x.sym) + '"><span>' + (i === 0 && a.sym === x.sym ? tvLink(x.sym) : esc(x.label)) + ' <span class="mute">עכשיו</span></span>' +
-        '<span><span class="num p" dir="ltr">…</span> <span class="num c" dir="ltr"></span></span></div>';
+    var body = (a.sections || []).map(function (s, i) {
+      var ps = (s.paras || []).map(maPara), f = s.figure ? maFig(s.figure) : "";
+      if (f) ps.splice(s.figure.after != null ? s.figure.after : 1, 0, f);
+      if (s.h) toc.push(["ma-s" + i, s.h]);
+      return '<section class="ma-sec" id="ma-s' + i + '"><h2>' + maHead(s.h || "") + '</h2><div class="ma-col">' + ps.join("") + "</div></section>";
     }).join("");
-    var nums = magNums(a);
-    var nx = magNextHtml(a, 0, false);
-    var others = (MAG.issues || []).filter(function (x) { return x.id !== id; });
-    var arch = others.length ? others.map(function (x) {
+    function end(key, title, short, html, lead) {
+      if (!html) return "";
+      if (short) toc.push(["ma-e-" + key, short]);
+      return '<section class="ma-e" id="ma-e-' + key + '"><h2>' + title + "</h2>" + (lead ? '<p class="ma-lead">' + magTx(lead) + "</p>" : "") + html + "</section>";
+    }
+    var known = (a.known || []).length ? '<div class="ma-3">' + a.known.map(function (k) {
+      return '<div class="ma-k ' + esc(k.mark || "") + '"><h3>' + esc(k.head) + "</h3><ul>" + (k.items || []).map(function (i) { return "<li>" + magTx(i.t) + (i.src ? "<small>" + magTx(i.src) + "</small>" : "") + "</li>"; }).join("") + "</ul></div>";
+    }).join("") + "</div>" : "";
+    var tb = a.table, tbl = tb && (tb.rows || []).length ? magChart(tb) + '<div class="tbl"><table class="bd-tbl mg-tbl"><thead><tr>' + (tb.head || []).map(function (h) { return '<th scope="col">' + esc(h) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      tb.rows.map(function (r) {
+        return '<tr><td class="num" dir="ltr">' + esc(r[0]) + '</td><td class="num" dir="ltr">' + esc(r[1]) + '</td><td class="num ' + maTone(r[2] || "") + '" dir="ltr">' + esc(r[2] || "") + '</td><td class="mg-what">' + magTx(r[3] || "") + "</td></tr>";
+      }).join("") + "</tbody></table></div>" + (tb.note ? '<p class="ma-src">' + esc(tb.note) + "</p>" : "") : "";
+    // ציר ארוך: העיקריים גלויים, והשאר נפתח
+    var tops = tl.length > 12 ? tl.filter(function (x) { return x.top || x.key; }) : tl;
+    if (!tops.length) tops = tl.slice(-8);
+    var tlH = tl.length ? '<ol class="ma-tl">' + tops.map(tlRow).join("") + "</ol>" + (tl.length > tops.length ? magMore("כל " + tl.length + " האירועים, לפי הסדר", '<ol class="ma-tl">' + tl.map(tlRow).join("") + "</ol>") : "") : "";
+    var tp = a.thirdParty, tpH = tp && (tp.items || []).length ? '<div class="ma-3 ma-tp">' + tp.items.map(function (x) {
+      return "<div><b>" + (/[א-ת]/.test(x.name) ? magTx(x.name) : "<bdi>" + esc(x.name) + "</bdi>") + "</b><p>" + magTx(x.text) + "</p>" + (x.sub ? "<small>" + magTx(x.sub) + "</small>" : "") + "</div>";
+    }).join("") + "</div>" + (tp.note ? '<p class="ma-src">' + esc(tp.note) + "</p>" : "") : "";
+    var qs = (a.questions || []).length ? "<ul>" + a.questions.map(function (q) { return "<li>" + magTx(q) + "</li>"; }).join("") + "</ul>" : "";
+    var today = ilNowParts().iso, nx = (a.next || []).length ? "<ul>" + a.next.map(function (x) {
+      var w = magWhen(x, a);
+      return '<li class="' + (w && w < today ? "past" : "") + '"><b>' + (/[א-ת]/.test(x.d) ? esc(x.d) : maNum(x.d)) + (x.t ? " " + maNum(x.t) : "") + "</b>" + magTx(x.txt) + "</li>";
+    }).join("") + "</ul>" : "";
+    var live = (a.live || []).map(function (x) {
+      return '<div class="mg-liv" data-sym="' + esc(x.sym) + '"><span>' + (a.sym === x.sym ? tvLink(x.sym) : esc(x.label)) + '</span><span><span class="num p" dir="ltr">…</span> <span class="num c" dir="ltr"></span></span></div>';
+    }).join("");
+    var others = (MAG.issues || []).filter(function (x) { return x.id !== id; }).map(function (x) {
       return '<button type="button" class="mg-iss" data-id="' + esc(x.id) + '"><span class="mute">גיליון ' + esc(x.no) + " · " + magDate(x.date, true) + (x.id === MAG.current ? " · הנוכחי" : "") + "</span><span>" + esc(x.title) + "</span></button>";
-    }).join("") : '<p class="mute mg-empty">זה הגיליון הראשון. הגיליונות הבאים יישמרו כאן, מהחדש לישן.</p>';
-    var corr = (a.corrections || []).map(function (c) { return '<p class="mg-note">תיקון <span class="num" dir="ltr">' + esc(c.at) + "</span>: " + esc(c.text) + "</p>"; }).join("");
-    var rail =
-      ((nums || live) ? '<section class="pan mg-p mg-r-nums">' + panHd("במספרים") + '<div class="pb">' + nums + (live ? '<div class="mg-live">' + live + '<div class="mg-src">מתעדכן כל דקה בשעות המסחר</div></div>' : "") + "</div></section>" : "") +
-      (nx ? '<section class="pan mg-p mg-r-next">' + panHd("מה הלאה", '<span class="mute">שעון ישראל</span>') + '<div class="pb"><ul class="mg-next">' + nx + "</ul></div></section>" : "") +
-      '<section class="pan mg-p mg-r-toc">' + panHd("בכתבה") + '<div class="pb">' + toc.map(function (t) { return '<button type="button" class="mg-toc" data-go="mg-s-' + t[0] + '">' + t[1] + "</button>"; }).join("") + "</div></section>" +
-      '<section class="pan mg-p mg-r-how">' + panHd("איך הכתבה נבנית") + '<div class="pb mg-how"><p>המידע נאסף אוטומטית ממקורות פומביים ונערך ב-<bdi style="white-space:nowrap">The Daily Edge</bdi>.</p>' +
-        "<p>כל טענה מיוחסת למקור. טענה שלא אושרה מסומנת כך, ואנשים פרטיים שנקשרו בטענות אינם מוזכרים בשמם.</p>" +
-        "<p>טעות שמתגלה מתוקנת, והתיקון מצוין בתחתית הכתבה עם תאריך.</p></div></section>" +
-      '<section class="pan mg-p mg-r-arch" id="mg-s-arch">' + panHd("גיליונות קודמים") + '<div class="pb">' + arch + "</div></section>";
-    var disc = '<div class="mg-disc mg-p"><b>מידע בלבד.</b> הכתבה מתארת אירועים ונתונים ממקורות פומביים, וכל טענה בה מיוחסת למקור שלה. ' +
-      "היא אינה המלצה לקנות, למכור או להחזיק נייר ערך, אינה ייעוץ השקעות ואינה מותאמת לאדם מסוים. מפעיל האתר עשוי להחזיק בניירות ערך הנזכרים. " +
-      '<a href="legal.html">ההבהרה המלאה</a>' + corr + "</div>";
+    }).join("");
+    var fin = end("known", "מה ידוע ומה לא", "מה ידוע", known) +
+      end("table", esc((tb && tb.title) || "המניה, יום אחר יום"), "יום אחר יום", tbl) +
+      end("tl", "ציר הזמן" + (oneYear ? ", " + maNum(yr) : ""), "ציר הזמן", tlH) +
+      end("tp", esc((tp && tp.title) || "מה פרסמו אחרים"), "", tpH, tp && tp.lead) +
+      (qs || nx ? '<div class="ma-2">' + end("q", "שאלות פתוחות", "", qs) + end("nx", "מה הלאה", "", nx) + "</div>" : "") +
+      '<div class="ma-2">' + end("live", "המחירים עכשיו", "", live ? live + '<p class="ma-src">מתעדכן כל דקה בשעות המסחר</p>' : "") + end("arch", "גיליונות קודמים", "", others) + "</div>" +
+      '<section class="ma-e ma-fin">' + (n ? '<details class="ma-d" data-k="sources"><summary>' + n + ' מקורות</summary><ul>' + a.sources.map(function (x) { return "<li>" + (x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener"><bdi>' + esc(x.name) + "</bdi></a>" : "<bdi>" + esc(x.name) + "</bdi>") + "</li>"; }).join("") + "</ul></details>" : "") +
+        '<details class="ma-d" data-k="how"><summary>איך הכתבה נבנית</summary><p>המידע נאסף אוטומטית ממקורות פומביים ונערך ב-<bdi class="ma-nw">The Daily Edge</bdi>. כל טענה מיוחסת למקור. טענה שלא אושרה מסומנת כך, ואנשים פרטיים שנקשרו בטענות אינם מוזכרים בשמם. טעות שמתגלה מתוקנת, והתיקון מצוין כאן עם תאריך.</p></details>' +
+        (a.collectedBy ? '<p class="ma-src">' + magTx(a.collectedBy) + "</p>" : "") +
+        (a.corrections || []).map(function (c) { return '<p class="ma-src">תיקון ' + maNum(c.at) + ": " + magTx(c.text) + "</p>"; }).join("") +
+        '<p class="ma-disc"><b>מידע בלבד.</b> הכתבה מתארת אירועים ונתונים ממקורות פומביים, וכל טענה בה מיוחסת למקור שלה. היא אינה המלצה לקנות, למכור או להחזיק נייר ערך, אינה ייעוץ השקעות ואינה מותאמת לאדם מסוים. מפעיל האתר עשוי להחזיק בניירות ערך הנזכרים. <a href="legal.html">ההבהרה המלאה</a></p></section>';
 
-    el.innerHTML = '<div class="board mg-board">' +
-      '<div class="mg-crumb mute">מגזין סוף השבוע · גיליון ' + esc(a.no) + " · " + magDate(a.date, true) + (id !== MAG.current ? ' · <button type="button" class="mg-back" data-id="">לגיליון הנוכחי</button>' : "") + "</div>" +
-      magHero(a, true) + '<div class="mg-main">' + main + disc + '</div><aside class="mg-rail">' + rail + "</aside></div>";
+    el.innerHTML = '<article class="ma">' + hero + nums +
+      '<nav class="ma-toc" aria-label="פרקי הכתבה">' + toc.map(function (t) { return '<button type="button" data-go="' + t[0] + '">' + esc(t[1]) + "</button>"; }).join("") + "</nav>" +
+      ((a.brief || []).length ? '<section class="ma-sec ma-brief"><h2>בקצרה</h2><ul class="ma-col">' + a.brief.map(function (t) { return "<li>" + magTx(t) + "</li>"; }).join("") + "</ul></section>" : "") +
+      body + '<div class="ma-end">' + fin + "</div></article>";
 
-    var ph = magPhone();
-    el.querySelectorAll("details.mg-fold").forEach(function (d) {
+    el.querySelectorAll("details.ma-d").forEach(function (d) {
       var k = id + "|" + d.dataset.k;
-      d.open = MAG_OPEN[k] != null ? MAG_OPEN[k] : !ph;
+      d.open = !!MAG_OPEN[k];
       d.addEventListener("toggle", function () { MAG_OPEN[k] = d.open; });
     });
-    el.querySelectorAll(".mg-toc").forEach(function (b) {
-      b.addEventListener("click", function () {
-        var t = document.getElementById(b.dataset.go);
-        if (!t) return;
-        if (t.tagName === "DETAILS") t.open = true;
-        t.scrollIntoView({ behavior: "smooth", block: "start" });
-      });
+    el.querySelectorAll(".ma-toc button").forEach(function (b) {
+      b.addEventListener("click", function () { var t = document.getElementById(b.dataset.go); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); });
     });
     el.querySelectorAll(".mg-iss, .mg-back").forEach(function (b) {
       b.addEventListener("click", function () {
@@ -687,8 +715,28 @@
         (MAGA[nid] ? Promise.resolve() : magLoad(nid)).then(function () { MAG_SEL = nid; renderMagazine(); window.scrollTo({ top: 0, behavior: "smooth" }); }).catch(function () {});
       });
     });
+    if (!MAG_SPY) { MAG_SPY = true; window.addEventListener("scroll", maSpy, { passive: true }); window.addEventListener("resize", maSpy); }
+    maSpy();
     magLive();
     if (!MAG_T) MAG_T = setInterval(magLive, 60000);
+  }
+  // הפרק הנוכחי בתפריט; גובה הכותרת הדביקה של האתר משתנה (טלפון/מחשב) ולכן נמדד
+  var MAG_SPY = false;
+  function maSpy() {
+    var el = document.getElementById("panel-magazine"), nav = el && el.querySelector(".ma-toc");
+    if (!nav || !nav.offsetParent) return;
+    var tb = document.querySelector(".topbar"), top = tb && getComputedStyle(tb).position === "sticky" ? tb.offsetHeight : 0;
+    if (el.style.getPropertyValue("--ma-top") !== top + "px") el.style.setProperty("--ma-top", top + "px");
+    var cur = null, line = top + nav.offsetHeight + 60;
+    nav.querySelectorAll("button").forEach(function (b) { var t = document.getElementById(b.dataset.go); if (t && t.getBoundingClientRect().top < line) cur = b; });
+    var was = nav.querySelector(".on");
+    if (was === cur) return;
+    if (was) { was.classList.remove("on"); was.removeAttribute("aria-current"); }
+    if (cur) {
+      cur.classList.add("on"); cur.setAttribute("aria-current", "true");
+      var r = cur.getBoundingClientRect(), n = nav.getBoundingClientRect();
+      nav.scrollBy({ left: r.left + r.width / 2 - n.left - n.width / 2 });
+    }
   }
   function magLive() {
     var rows = document.querySelectorAll("#panel-magazine .mg-liv");
@@ -1068,7 +1116,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np244";
+  var TA_VER = "np245";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
