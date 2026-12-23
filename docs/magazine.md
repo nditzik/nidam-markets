@@ -34,7 +34,9 @@
 | `numbers[4]` | `{v, label, sub, dir}` — `dir` "up"/"down" צובע; `v` עם סימן ומינוס אמיתי (−) |
 | `live[]` | `{sym, label}` — מחיר חי מ-Yahoo דרך ה-Worker, בדף הכתבה |
 | `brief[5]` | "בקצרה" — חמש שורות |
-| `sections[]` | `{h, paras[]}` — גוף הכתבה, פרק לכל כותרת |
+| `hero` | רשות (np245): גרף הפתיחה בדף הכתבה, `{title, groups[{name, rows[{l, v, t, est}]}], note}` — `est` = עמודה מפוספסת (תחזית), `t` = טקסט במקום המספר. בלי `hero` מוצגת `image`; בבית תמיד `image` |
+| `sections[]` | `{h, paras[], figure}` — פרק לכל כותרת. פסקה = טקסט, או `{h, t}` (כותרת משנה + טקסט), או `{split:[{h,t},{h,t}]}` (שני צדדים זה ליד זה) |
+| `sections[].figure` | רשות (np245): `{kind, after, title, sub, src, rows}`; `after` = אחרי כמה פסקאות. `bars` / `diverge`: rows `[{n, s, v, t}]` (v באחוזים, או `t` לטקסט אחר). `table`: `head[]`, rows `[שם, {v, s}, {v, s}]` |
 | `known[3]` | `{head, mark: ok/part/no, items[{t, src}]}` — "מה ידוע, מה דווח ומה מוכחש" |
 | `table` | `{title, head, rows[[יום, סגירה, שינוי, מה קרה]], chartSkip[], mark{d,label}, note}` — הגרף נבנה מהשורות; `chartSkip` = ימים שלא בגרף |
 | `timeline[]` | `{d, t, txt, src, url, key, top}` — `top` = מוצג ב"עיקרי האירועים"; `key` = מודגש |
@@ -61,6 +63,8 @@
 11. **גילוי:** כשהכתבה עוסקת ב-Anthropic (או בכל גוף שיש לעורך קשר אליו) — תג גילוי + פרק "גילוי" (גיליון 2).
 
 ## הקוד
+
+> **np245 (23.12.2026):** דף הכתבה נבנה מחדש (`.ma-*`, `renderMagazine`, `maGroups`, `maFig`, `maPara`, `maSpy`). כותרת בצורת "X: Y" (X עד 70 תווים) מתפצלת לכותרת ושורת משנה. בפסקאות לא לכתוב מספר עם סימן (+48%, −9.1) — הוא מתהפך; לכתוב "צמח ב-48%", "שלילי ב-9.1".
 
 `assets/app.js`, בלוק "np207 … מגזין סוף השבוע": `loadMagazine` (נקרא מ-loadLiveContent, רינדור מחדש רק כשהקבצים השתנו), `renderHomeMag`, `renderMagazine`, `magChart`, `magLive`. CSS: בלוק np207 בסוף `style.css` (`.mg-*`). `lint_advice.py` בודק את הגיליון הנוכחי ("מגזין סוף השבוע").
 
