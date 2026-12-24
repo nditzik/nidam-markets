@@ -5,6 +5,19 @@
   "reactions": {
     "days": [
       {
+        "date": "2026-12-23",
+        "label": "23.12",
+        "items": [
+          {
+            "ticker": "GSHD",
+            "name": "Goosehead Insurance, Inc. Class A",
+            "when": "after",
+            "status": "pending",
+            "logo": "data/earnings/logos/GSHD.png"
+          }
+        ]
+      },
+      {
         "date": "2026-12-22",
         "label": "22.12",
         "items": [
@@ -59,80 +72,6 @@
             "baseDate": "2026-12-17"
           }
         ]
-      },
-      {
-        "date": "2026-12-17",
-        "label": "17.12",
-        "items": [
-          {
-            "ticker": "MU",
-            "name": "Micron Technology, Inc.",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/MU.png",
-            "chg": -6.22,
-            "price": 806.37,
-            "reactDate": "2026-12-18",
-            "baseDate": "2026-12-17"
-          },
-          {
-            "ticker": "ACN",
-            "name": "Accenture Plc Class A",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/ACN.png",
-            "chg": -3.13,
-            "price": 213.98,
-            "reactDate": "2026-12-17",
-            "baseDate": "2026-12-16"
-          },
-          {
-            "ticker": "CTAS",
-            "name": "Cintas Corporation",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/CTAS.png",
-            "logoBg": "dark",
-            "chg": 3.58,
-            "price": 225.39,
-            "reactDate": "2026-12-17",
-            "baseDate": "2026-12-16"
-          },
-          {
-            "ticker": "NKE",
-            "name": "NIKE, Inc. Class B",
-            "when": "after",
-            "status": "final",
-            "logo": "data/earnings/logos/NKE.png",
-            "logoBg": "dark",
-            "chg": -6.65,
-            "price": 31.75,
-            "reactDate": "2026-12-18",
-            "baseDate": "2026-12-17"
-          },
-          {
-            "ticker": "GIS",
-            "name": "General Mills, Inc.",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/GIS.png",
-            "chg": 1.68,
-            "price": 30.8,
-            "reactDate": "2026-12-17",
-            "baseDate": "2026-12-16"
-          },
-          {
-            "ticker": "FDS",
-            "name": "FactSet Research Systems Inc.",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/FDS.png",
-            "chg": -2.38,
-            "price": 295.31,
-            "reactDate": "2026-12-17",
-            "baseDate": "2026-12-16"
-          }
-        ]
       }
     ]
   },
@@ -171,8 +110,15 @@
       "date": "2026-12-23",
       "dow": "רביעי",
       "label": "23.12",
-      "total": 0,
-      "companies": []
+      "total": 1,
+      "companies": [
+        {
+          "ticker": "GSHD",
+          "name": "Goosehead Insurance, Inc. Class A",
+          "when": "after",
+          "logo": "data/earnings/logos/GSHD.png"
+        }
+      ]
     },
     {
       "date": "2026-12-24",
@@ -193,7 +139,7 @@
     "CHRN": "2026-12-29"
   },
   "_meta": {
-    "updatedAt": "24/12/2026 10:31",
+    "updatedAt": "24/12/2026 10:46",
     "source": "tradingview"
   }
 }
