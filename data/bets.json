@@ -41,6 +41,15 @@
       "src": "Polymarket"
     },
     {
+      "key": "cpi_next",
+      "label": "אינפלציה שנתית — נתון הבא · יתפרסם 10.6",
+      "sub": "ההימור המוביל: תישאר מעל 2.0%",
+      "pct": 54,
+      "chg": null,
+      "src": "Kalshi",
+      "url": "https://kalshi.com/markets/kxcpiyoy"
+    },
+    {
       "key": "recession",
       "label": "מיתון בארה\"ב עד סוף 2026",
       "sub": "ההימור המוביל: לא יהיה מיתון",
@@ -167,6 +176,12 @@
         "pct": 100
       }
     ],
+    "cpi_next": [
+      {
+        "d": "2026-12-24",
+        "pct": 54
+      }
+    ],
     "recession": [
       {
         "d": "2026-12-17",
@@ -225,7 +240,7 @@
     ]
   },
   "_meta": {
-    "updatedAt": "24/12/2026 10:17",
+    "updatedAt": "24/12/2026 10:32",
     "source": "polymarket"
   }
 }
