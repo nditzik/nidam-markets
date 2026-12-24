@@ -130,7 +130,7 @@
     var el = document.getElementById("ticker");
     if (!el) return;
     fetchJSON("data/market.json")
-      .then(function (d) { TICKD = d; renderMarketTicker(el, d); refreshTickerLive(); if (INDD) { renderLead(); renderBreadthPeaks(); } })
+      .then(function (d) { TICKD = d; (d.items || []).forEach(function (i) { i.px0 = i.price; }); renderMarketTicker(el, d); refreshTickerLive(); if (INDD) { renderLead(); renderBreadthPeaks(); } })
       .catch(function () {});
   }
   /* עדכון חי כל דקה — Yahoo דרך ה-Worker (np193/np194) + הסורק של TradingView לחוזים ולדולר/שקל (CORS פתוח כ-simple request);
@@ -173,11 +173,20 @@
       var px = q.ext != null ? q.ext : q.price;
       return [px, q.prev ? (px / q.prev - 1) * 100 : q.chg];
     }
+    // np246 (24.12.2026, איציק): "הסגירה הקודמת" ש-Yahoo נותן ל-^VIX היא לפעמים של לפני יומיים. הבסיס = market.json
+    // (fetch_market.vix_prev): אותו יום מסחר → prev; ציטוט חי מיום מאוחר יותר → המחיר שבקובץ (הסגירה האחרונה).
+    function vixPick(q, it) {
+      if (!q || q.price == null) return null;
+      function day(t) { return new Date(t * 1000).toLocaleDateString("en-CA", { timeZone: "America/New_York" }); }
+      var b = null;
+      if (it && it.ts && q.t) b = day(q.t) === day(it.ts) ? it.prev : q.t > it.ts ? it.px0 : null;
+      return [q.price, b ? (q.price / b - 1) * 100 : q.chg];
+    }
     var onFail = reqs.filter(function (r) { return /america|BRN1|ES1/.test(JSON.stringify(r)); });
     reqs = reqs.filter(function (r) { return onFail.indexOf(r) < 0; });
     yqLive(Object.keys(YQK)).then(function (q) {
       Object.keys(YQK).forEach(function (s) {
-        var k = YQK[s], it = byKey[k], v = FUT[k] ? futPick(q[s]) : yqPick(q[s], ses, night && !Y_BACKUP[k]);
+        var k = YQK[s], it = byKey[k], v = FUT[k] ? futPick(q[s]) : k === "vix" ? vixPick(q[s], it) : yqPick(q[s], ses, night && !Y_BACKUP[k]);
         // np243: "אין עדיין עסקאות בפרה-מרקט" רק לתעודות (SPY/QQQ/IWM); מדדים, אג"ח, דולר וברנט — כמו קודם
         if (v && v[3] && !{ spy: 1, qqq: 1, iwm: 1 }[k]) { var qq = q[s]; v = qq.extChg != null ? [qq.ext, qq.extChg] : [qq.price, qq.chg]; }
         if (!it || !v || (Y_BACKUP[k] && sOk[k])) return;
@@ -1116,7 +1125,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np245";
+  var TA_VER = "np246";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
