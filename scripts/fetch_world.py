@@ -244,13 +244,36 @@ def changes(price, chg_1d, state, qdate, bars, prev_year):
 # (= השינוי של יום המסחר האחרון, וזה מה שהתאריך שליד המדד ממילא אומר).
 
 
+def keep_newer(key, ts, old, hours, days):
+    """24.12.2026 (איציק): Yahoo החזיר לת"א 35 ו-90 ציטוט של אתמול אחרי שכבר נתן את של היום (06:16, 06:31).
+    ציטוט ישן ממה ששמור — נשארת השורה הקיימת, עם מצב מסחר מחושב מחדש. מחזיר אותה, או None = להשתמש בחדש."""
+    o = old.get(key)
+    if not o or not o.get("ts") or not ts or ts >= o["ts"]:
+        return None
+    if o["ts"] > datetime.now(timezone.utc).timestamp() + 3600:
+        return None            # חותמת שמורה מהעתיד = שגויה; לא נתקעים עליה
+    st, he = session_state(o["ts"], hours, days)
+    return dict(o, state=st, stateHe=he)
+
+
 def main():
     items = []
+    old = {}
+    try:
+        with open(OUT, encoding="utf-8") as f:
+            old = {i["key"]: i for i in json.load(f).get("items", [])}
+    except (OSError, ValueError, KeyError):
+        pass
     for key, label, flag, sym, region, hours, days in MARKETS:
         try:
             price, chg, prev, spark, ts, goff = quote(sym)
             if price is None:
                 raise ValueError("no price")
+            kept = keep_newer(key, ts, old, hours, days)
+            if kept:
+                items.append(kept)
+                print(f"[keep] {label}: Yahoo החזיר ציטוט ישן יותר — נשאר {kept['price']} ({kept.get('at')})")
+                continue
             state, state_he = session_state(ts, hours, days)
             chg5 = ytd = None
             try:
@@ -275,7 +298,7 @@ def main():
                 "chg5d": round(chg5, 2) if chg5 is not None else None,
                 "chgYtd": round(ytd, 2) if ytd is not None else None,
                 "hours": list(effective_hours(hours, days)), "days": list(days),
-                "spark": spark, "state": state, "stateHe": state_he, "at": at,
+                "spark": spark, "state": state, "stateHe": state_he, "at": at, "ts": ts,
             })
             print(f"[ok] {label}: {price:,.2f} ({(chg or 0):+.2f}%) · 5d {chg5} · ytd {ytd} · {state_he} · {at}")
         except Exception as e:

@@ -64,12 +64,43 @@ def quote(sym):
     return price, chg, prev, spark, m.get("regularMarketTime")
 
 
-def _daily(sym, rng):
+def _chart(sym, rng):
     url = ("https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(sym) + "?interval=1d&range=" + rng)
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=15) as r:
-        res = json.loads(r.read().decode("utf-8"))["chart"]["result"][0]
-    return [c for c in res["indicators"]["quote"][0]["close"] if c is not None]
+        return json.loads(r.read().decode("utf-8"))["chart"]["result"][0]
+
+
+def _daily(sym, rng):
+    return [c for c in _chart(sym, rng)["indicators"]["quote"][0]["close"] if c is not None]
+
+
+def vix_prev(ts):
+    """סגירת ה-VIX של יום המסחר שלפני הציטוט (24.12.2026, איציק). chartPreviousClose של Yahoo ל-^VIX מחזיר
+    לפעמים את הסגירה של לפני יומיים (156 מ-790 ריצות מ-16.12; ב-22.12 הוצג ‎-0.23% כשה-VIX עלה 2.06%).
+    מקורות: הסגירות השמורות ב-history.json והנרות היומיים של Yahoo — התאריך המאוחר שלפני יום הציטוט;
+    באותו תאריך השמור גובר. אין אף אחד → None (נשאר מה ש-Yahoo נתן)."""
+    if not ts:
+        return None
+    qday = datetime.fromtimestamp(ts, NY).date()
+    best = None
+    try:
+        res = _chart("^VIX", "1mo")
+        for t, c in zip(res.get("timestamp") or [], res["indicators"]["quote"][0]["close"]):
+            d = datetime.fromtimestamp(t, NY).date()
+            if c is not None and d < qday and (best is None or d > best[0]):
+                best = (d, c)
+    except Exception as e:
+        print(f"[warn] vix daily: {e}")
+    try:
+        with open(os.path.join(os.path.dirname(OUT), "history.json"), encoding="utf-8") as f:
+            for r in json.load(f).get("days", []):
+                d = datetime.strptime(r["date"], "%Y-%m-%d").date()
+                if r.get("vix") and d < qday and (best is None or d >= best[0]):
+                    best = (d, r["vix"])
+    except Exception as e:
+        print(f"[warn] vix history: {e}")
+    return best[1] if best and (qday - best[0]).days <= 5 else None
 
 
 def vix_light(prev):
@@ -198,6 +229,12 @@ def main():
             price, chg, prev, spark, ts = quote(sym)
             if price is None:
                 raise ValueError("no price")
+            if key == "vix":
+                p = vix_prev(ts)
+                if p:
+                    if prev and abs(p - prev) > 0.015:
+                        print(f"[vix] סגירה קודמת {p} (Yahoo נתן {prev})")
+                    prev, chg = p, (price / p - 1) * 100
             items.append({
                 "key": key, "label": label,
                 "price": round(price, digits),
