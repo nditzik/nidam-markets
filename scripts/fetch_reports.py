@@ -166,11 +166,12 @@ def main():
         return 0
 
     # "מתי הדוח הופיע לראשונה" — נשמר בין ריצות, כדי שחדש שעולה ייכנס לראש הרשימה
-    prev_added = {}
+    prev_added, prev_rec = {}, {}
     if os.path.exists(OUT_JSON):
         try:
             with open(OUT_JSON, "r", encoding="utf-8") as f:
                 for r in json.load(f).get("reports", []):
+                    prev_rec[os.path.basename(r.get("file", ""))] = r
                     if r.get("added"):
                         prev_added[os.path.basename(r.get("file", ""))] = r["added"]
         except Exception:
@@ -183,7 +184,14 @@ def main():
         try:
             content = _get(RAW + name)
         except Exception as e:
-            print(f"[skip] {name}: {e}")
+            # כשל רגעי בהורדה: הרשומה הקודמת נשארת. אחרת הדוח נעלם לריצה אחת וחוזר עם added של היום,
+            # ומוצג ב"ניתוחים חדשים" כאילו עלה עכשיו (24.12.2026: AVGO, BSX, ORCL).
+            old_rec = prev_rec.get(local_name(name))
+            if old_rec and os.path.exists(os.path.join(OUT_DIR, local_name(name))):
+                reports.append(old_rec)
+                print(f"[keep] {name}: {e}")
+            else:
+                print(f"[skip] {name}: {e}")
             continue
         name = local_name(name)
         _m = re.search(r"(\d{4}-\d{2}-\d{2})", name)
