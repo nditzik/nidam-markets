@@ -167,7 +167,10 @@
     var Y_BACKUP = { usdils: 1 }, yOk = {}, sOk = {};
     // np241 (15.12.2026, איציק: "שוב החוזים לא נכונים" — +0.06% כשהם עלו ~0.7%): לחוזים אין פרה/אפטר/לילי —
     // הנר האחרון (ext) הוא פשוט המחיר העדכני, וה-extChg שלו מול מחיר של כמה דקות קודם. השינוי תמיד מול הסגירה הקודמת (prev).
-    var FUT = { es: 1, nq: 1 };
+    // np247 (24.12.2026, איציק: "SPY ו-QQQ אדומים, בפועל ירוק"): אחרי הסגירה הוצג השינוי של האפטר-מרקט מול סגירת היום
+    // (‎−0.11%‎) במקום יום המסחר (‎+0.79%‎). ברצועה אחרי הסגירה: מחיר הסגירה והשינוי היומי. ואותו כלל כמו החוזים
+    // (מול הסגירה הקודמת) גם לאג"ח, ברנט ודולר. פרה-מרקט ולילי — רק לתעודות.
+    var ETFQ = { spy: 1, qqq: 1, iwm: 1 };
     function futPick(q) {
       if (!q || q.price == null) return null;
       var px = q.ext != null ? q.ext : q.price;
@@ -186,9 +189,7 @@
     reqs = reqs.filter(function (r) { return onFail.indexOf(r) < 0; });
     yqLive(Object.keys(YQK)).then(function (q) {
       Object.keys(YQK).forEach(function (s) {
-        var k = YQK[s], it = byKey[k], v = FUT[k] ? futPick(q[s]) : k === "vix" ? vixPick(q[s], it) : yqPick(q[s], ses, night && !Y_BACKUP[k]);
-        // np243: "אין עדיין עסקאות בפרה-מרקט" רק לתעודות (SPY/QQQ/IWM); מדדים, אג"ח, דולר וברנט — כמו קודם
-        if (v && v[3] && !{ spy: 1, qqq: 1, iwm: 1 }[k]) { var qq = q[s]; v = qq.extChg != null ? [qq.ext, qq.extChg] : [qq.price, qq.chg]; }
+        var k = YQK[s], it = byKey[k], v = k === "vix" ? vixPick(q[s], it) : ETFQ[k] ? yqPick(q[s], ses === "post" ? "regular" : ses, night) : futPick(q[s]);
         if (!it || !v || (Y_BACKUP[k] && sOk[k])) return;
         it.nightY = !!v[2];
         it.pmNone = !!v[3];
@@ -207,10 +208,9 @@
             if (!it || yOk[key]) return;
             sOk[key] = 1;
             var px = v[1], chg = v[2];
-            // מניות/קרנות מחוץ לשעות המסחר — מחיר פרה/אפטר אם קיים
+            // מניות/קרנות לפני הפתיחה — מחיר פרה אם קיים; אחרי הסגירה — השינוי היומי (np247)
             if (v.length > 3) {
               if (ses === "pre" && v[4] != null) { px = v[3] != null ? v[3] : px; chg = v[4]; }
-              else if (ses === "post" && v[6] != null) { px = v[5] != null ? v[5] : px; chg = v[6]; }
             }
             if (px != null) it.price = px;
             if (chg != null) it.chg = Math.round(chg * 100) / 100;
@@ -1125,7 +1125,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np246";
+  var TA_VER = "np247";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
