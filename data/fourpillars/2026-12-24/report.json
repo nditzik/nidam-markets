@@ -1,0 +1,927 @@
+{
+ "tradeDay": "2026-12-24",
+ "meta": {
+  "tradeDay": "2026-12-24",
+  "subject": "Screeners – 25.12.2026",
+  "downloadedAt": "2026-12-25T04:24:00Z",
+  "files": {
+   "momentum": {
+    "src": "stocks-screener-4-technical-pillars-12-24-2026.csv",
+    "rows": 6
+   },
+   "phoenix": {
+    "src": "stocks-screener-phoenix-rising-12-24-2026.csv",
+    "rows": 2
+   },
+   "breakout": {
+    "src": "stocks-screener-breakout-candidates-12-24-2026.csv",
+    "rows": 10
+   }
+  },
+  "relayedAt": "2026-12-25T04:31:11Z"
+ },
+ "market": {
+  "spyDate": "2026-12-24",
+  "spy": 740.23,
+  "ma50": 738.61,
+  "ma20": 722.45,
+  "aboveMa50": true,
+  "meter": 66,
+  "meterDate": "2026-12-24",
+  "verdict": "השוק יציב — אך עם לחץ מכירות מצטבר, בזהירות",
+  "gate": "חיובי",
+  "vix": 14.82,
+  "vixState": "yellow",
+  "spxOffHigh": -4.96
+ },
+ "cats": {
+  "momentum": [
+   {
+    "sym": "AMC",
+    "name": "AMC Entertainment Holdings",
+    "industry": "Leisure & Recreation Services",
+    "last": 3.91,
+    "d5": 0.26,
+    "nh": 8.0,
+    "trend": "Buy",
+    "opPct": 100,
+    "opSide": "Buy",
+    "opRaw": "100% Buy",
+    "alpha": 119.79,
+    "rsi": 63.25,
+    "ma100": 2.97,
+    "offHi": -1.51,
+    "m1": 32.54,
+    "m3": 34.36,
+    "y1": 132.74,
+    "score": 92,
+    "checks": [
+     {
+      "label": "עוצמה > 50",
+      "state": "ok",
+      "value": "120"
+     },
+     {
+      "label": "חוות דעת קנייה ≥ 99%",
+      "state": "ok",
+      "value": "100% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "ok",
+    "flags": [
+     "מחיר מתחת ל-$5"
+    ],
+    "levels": {
+     "hi52": 3.97,
+     "ma100": 2.97,
+     "trigger": 3.97,
+     "triggerHe": "פריצת השיא 3.97 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (2.97)"
+    },
+    "rank": 1
+   },
+   {
+    "sym": "MGNI",
+    "name": "Magnite Inc",
+    "industry": "Internet - Software",
+    "last": 33.27,
+    "d5": 0.3,
+    "nh": 14.0,
+    "trend": "Buy",
+    "opPct": 100,
+    "opSide": "Buy",
+    "opRaw": "100% Buy",
+    "alpha": 108.94,
+    "rsi": 67.11,
+    "ma100": 25.79,
+    "offHi": -1.86,
+    "m1": 26.45,
+    "m3": 38.22,
+    "y1": 101.39,
+    "score": 91,
+    "checks": [
+     {
+      "label": "עוצמה > 50",
+      "state": "ok",
+      "value": "109"
+     },
+     {
+      "label": "חוות דעת קנייה ≥ 99%",
+      "state": "ok",
+      "value": "100% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "ok",
+    "flags": [],
+    "levels": {
+     "hi52": 33.9,
+     "ma100": 25.79,
+     "trigger": 33.9,
+     "triggerHe": "פריצת השיא 33.90 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (25.79)"
+    },
+    "rank": 2
+   },
+   {
+    "sym": "SAIL",
+    "name": "Sailpoint Inc",
+    "industry": "Internet - Software",
+    "last": 28.02,
+    "d5": 2.34,
+    "nh": 5.0,
+    "trend": "Buy",
+    "opPct": 100,
+    "opSide": "Buy",
+    "opRaw": "100% Buy",
+    "alpha": 70.82,
+    "rsi": 62.85,
+    "ma100": 21.0,
+    "offHi": -3.04,
+    "m1": 27.48,
+    "m3": 26.67,
+    "y1": 32.99,
+    "score": 89,
+    "checks": [
+     {
+      "label": "עוצמה > 50",
+      "state": "ok",
+      "value": "71"
+     },
+     {
+      "label": "חוות דעת קנייה ≥ 99%",
+      "state": "ok",
+      "value": "100% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "ok",
+    "flags": [],
+    "levels": {
+     "hi52": 28.9,
+     "ma100": 21.0,
+     "trigger": 28.9,
+     "triggerHe": "פריצת השיא 28.90 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (21.00)"
+    },
+    "rank": 3
+   },
+   {
+    "sym": "SEPN",
+    "name": "Septerna Inc",
+    "industry": "Medical - Biomedical",
+    "last": 55.0,
+    "d5": 2.38,
+    "nh": 11.0,
+    "trend": "Buy",
+    "opPct": 100,
+    "opSide": "Buy",
+    "opRaw": "100% Buy",
+    "alpha": 115.54,
+    "rsi": 68.92,
+    "ma100": 42.69,
+    "offHi": -0.87,
+    "m1": 23.32,
+    "m3": 44.24,
+    "y1": 86.63,
+    "score": 87,
+    "checks": [
+     {
+      "label": "עוצמה > 50",
+      "state": "ok",
+      "value": "116"
+     },
+     {
+      "label": "חוות דעת קנייה ≥ 99%",
+      "state": "ok",
+      "value": "100% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "ok",
+    "flags": [],
+    "levels": {
+     "hi52": 55.48,
+     "ma100": 42.69,
+     "trigger": 55.48,
+     "triggerHe": "פריצת השיא 55.48 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (42.69)"
+    },
+    "rank": 4
+   },
+   {
+    "sym": "UPBD",
+    "name": "Upbound Group Inc",
+    "industry": "Finance - Leasing Companies",
+    "last": 30.83,
+    "d5": -2.9,
+    "nh": 11.0,
+    "trend": "Buy",
+    "opPct": 100,
+    "opSide": "Buy",
+    "opRaw": "100% Buy",
+    "alpha": 93.54,
+    "rsi": 57.12,
+    "ma100": 21.52,
+    "offHi": -9.46,
+    "m1": 14.25,
+    "m3": 94.23,
+    "y1": 74.55,
+    "score": 87,
+    "checks": [
+     {
+      "label": "עוצמה > 50",
+      "state": "ok",
+      "value": "94"
+     },
+     {
+      "label": "חוות דעת קנייה ≥ 99%",
+      "state": "ok",
+      "value": "100% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "ok",
+    "flags": [],
+    "levels": {
+     "hi52": 34.05,
+     "ma100": 21.52,
+     "trigger": 34.05,
+     "triggerHe": "פריצת השיא 34.05 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (21.52)"
+    },
+    "rank": 5
+   },
+   {
+    "sym": "PUBM",
+    "name": "Pubmatic Inc Cl A",
+    "industry": "Internet - Software",
+    "last": 24.85,
+    "d5": 1.51,
+    "nh": 12.0,
+    "trend": "Buy",
+    "opPct": 100,
+    "opSide": "Buy",
+    "opRaw": "100% Buy",
+    "alpha": 157.19,
+    "rsi": 70.64,
+    "ma100": 18.55,
+    "offHi": -0.48,
+    "m1": 27.7,
+    "m3": 33.96,
+    "y1": 175.8,
+    "score": 80,
+    "checks": [
+     {
+      "label": "עוצמה > 50",
+      "state": "ok",
+      "value": "157"
+     },
+     {
+      "label": "חוות דעת קנייה ≥ 99%",
+      "state": "ok",
+      "value": "100% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "ok",
+    "flags": [
+     "מד חום 71 — חם מדי, מהר מדי"
+    ],
+    "levels": {
+     "hi52": 24.97,
+     "ma100": 18.55,
+     "trigger": 24.97,
+     "triggerHe": "פריצת השיא 24.97 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (18.55)"
+    },
+    "rank": 6
+   }
+  ],
+  "breakout": [
+   {
+    "sym": "GE",
+    "name": "GE Aerospace",
+    "industry": "Aerospace - Defense",
+    "last": 360.12,
+    "d5": 28.27,
+    "nh": 10.0,
+    "trend": "Buy",
+    "opPct": 56,
+    "opSide": "Buy",
+    "opRaw": "56% Buy",
+    "alpha": 17.84,
+    "rsi": 63.56,
+    "ma100": 328.87,
+    "offHi": -7.39,
+    "m1": 13.23,
+    "m3": 12.61,
+    "y1": 13.69,
+    "score": 93,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "18"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "ok",
+      "value": "56% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "ok",
+    "flags": [],
+    "levels": {
+     "hi52": 388.86,
+     "ma100": 328.87,
+     "trigger": 388.86,
+     "triggerHe": "פריצת השיא 388.86 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (328.87)"
+    },
+    "rank": 1
+   },
+   {
+    "sym": "FSS",
+    "name": "Federal Signal Corp",
+    "industry": "Auto - Domestic",
+    "last": 124.64,
+    "d5": 2.81,
+    "nh": 8.0,
+    "trend": "Buy",
+    "opPct": 56,
+    "opSide": "Buy",
+    "opRaw": "56% Buy",
+    "alpha": 12.4,
+    "rsi": 63.66,
+    "ma100": 117.08,
+    "offHi": -7.34,
+    "m1": 9.32,
+    "m3": 10.52,
+    "y1": 9.15,
+    "score": 91,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "12"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "ok",
+      "value": "56% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "ok",
+    "flags": [],
+    "levels": {
+     "hi52": 134.51,
+     "ma100": 117.08,
+     "trigger": 134.51,
+     "triggerHe": "פריצת השיא 134.51 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (117.08)"
+    },
+    "rank": 2
+   },
+   {
+    "sym": "NXDR",
+    "name": "Nextdoor Holdings Inc.",
+    "industry": "Internet - Software",
+    "last": 2.69,
+    "d5": 0.13,
+    "nh": 16.0,
+    "trend": "Buy",
+    "opPct": 72,
+    "opSide": "Buy",
+    "opRaw": "72% Buy",
+    "alpha": 36.77,
+    "rsi": 66.13,
+    "ma100": 2.36,
+    "offHi": -6.43,
+    "m1": 33.83,
+    "m3": 11.16,
+    "y1": 23.39,
+    "score": 83,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "37"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "warn",
+      "value": "72% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "warn",
+    "flags": [
+     "מחיר מתחת ל-$5"
+    ],
+    "levels": {
+     "hi52": 2.87,
+     "ma100": 2.36,
+     "trigger": 2.87,
+     "triggerHe": "פריצת השיא 2.87 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (2.36)"
+    },
+    "rank": 3
+   },
+   {
+    "sym": "ARLO",
+    "name": "Arlo Technologies Inc",
+    "industry": "Internet - Software",
+    "last": 14.57,
+    "d5": 0.04,
+    "nh": 9.0,
+    "trend": "Buy",
+    "opPct": 72,
+    "opSide": "Buy",
+    "opRaw": "72% Buy",
+    "alpha": -1.25,
+    "rsi": 58.68,
+    "ma100": 13.31,
+    "offHi": -13.74,
+    "m1": 15.45,
+    "m3": 11.9,
+    "y1": 3.85,
+    "score": 75,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "-1"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "warn",
+      "value": "72% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "warn",
+    "flags": [],
+    "levels": {
+     "hi52": 16.89,
+     "ma100": 13.31,
+     "trigger": 16.89,
+     "triggerHe": "פריצת השיא 16.89 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (13.31)"
+    },
+    "rank": 4
+   },
+   {
+    "sym": "ALTG",
+    "name": "Alta Equipment Group Inc",
+    "industry": "Machinery - General Industrial",
+    "last": 7.6,
+    "d5": -0.04,
+    "nh": 8.0,
+    "trend": "Buy",
+    "opPct": 80,
+    "opSide": "Buy",
+    "opRaw": "80% Buy",
+    "alpha": 17.07,
+    "rsi": 58.18,
+    "ma100": 6.43,
+    "offHi": -12.54,
+    "m1": 23.78,
+    "m3": 30.58,
+    "y1": 61.7,
+    "score": 74,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "17"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "warn",
+      "value": "80% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "warn",
+    "flags": [],
+    "levels": {
+     "hi52": 8.69,
+     "ma100": 6.43,
+     "trigger": 8.69,
+     "triggerHe": "פריצת השיא 8.69 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (6.43)"
+    },
+    "rank": 5
+   },
+   {
+    "sym": "DMRA",
+    "name": "Damora Therapeutics Inc",
+    "industry": "Medical - Biomedical",
+    "last": 34.99,
+    "d5": 1.03,
+    "nh": 11.0,
+    "trend": "Buy",
+    "opPct": 56,
+    "opSide": "Buy",
+    "opRaw": "56% Buy",
+    "alpha": 33.64,
+    "rsi": 74.44,
+    "ma100": 25.53,
+    "offHi": -8.7,
+    "m1": 39.29,
+    "m3": 72.62,
+    "y1": 18.65,
+    "score": 67,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "34"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "ok",
+      "value": "56% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "ok",
+    "flags": [
+     "מד חום 74 — חם מדי, מהר מדי"
+    ],
+    "levels": {
+     "hi52": 38.32,
+     "ma100": 25.53,
+     "trigger": 38.32,
+     "triggerHe": "פריצת השיא 38.32 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (25.53)"
+    },
+    "rank": 6
+   },
+   {
+    "sym": "SGMT",
+    "name": "Sagimet Biosciences Inc Series A",
+    "industry": "Medical - Biomedical",
+    "last": 10.01,
+    "d5": -0.64,
+    "nh": 7.0,
+    "trend": "Buy",
+    "opPct": 72,
+    "opSide": "Buy",
+    "opRaw": "72% Buy",
+    "alpha": 45.46,
+    "rsi": 48.42,
+    "ma100": 9.99,
+    "offHi": -12.57,
+    "m1": -0.6,
+    "m3": 9.88,
+    "y1": 65.18,
+    "score": 63,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "45"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "warn",
+      "value": "72% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "warn",
+    "flags": [
+     "מד חום 48 — המגמה עוד לא מאושרת"
+    ],
+    "levels": {
+     "hi52": 11.45,
+     "ma100": 9.99,
+     "trigger": 11.45,
+     "triggerHe": "פריצת השיא 11.45 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (9.99)"
+    },
+    "rank": 7
+   },
+   {
+    "sym": "CLF",
+    "name": "Cleveland-Cliffs Inc",
+    "industry": "Steel - Producers",
+    "last": 13.65,
+    "d5": 2.71,
+    "nh": 7.0,
+    "trend": "Buy",
+    "opPct": 72,
+    "opSide": "Buy",
+    "opRaw": "72% Buy",
+    "alpha": 11.26,
+    "rsi": 65.38,
+    "ma100": 12.17,
+    "offHi": -11.07,
+    "m1": 24.54,
+    "m3": 9.2,
+    "y1": -0.73,
+    "score": 63,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "ok",
+      "value": "11"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "warn",
+      "value": "72% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "warn",
+    "flags": [],
+    "levels": {
+     "hi52": 15.35,
+     "ma100": 12.17,
+     "trigger": 15.35,
+     "triggerHe": "פריצת השיא 15.35 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (12.17)"
+    },
+    "rank": 8
+   },
+   {
+    "sym": "CBIO",
+    "name": "Crescent Biopharma Inc",
+    "industry": "Medical - Biomedical",
+    "last": 21.3,
+    "d5": -2.58,
+    "nh": 5.0,
+    "trend": "Buy",
+    "opPct": 40,
+    "opSide": "Buy",
+    "opRaw": "40% Buy",
+    "alpha": -9.82,
+    "rsi": 53.88,
+    "ma100": 16.66,
+    "offHi": -22.29,
+    "m1": 58.36,
+    "m3": 49.58,
+    "y1": 72.19,
+    "score": 63,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "fail",
+      "value": "-10"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "ok",
+      "value": "40% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "fail",
+    "flags": [],
+    "levels": {
+     "hi52": 27.41,
+     "ma100": 16.66,
+     "trigger": 27.41,
+     "triggerHe": "פריצת השיא 27.41 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (16.66)"
+    },
+    "rank": 9
+   },
+   {
+    "sym": "STOK",
+    "name": "Stoke Therapeutics Inc",
+    "industry": "Medical - Biomedical",
+    "last": 33.12,
+    "d5": -1.48,
+    "nh": 4.0,
+    "trend": "Buy",
+    "opPct": 56,
+    "opSide": "Buy",
+    "opRaw": "56% Buy",
+    "alpha": -9.65,
+    "rsi": 50.38,
+    "ma100": 29.6,
+    "offHi": -17.65,
+    "m1": 0.85,
+    "m3": 30.96,
+    "y1": 2.95,
+    "score": 62,
+    "checks": [
+     {
+      "label": "עוצמה בין 5- ל-50",
+      "state": "fail",
+      "value": "-10"
+     },
+     {
+      "label": "חוות דעת קנייה 30–80% (אידיאלי 40–70)",
+      "state": "ok",
+      "value": "56% Buy"
+     },
+     {
+      "label": "קו המגמה בקנייה",
+      "state": "ok",
+      "value": "Buy"
+     }
+    ],
+    "status": "fail",
+    "flags": [],
+    "levels": {
+     "hi52": 40.22,
+     "ma100": 29.6,
+     "trigger": 40.22,
+     "triggerHe": "פריצת השיא 40.22 בנפח",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (29.60)"
+    },
+    "rank": 10
+   }
+  ],
+  "phoenix": [
+   {
+    "sym": "BSX",
+    "name": "Boston Scientific Corp",
+    "industry": "Medical Products",
+    "last": 47.05,
+    "d5": 1.71,
+    "nh": 8.0,
+    "trend": "Buy",
+    "opPct": 8,
+    "opSide": "Sell",
+    "opRaw": "8% Sell",
+    "alpha": -43.04,
+    "rsi": 63.62,
+    "ma100": 45.34,
+    "offHi": -53.37,
+    "m1": 6.59,
+    "m3": 5.3,
+    "y1": -51.06,
+    "score": 82,
+    "checks": [
+     {
+      "label": "עוצמה מתחת ל-50",
+      "state": "ok",
+      "value": "-43"
+     },
+     {
+      "label": "חוות דעת מכירה",
+      "state": "ok",
+      "value": "8% Sell"
+     },
+     {
+      "label": "קו המגמה בקנייה (המפתח)",
+      "state": "ok",
+      "value": "Buy"
+     },
+     {
+      "label": "מעל ממוצע 100 (תנאי התבנית)",
+      "state": "ok",
+      "value": "47.05 מול 45.34"
+     }
+    ],
+    "status": "ok",
+    "flags": [
+     "53% מתחת לשיא 52 שבועות"
+    ],
+    "levels": {
+     "hi52": 100.9,
+     "ma100": 45.34,
+     "trigger": 45.34,
+     "triggerHe": "מחיר הסגירה מעל ממוצע 100 (45.34)",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (45.34)"
+    },
+    "rank": 1
+   },
+   {
+    "sym": "BHR",
+    "name": "Braemar Hotels & Resorts Inc",
+    "industry": "REIT - Equity Trust Other",
+    "last": 1.87,
+    "d5": 0.18,
+    "nh": 6.0,
+    "trend": "Buy",
+    "opPct": 8,
+    "opSide": "Sell",
+    "opRaw": "8% Sell",
+    "alpha": -29.1,
+    "rsi": 57.42,
+    "ma100": 1.7138,
+    "offHi": -41.38,
+    "m1": 33.57,
+    "m3": 9.36,
+    "y1": -35.07,
+    "score": 78,
+    "checks": [
+     {
+      "label": "עוצמה מתחת ל-50",
+      "state": "ok",
+      "value": "-29"
+     },
+     {
+      "label": "חוות דעת מכירה",
+      "state": "ok",
+      "value": "8% Sell"
+     },
+     {
+      "label": "קו המגמה בקנייה (המפתח)",
+      "state": "ok",
+      "value": "Buy"
+     },
+     {
+      "label": "מעל ממוצע 100 (תנאי התבנית)",
+      "state": "ok",
+      "value": "1.87 מול 1.71"
+     }
+    ],
+    "status": "ok",
+    "flags": [
+     "41% מתחת לשיא 52 שבועות",
+     "מחיר מתחת ל-$5"
+    ],
+    "levels": {
+     "hi52": 3.19,
+     "ma100": 1.7138,
+     "trigger": 1.7138,
+     "triggerHe": "מחיר הסגירה מעל ממוצע 100 (1.71)",
+     "stopHe": "התבנית מתבטלת בסגירה מתחת לממוצע 100 (1.71)"
+    },
+    "rank": 2
+   }
+  ]
+ },
+ "total": 18,
+ "passed": 16,
+ "builtAt": "2026-12-25T04:31:11Z",
+ "notesAt": null,
+ "featured": [
+  "AMC",
+  "GE",
+  "BSX",
+  "MGNI",
+  "FSS"
+ ]
+}
