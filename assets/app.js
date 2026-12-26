@@ -763,6 +763,35 @@
     }).catch(function () {});
   }
   function magLoad(id) { return fetchJSON("data/magazine/" + encodeURIComponent(id) + ".json").then(function (a) { MAGA[id] = a; return a; }); }
+  /* np249 (26.12.2026, איציק: "חסר מידע כללי… שום חדשות או חידושים ופרשנויות"): הפינה "מעבר למספרים" —
+     3–4 סיפורים ביום מ-data/stories.json (גרוק אוסף, רוטינת הבוקר כותבת; scripts/stories.py + prompts/stories.md).
+     מחשב: עמודות פתוחות. טלפון: הסיפור הראשון פתוח והשאר נפתחים בלחיצה. ישן מ-3 ימים — לא מוצג. */
+  var STOR_SIG = "";
+  function renderStories(d) {
+    var el = document.getElementById("home-stories");
+    if (!el) return;
+    var age = d && d.date ? (Date.parse(ilNowParts().iso) - Date.parse(d.date)) / 864e5 : 99;
+    if (!d || !(d.items || []).length || age > 3) { el.hidden = true; el.innerHTML = ""; STOR_SIG = ""; return; }
+    var sg = contentSig(d);
+    if (sg === STOR_SIG) return;   // לא לסגור סיפור שהקורא פתח
+    STOR_SIG = sg;
+    var dt = d.date.split("-"), day = ["ראשון", "שני", "שלישי", "רביעי", "חמישי", "שישי", "שבת"][new Date(d.date + "T12:00:00Z").getUTCDay()];
+    var phone = window.matchMedia("(max-width: 700px)").matches;
+    el.innerHTML = panHd("מעבר למספרים", '<span class="mute">' + (day === "שבת" ? "" : "יום ") + day + ' <span class="num" dir="ltr">' + (+dt[2]) + "." + (+dt[1]) + "</span></span>") +
+      '<div class="bs-g">' + d.items.map(function (x, i) {
+        var url = /^https?:\/\//.test(x.url || "") ? x.url : "";
+        return '<details class="bs-c"' + (!phone || !i ? " open" : "") + '><summary><span class="bs-k">' + esc(x.kind) + "</span><h3>" + bidiHe(x.title) + "</h3></summary>" +
+          "<p>" + bidiHe(x.what) + '</p><p class="bs-w"><b>למה זה חשוב</b>' + bidiHe(x.why) + "</p>" +
+          '<p class="bs-o"><b>מה עוד לא ידוע:</b> ' + bidiHe(x.open) + "</p>" +
+          '<div class="bs-f">' + esc(x.status) + " · מקור: " + (url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer nofollow">' + bidiHe(x.srcLabel) + "</a>" : bidiHe(x.srcLabel)) + "</div></details>";
+      }).join("") + "</div>";
+    el.querySelectorAll("summary").forEach(function (s) {
+      s.addEventListener("click", function (e) { if (!window.matchMedia("(max-width: 700px)").matches && s.parentNode.open) e.preventDefault(); });
+    });
+    el.hidden = false;
+  }
+  function loadStories() { fetchJSON("data/stories.json").then(renderStories).catch(function () {}); }
+
   function loadMagazine() {
     fetchJSON("data/magazine/index.json").then(function (ix) {
       if (!ix || !ix.current) throw new Error("empty");
@@ -1125,7 +1154,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np248";
+  var TA_VER = "np249";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
@@ -6240,6 +6269,7 @@
       fetchJSON("data/morning.json")
         .then(function (d) { if (!freshD("morning", d)) return; MORND = d; renderMorning(document.getElementById("panel-morning"), d); renderNewsSiblings(); renderHomeBriefing(); noteSig("morning", d); })
         .catch(function () { if (!("morning" in DAILY_SIGS)) emptyPanel(document.getElementById("panel-morning"), "📊", "Barchart — בקרוב", ""); });
+      loadStories();    // np249: "מעבר למספרים" בבית
       loadMagazine();   // np207: מגזין סוף השבוע (הבית + חדשות › מגזין)
       Promise.all([fetchJSON("data/econ.json"), fetchJSON("data/special_events.json").catch(function () { return null; })])
         .then(function (r) { if (!freshD("econ", r)) return; ECON = withSpecialEvents(r[0], r[1]); renderEcon(); refreshLeadAgenda(); renderHomeCal(); if (EARN) renderWeekCal(document.getElementById("weekcal-body"), EARN); })

@@ -3191,3 +3191,23 @@ b.ta-mid, :root:not([data-theme="light"]) b.ta-mid { color: var(--text-soft); }
 
 /* np248: הסבר מתחת ל"סקטורים מול S&P" בבית */
 .bd-gap { margin: 0 0 6px; font-size: 13px; line-height: 1.5; color: var(--text-soft); }
+
+/* np249: "מעבר למספרים" בבית */
+#panel-home .bs { grid-column: span 12; }
+#panel-home .bs[hidden] { display: none; }
+.bs-g { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+.bs-c { padding: 16px 18px; border-inline-start: 1px solid var(--border); min-width: 0; }
+.bs-c:first-child { border-inline-start: 0; }
+.bs-c summary { list-style: none; cursor: default; } .bs-c summary::-webkit-details-marker { display: none; }
+.bs-k { font-size: 13px; font-weight: 600; color: var(--text-soft); }
+.bs-c h3 { margin: 4px 0 8px; font-size: 19px; line-height: 1.3; font-weight: 700; font-family: inherit; text-wrap: balance; }
+.bs-c p { margin: 0 0 10px; font-size: 15px; line-height: 1.6; }
+.bs-w { background: var(--surface-2); border-radius: var(--radius-sm); padding: 10px 12px; } .bs-w b { display: block; font-size: 13px; }
+.bs-o { color: var(--text-soft); } .bs-f { font-size: 13px; color: var(--text-3); } .bs-f a { color: var(--accent); }
+@media (max-width: 1160px) and (min-width: 701px) { .bs-g { grid-template-columns: 1fr 1fr; } .bs-c:nth-child(odd) { border-inline-start: 0; } .bs-c:nth-child(n+3) { border-top: 1px solid var(--border); } }
+@media (max-width: 700px) {
+  .bs-g { display: block; } .bs-c { border-inline-start: 0; border-top: 1px solid var(--border); padding: 14px; } .bs-c:first-child { border-top: 0; }
+  .bs-c summary { cursor: pointer; min-height: 44px; } .bs-c h3 { font-size: 18px; } .bs-c:not([open]) h3 { margin-bottom: 0; }
+  .bs-c h3::after { content: ""; display: inline-block; width: 8px; height: 8px; margin-inline-start: 9px; vertical-align: 3px; border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  .bs-c[open] h3::after { transform: rotate(-135deg); vertical-align: -2px; }
+}
