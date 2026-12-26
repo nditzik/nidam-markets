@@ -1,0 +1,46 @@
+Rotation data pull - 2026-12-26 (Saturday)
+Last trading day expected: 2026-12-24 (Thursday; Friday 2026-12-25 was Christmas, US market closed)
+Source: Barchart.com
+Drive folder: Rotation/2026-12-26
+
+=== Files (name | data rows | last-row date) ===
+hist_CLG27.csv | 519 | 2026-12-24 | earliest 2024-12-02 | OK
+hist_DXY.csv | 519 | 2026-12-25 | earliest 2024-12-26 | EXCEPTION (newest row is 2026-12-25, not 2026-12-24)
+hist_GCG27.csv | 459 | 2026-12-24 | earliest 2025-02-28 | OK (contract history starts 2025-02-28, shorter than 2 years)
+hist_SPX.csv | 519 | 2026-12-25 | earliest 2024-12-03 | EXCEPTION (newest row is 2026-12-25 holiday placeholder: unchanged price, 0 volume)
+hist_SRCD.csv | 519 | 2026-12-24 | earliest 2024-11-29 | OK
+hist_SRCS.csv | 519 | 2026-12-24 | earliest 2024-11-29 | OK
+hist_SREN.csv | 519 | 2026-12-24 | earliest 2024-11-29 | OK
+hist_SRFI.csv | 519 | 2026-12-24 | earliest 2024-11-29 | OK
+hist_SRHC.csv | 519 | 2026-12-24 | earliest 2024-11-29 | OK
+hist_SRIN.csv | 519 | 2026-12-24 | earliest 2024-11-29 | OK
+hist_SRIT.csv | 519 | 2026-12-24 | earliest 2024-11-29 | OK
+hist_SRMA.csv | 519 | 2026-12-24 | earliest 2024-11-29 | OK
+hist_SRRE.csv | 519 | 2026-12-24 | earliest 2024-11-29 | OK
+hist_SRTS.csv | 519 | 2026-12-24 | earliest 2024-11-29 | OK
+hist_SRUT.csv | 519 | 2026-12-24 | earliest 2024-11-29 | OK
+hist_TNX.csv | 519 | 2026-12-25 | earliest 2024-12-06 | EXCEPTION (newest row is 2026-12-25 holiday placeholder: unchanged price, 0 volume)
+breadth.csv | 12 | 2026-12-24 (page dated Fri, Dec 25th, 2026) | OK (12 rows required)
+industry-group-rankings.csv | 166 | as of 12-25-2026 (Barchart footer) | OK (~170 expected)
+heatmap.csv | 166 | 2026-12-24 (heat map page dated Fri, Dec 25th, 2026; 1-Month range, 10+ stocks filter on) | OK (~170 expected)
+manifest.txt | this file | uploaded last
+
+=== Checks ===
+13 of 16 hist files: newest data row = 2026-12-24 (last trading day of the week; Thursday, because Friday 2026-12-25 was Christmas).
+hist_SPX.csv, hist_TNX.csv and hist_DXY.csv: newest data row = 2026-12-25. Files kept exactly as downloaded from Barchart; the 2026-12-25 rows were not removed.
+breadth.csv: 12 rows. heatmap.csv: 166 rows. industry-group-rankings.csv: 166 rows.
+heatmap.csv and industry-group-rankings.csv list the same 166 names.
+
+=== Contracts ===
+WTI oil: CLG27 (Feb '27; expires 01/20/27). Still the front contract. Same file name as last week: hist_CLG27.csv.
+Gold: GCG27 (Feb '27; expires 02/24/27). GCZ26 (Dec '26) expires 12/29/26, which is within the next 5 trading days, so the front contract rolled from GCZ26 to GCG27. File name changes from hist_GCZ26.csv to hist_GCG27.csv.
+
+=== Notes ===
+- hist files: Daily, 2 Years, Barchart Download button; newest row first, Barchart footer line kept as-is.
+- industry-group-rankings.csv: downloaded via Barchart's download link on the Industry Rankings page (https://www.barchart.com/stocks/sectors/industry-rankings); footer as of 12-25-2026 10:11pm CST. The /stocks/sectors/rankings URL shows Major Market Sectors and has no download link.
+- breadth.csv: page text of 'Percentage Of Large Cap Stocks Above Their Moving Averages' on stocks/market-performance.
+- heatmap.csv: page text from stocks/sectors/industry-heat-map, 1-Month range, 'Only show Industries with 10 or more Stocks' checked; all rows kept, no filtering.
+
+=== Missing / exceptions ===
+- hist_SPX.csv, hist_TNX.csv and hist_DXY.csv newest row date is 2026-12-25 instead of the last trading day 2026-12-24.
+- Gold contract roll changes the file name hist_GCZ26.csv -> hist_GCG27.csv.
