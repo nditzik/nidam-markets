@@ -118,6 +118,9 @@ def targets():
         st = load(os.path.join(DATA, "magazine", "%s.json" % mg["current"]))
         if st:
             out.append(("מגזין סוף השבוע", {k: st.get(k) for k in ("title", "dek", "brief", "sections", "known", "numbers", "next", "questions", "thirdParty", "tags")}, None))
+    ds = load(os.path.join(DATA, "stories.json"))   # "מעבר למספרים" בבית
+    if ds:
+        out.append(("מעבר למספרים", ds.get("items"), None))
     for f, lab in (("earnings_prep_notes.json", "לקראת הדוח"), ("earnings_review_notes.json", "אחרי הדוח")):
         x = load(os.path.join(DATA, f))
         if x:
