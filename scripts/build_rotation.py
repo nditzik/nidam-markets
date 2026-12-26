@@ -24,7 +24,7 @@ import os
 import re
 import sys
 from datetime import date, datetime, timezone, timedelta
-from nyse_days import last_trading
+from nyse_days import is_trading, last_trading
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -60,6 +60,9 @@ def folder(d):
 
 
 def load_hist(path):
+    """שורות (תאריך, סגירה). ב-S&P 500 ובסקטורים — רק ימי מסחר: Barchart הוסיף ל-SPX שורה ליום חג
+    (25.12.2026, אותה סגירה, 0%) וה-check דחה את כל המייל. מאקרו (TNX/DXY/חוזים) — כמו שהגיע."""
+    equity = os.path.basename(path)[5:-4] in ["SPX"] + SECTOR_SYMS
     rows = []
     with open(path, encoding="utf-8-sig") as f:
         for r in csv.DictReader(f):
@@ -67,7 +70,10 @@ def load_hist(path):
             if not re.match(r"\d{4}-\d{2}-\d{2}$", t):
                 continue      # שורת footer "Downloaded from Barchart..."
             try:
-                rows.append((date.fromisoformat(t), float(r["Latest"])))
+                dt = date.fromisoformat(t)
+                if equity and not is_trading(dt):
+                    continue
+                rows.append((dt, float(r["Latest"])))
             except (KeyError, ValueError):
                 continue
     rows.sort()
