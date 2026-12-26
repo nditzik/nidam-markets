@@ -11,6 +11,11 @@ build_sector_rs.py — חוזק יחסי של 11 סקטורי S&P מול המד�
 
 rs5  = (ETF היום ÷ ETF לפני 5 ימי מסחר − 1) − (SPY היום ÷ SPY לפני 5 ימי מסחר − 1), באחוזים.
 rs20 = אותו דבר על 20 ימי מסחר. d1 = השינוי היומי של התעודה והפער היומי מול SPY (לחלונית).
+np248 (26.12.2026, איציק: "מצד אחד הטכנולוגיה עלתה ומצד שני ירדה"): התעודה יורדת ביום חלוקת הדיבידנד ויש לה תקרת
+משקל, ולכן XLK הראתה ירידה בשבוע שמדד הסקטור של S&P (ודוח הסקטורים) עלה. מאז הבסיס = מדדי הסקטור הרשמיים
+(data/rotation/<D>/hist_SR*.csv, מהמייל של שבת) מול SPX, ואחרי התאריך האחרון שם — התשואה היומית של התעודות
+משורשרת עליהם. official = התאריך האחרון עם מדד רשמי; בלי קבצים תקינים — תעודות בלבד, כמו קודם.
+
 פלט: data/sector_rs.json {source, spy, date, days:[{date, rs:{IT:[rs5,rs20],…}, d1:{IT:[chg,rel],…}}]}
 — 60 ימי המסחר האחרונים, בדיוק המבנה ש-history.json.days[].rs נתן לגלגל (קוד הסקטור כמפתח).
 """
@@ -24,6 +29,8 @@ BARS = os.path.join(ROOT, "data", "bars")
 OUT = os.path.join(ROOT, "data", "sector_rs.json")
 ETF = {"XLK": "IT", "XLF": "FIN", "XLV": "HC", "XLY": "CD", "XLC": "COM", "XLI": "IND",
        "XLP": "CS", "XLE": "ENE", "XLB": "MAT", "XLU": "UTL", "XLRE": "RE"}
+INDEX = {"SRIT": "XLK", "SRFI": "XLF", "SRHC": "XLV", "SRCD": "XLY", "SRTS": "XLC", "SRIN": "XLI",
+         "SRCS": "XLP", "SREN": "XLE", "SRMA": "XLB", "SRUT": "XLU", "SRRE": "XLRE", "SPX": "SPY"}
 SPY = "SPY"
 DAYS = 60
 
@@ -50,6 +57,39 @@ def ret(c, dates, i, n):
     return (a / b - 1) * 100 if a and b else None
 
 
+def official(dates, need):
+    """{ETF: {תאריך: סגירת המדד הרשמי}} + התאריך האחרון, מהתיקייה החדשה ביותר ב-data/rotation.
+    הכל או כלום: חסר סקטור, או יום מסחר חסר ב-need הימים שלפני התאריך האחרון → (None, None)."""
+    try:
+        import build_rotation as r
+        folders = sorted(x for x in os.listdir(os.path.join(ROOT, "data", "rotation")) if x[:2] == "20")
+    except Exception:
+        return None, None
+    for f in reversed(folders[-3:]):
+        try:
+            files = r.hist_files(f)
+            got = {etf: {str(d): c for d, c in r.load_hist(files[s])} for s, etf in INDEX.items()}
+        except Exception:
+            continue
+        end = min(max(c) for c in got.values())
+        past = [d for d in dates if d <= end][-need:]
+        if past and past[-1] == end and all(d in c for c in got.values() for d in past):
+            return got, end
+    return None, None
+
+
+def splice(etf, idx, dates, end):
+    """המדד הרשמי עד end, ואחריו התשואה היומית של התעודה משורשרת עליו."""
+    out = {d: idx[d] for d in dates if d <= end and d in idx}
+    last, prev = idx.get(end), etf.get(end)
+    for d in dates:
+        if d > end and d in etf and prev and last:
+            last *= etf[d] / prev
+            prev = etf[d]
+            out[d] = round(last, 4)
+    return out
+
+
 def main():
     spy = closes(SPY)
     if not spy:
@@ -58,6 +98,10 @@ def main():
     etfs = {sym: closes(sym) for sym in ETF}
     # ציר הזמן = ימי המסחר של SPY (נרות סגורים בלבד, כמו fetch_bars)
     dates = sorted(spy)
+    off, off_end = official(dates, DAYS + 21)
+    if off:
+        spy = splice(spy, off[SPY], dates, off_end)
+        etfs = {sym: splice(etfs[sym], off[sym], dates, off_end) for sym in ETF}
     days = []
     for i in range(max(21, len(dates) - DAYS), len(dates)):
         rs, d1 = {}, {}
@@ -82,8 +126,8 @@ def main():
     for sym, code in ETF.items():
         px[code] = [etfs[sym].get(d) for d in dates[first:]]
     payload = {
-        "source": "ETF", "spy": SPY, "etf": ETF, "date": days[-1]["date"], "days": days, "closes": px,
-        "note": "תעודות הסל של הסקטורים מול SPY, מנרות יומיים סגורים (Yahoo) — אותו מקור כמו מפת החום בבית. rs5/rs20 = תשואת התעודה פחות תשואת SPY ב-5/20 ימי מסחר; d1 = השינוי היומי והפער היומי.",
+        "source": "S&P sector indices + ETF" if off else "ETF", "official": off_end, "spy": SPY, "etf": ETF, "date": days[-1]["date"], "days": days, "closes": px,
+        "note": "מדדי הסקטור הרשמיים של S&P מול S&P 500 עד official (Barchart), ואחריו תעודות הסל מול SPY (Yahoo). rs5/rs20 = תשואת הסקטור פחות תשואת המדד ב-5/20 ימי מסחר; d1 = השינוי היומי והפער היומי.",
         "_meta": {"updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "source": "build_sector_rs"},
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

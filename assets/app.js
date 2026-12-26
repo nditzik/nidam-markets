@@ -787,7 +787,7 @@
         var hwn = sl ? rwWeekN() : 5, hj = sl && SRS.closes && SRS.closes.dates ? SRS.closes.dates.length - 1 : -1;
         var arr = Object.keys(rs).map(function (k) { var av = hwn !== 5 && hj - hwn >= 0 ? rwAnch(k, hj - hwn, hj) : null; return { k: k, v: av != null ? av : (sl ? rs[k][0] : rs[k].rs5) }; }).filter(function (x) { return x.v != null; }).sort(function (a, b) { return b.v - a.v; });
         var show = arr.slice(0, 3).concat(arr.slice(-3));
-        es.innerHTML = '<div class="ph"><h2>סקטורים · ' + (hwn !== 5 ? "השבוע" : "5 ימים") + ' מול S&amp;P</h2>' + bdGo("sectors", "השוק") + '</div><div class="pb bd-dbs"' + (sl ? ' title="תעודות הסל של הסקטורים מול SPY, כמו מפת החום"' : "") + ">" + show.map(function (x) {
+        es.innerHTML = '<div class="ph"><h2>סקטורים · ' + (hwn !== 5 ? "השבוע" : "5 ימים") + ' מול S&amp;P</h2>' + bdGo("sectors", "השוק") + '</div><div class="pb bd-dbs"' + (sl ? ' title="' + srsSrc() + '"' : "") + ">" + rsGapNote(hj - hwn, hj) + show.map(function (x) {
           var w = Math.min(Math.abs(x.v) / 3 * 50, 50), pos = x.v > 0 ? "left:50%" : "left:calc(50% - " + w.toFixed(1) + "%)";
           return '<div class="db"><span>' + esc(SECTOR_HE[x.k] || x.k) + '</span><div class="t" role="img" aria-label="' + esc(SECTOR_HE[x.k] || x.k) + " " + x.v + '%"><i style="' + pos + ";width:" + w.toFixed(1) + "%;background:var(--" + (x.v > 0 ? "up" : "down") + ')"></i></div>' + bdPct(x.v) + "</div>";
         }).join("") + "</div>";
@@ -1125,7 +1125,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np247";
+  var TA_VER = "np248";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
@@ -2110,6 +2110,18 @@
   // np141 (24.10.2026, איציק: "חייבים אחידות"): חוזק יחסי של הסקטורים מתעודות הסל מול SPY (data/sector_rs.json,
   // build_sector_rs.py) — אותו מקור כמו מפת החום בבית. מחליף את rs5/rs20 של הדשבורד בגלגל, בבית ובטאב השוק.
   var SRS = null;
+  // np248: מאיפה המספרים — מדדי הסקטור הרשמיים עד SRS.official, ואחריו תעודות הסל (build_sector_rs.py)
+  function srsSrc() {
+    var o = SRS && SRS.official; if (!o) return "תעודות הסל של הסקטורים מול SPY";
+    var d = (+o.slice(8)) + "." + (+o.slice(5, 7));
+    return "מדדי הסקטור הרשמיים של S&amp;P" + (srsLast() && srsLast().date > o ? " עד " + d + ", ואחריו תעודות הסל" : "");
+  }
+  // np248 (26.12.2026, איציק: "מצד אחד עלתה ומצד שני ירדה"): המספר הוא הפער מהמדד, לא העלייה עצמה
+  function rsGapNote(a, j) {
+    var c = SRS && SRS.closes, s = c && c[SRS.spy || "SPY"]; if (!s || a < 0 || !s[a] || !s[j]) return "";
+    var v = (s[j] / s[a] - 1) * 100;
+    return '<p class="bd-gap">כמה כל סקטור הקדים את המדד או פיגר אחריו. S&amp;P 500 עצמו ' + (Math.abs(v) < 0.05 ? "כמעט לא זז" : (v > 0 ? "עלה" : "ירד") + ' <bdi class="num">' + Math.abs(v).toFixed(1) + "%</bdi>") + ".</p>";
+  }
   function srsLast() { return SRS && SRS.days && SRS.days.length ? SRS.days[SRS.days.length - 1] : null; }
 
   /* גרף מגמה קטן מתחת למד — הציון המשולב לאורך הימים האחרונים */
@@ -4420,7 +4432,7 @@
     // שלב 7 (10.10.2026): כותרת פאנל במקום כותרת-סעיף + כרטיס
     return panHd("גלגל הרוטציה · לאן הכסף זז", '<span class="mute">11 הסקטורים מול S&amp;P 500</span>') +
       '<div class="pb rw-card">' +
-        '<p class="rw-dek">כל סקטור נמדד מול S&P 500 דרך תעודת הסל שלו (XLE, XLK…) מול SPY — אותם מספרים כמו מפת החום בבית, מצטברים: ימינה = חזק יותר מהמדד ב-20 הימים האחרונים, למעלה = חזק יותר בשבוע האחרון (5 ימי מסחר; כשהשבוע נגמר — מסגירת השבוע הקודם). ' +
+        '<p class="rw-dek">כל סקטור נמדד מול S&P 500: מדדי הסקטור הרשמיים של S&P, כמו בדוח השבועי, ובמהלך השבוע תעודות הסל (XLE, XLK…) עד שמגיע העדכון של שבת. מצטבר: ימינה = חזק יותר מהמדד ב-20 הימים האחרונים, למעלה = חזק יותר בשבוע האחרון (5 ימי מסחר; כשהשבוע נגמר — מסגירת השבוע הקודם). ' +
         'השביל מראה איך זה נבנה יום אחרי יום: כל נקודה בו = כמה הסקטור הכה את המדד מצטבר מאז תחילת השביל, ולכן הקטע האחרון הוא התנועה של היום מול המדד. סקטור שנע למטה-שמאלה מאבד כסף; למעלה-ימינה מקבל.</p>' +
         '<div class="rw-row"><span class="rw-cap">שביל:</span>' +
           '<button class="chip rw-chip' + (RW.mode === "week" ? " on" : "") + '" data-rw="week">השבוע · יום-יום</button>' +
@@ -4454,9 +4466,9 @@
       up + " סקטורים עלו ו-" + dn + " ירדו בתקופה.";
     return '<div class="rw-tbl-hd"><b>' + (RW.mode === "week" ? "השבוע" : "החודש") + ' במספרים</b> <span class="mute">' + w + ' ימי מסחר · <span class="num" dir="ltr">' + dm(c.dates[a]) + "–" + dm(c.dates[j]) + "</span></span></div>" +
       '<table class="rw-t"><thead><tr><th>סקטור</th><th>השינוי</th><th>מול S&amp;P 500</th></tr></thead><tbody>' +
-      '<tr class="rw-t-spy"><td>S&amp;P 500 <span class="mute">(SPY)</span></td>' + cell(sp) + '<td class="mute">—</td></tr>' +
+      '<tr class="rw-t-spy"><td>S&amp;P 500</td>' + cell(sp) + '<td class="mute">—</td></tr>' +
       rows.map(function (r) { return "<tr><td>" + esc(SECTOR_HE[r.k]) + "</td>" + cell(r.abs) + cell(r.vs) + "</tr>"; }).join("") +
-      "</tbody></table>" + '<p class="rw-t-note">' + note + " מול המדד = השינוי של תעודת הסל פחות השינוי של SPY, בנקודות אחוז.</p>";
+      "</tbody></table>" + '<p class="rw-t-note">' + note + " מול המדד = השינוי של הסקטור פחות השינוי של S&amp;P 500, בנקודות אחוז. מקור: " + srsSrc() + ".</p>";
   }
   function renderRotationWheel() {
     var svg = document.getElementById("rw-svg"), tip = document.getElementById("rw-tip");
@@ -4586,7 +4598,7 @@
     svg.addEventListener("pointerleave", hide);
     var tb = document.getElementById("rw-tbl"); if (tb) tb.innerHTML = rwTableHtml();
     var f = document.getElementById("rw-foot"), ld = last.date.split("-");
-    if (f) f.textContent = "חוזק יחסי של 11 סקטורי S&P מול המדד" + (SRS ? " — תעודות הסל של הסקטורים מול SPY, מנרות יומיים סגורים (אותו מקור כמו מפת החום בבית)" : ", מהדשבורד") + ", עד סגירת " + (+ld[2]) + "." + (+ld[1]) + " · " + n + " ימי מסחר בארכיון. " +
+    if (f) f.textContent = "חוזק יחסי של 11 סקטורי S&P מול המדד" + (SRS ? " — " + srsSrc().replace("&amp;", "&") + ", סגירות יומיות" : ", מהדשבורד") + ", עד סגירת " + (+ld[2]) + "." + (+ld[1]) + " · " + n + " ימי מסחר בארכיון. " +
       (RW.mode === "week" ? "השביל: " + (wn === 5 ? "5 ימי המסחר האחרונים" : "שבוע המסחר האחרון (" + wn + " ימי מסחר, מסגירת השבוע הקודם)") + ", יום-יום — על הציר האנכי מצטבר מתחילת השביל, כך שכל קטע הוא יום אחד מול המדד." : "השביל: 20 ימי המסחר האחרונים בקפיצות של שבוע — על הציר האופקי מצטבר מתחילת השביל, כך שכל קטע הוא שבוע אחד מול המדד.") + " צבע הקו והעיגול = האם הסקטור הכה את המדד (ירוק) או פיגר אחריו (אדום) לאורך התקופה. ריחוף או נגיעה על סקטור: היום, 5 ימים, 20 יום." + (live ? " הנקודה החלולה = אומדן חי מהמסחר של היום (השינוי היומי של הסקטור פחות של המדד), מתעדכן כל דקה." : "");
     document.querySelectorAll(".rw-chip").forEach(function (c) {
       c.onclick = function () {

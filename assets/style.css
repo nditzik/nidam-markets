@@ -3188,3 +3188,6 @@ b.ta-mid, :root:not([data-theme="light"]) b.ta-mid { color: var(--text-soft); }
   .ma-br { grid-template-columns: minmax(0, 1fr) 72px; gap: 4px 12px; } .ma-br .ma-tr { grid-column: 1 / -1; grid-row: 2; height: 14px; } .ma-br > .num { grid-column: 2; grid-row: 1; }
   .ma-tl li { grid-template-columns: 78px minmax(0, 1fr); } .ma-when > .num { font-size: 13px; line-height: 1.8; }
 }
+
+/* np248: הסבר מתחת ל"סקטורים מול S&P" בבית */
+.bd-gap { margin: 0 0 6px; font-size: 13px; line-height: 1.5; color: var(--text-soft); }
