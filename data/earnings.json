@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-25",
+  "today": "2026-12-26",
   "todayCount": 0,
   "todayBig": [],
   "reactions": {
@@ -48,93 +48,62 @@
             "baseDate": "2026-12-22"
           }
         ]
-      },
-      {
-        "date": "2026-12-18",
-        "label": "18.12",
-        "items": [
-          {
-            "ticker": "CCL",
-            "name": "Carnival Corporation Ltd.",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/CCL.png",
-            "chg": 6.51,
-            "price": 31.25,
-            "reactDate": "2026-12-18",
-            "baseDate": "2026-12-17"
-          },
-          {
-            "ticker": "DRI",
-            "name": "Darden Restaurants, Inc.",
-            "when": "before",
-            "status": "final",
-            "logo": "data/earnings/logos/DRI.png",
-            "chg": 5.99,
-            "price": 245.37,
-            "reactDate": "2026-12-18",
-            "baseDate": "2026-12-17"
-          }
-        ]
       }
     ]
   },
   "reporting": [],
   "more": 0,
-  "upcoming": [],
+  "upcoming": [
+    {
+      "date": "2026-12-29",
+      "label": "29/12",
+      "dow": "ג׳",
+      "count": 1,
+      "tickers": [
+        "CHRN"
+      ]
+    }
+  ],
   "week": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "dow": "שני",
-      "label": "21.12",
+      "label": "28.12",
       "total": 0,
       "companies": []
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-29",
       "dow": "שלישי",
-      "label": "22.12",
-      "total": 2,
-      "companies": [
-        {
-          "ticker": "PAYX",
-          "name": "Paychex, Inc.",
-          "when": "before",
-          "logo": "data/earnings/logos/PAYX.png"
-        },
-        {
-          "ticker": "KBH",
-          "name": "KB Home",
-          "when": "after",
-          "logo": "data/earnings/logos/KBH.png"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "dow": "רביעי",
-      "label": "23.12",
+      "label": "29.12",
       "total": 1,
       "companies": [
         {
-          "ticker": "GSHD",
-          "name": "Goosehead Insurance, Inc. Class A",
-          "when": "after",
-          "logo": "data/earnings/logos/GSHD.png"
+          "ticker": "CHRN",
+          "name": "ChronoScale Holdings Corporation",
+          "when": "",
+          "logo": "data/earnings/logos/CHRN.png"
         }
       ]
     },
     {
-      "date": "2026-12-24",
-      "dow": "חמישי",
-      "label": "24.12",
+      "date": "2026-12-30",
+      "dow": "רביעי",
+      "label": "30.12",
       "total": 0,
       "companies": []
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-31",
+      "dow": "חמישי",
+      "label": "31.12",
+      "total": 0,
+      "companies": []
+    },
+    {
+      "date": "2027-01-01",
       "dow": "שישי",
-      "label": "25.12",
+      "label": "1.1",
       "total": 0,
       "companies": []
     }
@@ -143,7 +112,7 @@
     "CHRN": "2026-12-29"
   },
   "_meta": {
-    "updatedAt": "25/12/2026 07:31",
+    "updatedAt": "26/12/2026 05:31",
     "source": "tradingview"
   }
 }
