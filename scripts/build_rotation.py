@@ -24,6 +24,7 @@ import os
 import re
 import sys
 from datetime import date, datetime, timezone, timedelta
+from nyse_days import last_trading
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -604,7 +605,7 @@ def render_html(w, nar):
     S, sp = w["sectors"], w["spx_perf"]
     fri = w["data_date"]
     week_no = nar.get("week_no") or (w["weeks_in_history"] + 1)
-    prev_fri = str(date.fromisoformat(fri) - timedelta(days=7))
+    prev_fri = str(fri_of(str(date.fromisoformat(fri) - timedelta(days=1))))
     season = nar.get("season_tag", "")
     H = []
     H.append(f'<h1>לאן זרם הכסף השבוע?</h1><div class="sub">דוח רוטציה סקטוריאלית שבועי | שבוע המסחר: שישי {dm(prev_fri)} – שישי {dmy(fri)} | שבוע {week_no} למעקב | נתונים: Barchart (קובצי CSV, {dmy(w["date"])}){(" · " + e(season)) if season else ""}</div>')
@@ -987,7 +988,7 @@ def render_html_v2(w, nar):
     sb, sbp, im = w["spx_breadth"], w.get("spx_breadth_prev") or {}, w["intermarket_data"]
     fri = w["data_date"]
     week_no = nar.get("week_no") or (w["weeks_in_history"] + 1)
-    prev_fri = str(date.fromisoformat(fri) - timedelta(days=7))
+    prev_fri = str(fri_of(str(date.fromisoformat(fri) - timedelta(days=1))))
     season = nar.get("season_tag", "")
     H = []
     # ---- כותרת + ארבעה מספרים
@@ -1195,7 +1196,7 @@ def cmd_check(d):
         print(f"[check] אין תיקייה {fd}")
         return 2
     files = hist_files(d)
-    exp_fri = fri_of(d)
+    exp_fri = last_trading(fri_of(d))   # שישי חג → חמישי (26.12.2026)
     need = ["SPX"] + SECTOR_SYMS + MACRO_SYMS
     for s in need:
         if s not in files:
@@ -1208,8 +1209,8 @@ def cmd_check(d):
         rows = load_hist(p)
         if len(rows) < 260:
             probs.append(f"hist_{s}: רק {len(rows)} שורות")
-        elif rows[-1][0] != exp_fri:
-            probs.append(f"hist_{s}: שורה אחרונה {rows[-1][0]} ≠ שישי {exp_fri}")
+        elif rows[-1][0] != exp_fri and not (s not in ["SPX"] + SECTOR_SYMS and exp_fri < rows[-1][0] <= fri_of(d)):   # מאקרו נסחר לפעמים גם בחג
+            probs.append(f"hist_{s}: שורה אחרונה {rows[-1][0]} ≠ {exp_fri}")
     try:
         if len(load_breadth(d)) < 12:
             probs.append("breadth.csv: פחות מ-12 שורות")

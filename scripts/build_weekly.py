@@ -23,6 +23,7 @@ import json
 import os
 import sys
 from datetime import datetime, timezone, timedelta
+from nyse_days import last_trading, week_friday
 from iltime import il_off   # שעון ישראל אמיתי (zoneinfo), ראו iltime.py
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -68,6 +69,7 @@ def build(days, sell_dates, friday):
         if d.get("spx") is not None:
             last_spx = d["spx"]
     first, last = week[0], week[-1]
+    end = last_trading(fri)   # שישי חג → השבוע נגמר בחמישי (26.12.2026)
     spx_pct = None
     base = (prev or {}).get("spx") or first.get("spx")
     if base and last.get("spx"):
@@ -83,8 +85,8 @@ def build(days, sell_dates, friday):
         "combHigh": max((d.get("combined") for d in week if d.get("combined") is not None), default=None),
     }
     return {
-        "weekOf": friday, "from": mon.isoformat(), "to": friday,
-        "label": f"{mon.day}–{fri.day}.{fri.month}" if mon.month == fri.month else f"{mon.day}.{mon.month}–{fri.day}.{fri.month}",
+        "weekOf": friday, "from": mon.isoformat(), "to": end.isoformat(),
+        "label": f"{mon.day}–{end.day}.{end.month}" if mon.month == end.month else f"{mon.day}.{mon.month}–{end.day}.{end.month}",
         "days": out_days, "summary": summary,
         "_meta": {"updatedAt": il_stamp(), "source": "build_weekly"},
     }
@@ -291,7 +293,14 @@ def main():
     # השבוע השלם האחרון: היום האחרון במאגר חייב להיות יום שישי
     last = days[-1]["date"]
     last_dt = datetime.strptime(last, "%Y-%m-%d")
-    if last_dt.weekday() != 4:
+    # 26.12.2026: יום שישי חג (חג המולד, ראש השנה, שישי הטוב) → סגירת חמישי סוגרת את השבוע, ומסכמים משבת
+    # (שעון ישראל), כמו בשבוע רגיל. weekOf נשאר יום שישי הקלנדרי — ככה הסקטורים, הצפי והאתר לא משתנים; to = הסגירה האחרונה.
+    fri = week_friday(last_dt.date())
+    now = datetime.now(timezone.utc)
+    today = (now + timedelta(hours=il_off(now))).date()
+    if last_dt.weekday() != 4 and last_trading(fri) == last_dt.date() and today > fri:
+        last = fri.isoformat()
+    elif last_dt.weekday() != 4:
         if not force:
             print(f"[skip] היום האחרון במאגר ({last}) אינו יום שישי — השבוע עוד לא הסתיים.")
             return 0
