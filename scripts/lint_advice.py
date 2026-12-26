@@ -89,7 +89,7 @@ def targets():
     out = []
     ca = load(os.path.join(DATA, "claude_analysis.json"))
     if ca:
-        out.append(("הניתוח היומי", {k: ca.get(k) for k in ("headline", "tldr", "bottomline", "paragraphs", "watchFor", "eventUpdate")}, None))
+        out.append(("הניתוח היומי", {k: ca.get(k) for k in ("headline", "home", "tldr", "bottomline", "paragraphs", "watchFor", "eventUpdate")}, None))
     wk = load(os.path.join(DATA, "weekly.json"))
     if wk and wk.get("narrative"):
         out.append(("סיכום השבוע", wk["narrative"], None))

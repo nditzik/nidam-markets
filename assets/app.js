@@ -1154,7 +1154,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np249";
+  var TA_VER = "np250";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
@@ -2627,6 +2627,14 @@
   function refreshLeadAgenda() { var a = document.getElementById("lead-agenda"); if (a) a.innerHTML = leadAgendaHtml(); }
 
   var SEC_EXPLAIN = "האחוז = כמה מהמניות בסקטור נסחרות מעל ממוצע 50 יום שלהן.";
+  /* np250 (26.12.2026, איציק: "קודם המאקרו, אחר כך כמה מילים על כותרות המשנה ואז הטכני"): גוף הכותרת הראשית משדה
+     home {what, also, market, next} שהרוטינה כותבת לצד headline (ב-weekly.narrative, בשורש claude_analysis וב-eventUpdate).
+     בלי home — הפריסות הקודמות. הכללים: "מבנה הכותרת הראשית" ב-scripts/prompts/_language.md. */
+  function leadHomeHtml(h, nextLabel) {
+    if (!h || !h.what || !h.market) return "";
+    function row(l, x) { return x ? "<div><dt>" + l + "</dt><dd>" + bidiHe(x) + "</dd></div>" : ""; }
+    return '<p class="hl-dek">' + bidiHe(h.what) + '</p><dl class="hl">' + row("מה עוד קורה", h.also) + row("ובבורסה", h.market) + row(nextLabel, h.next) + "</dl>";
+  }
   function weekendLeadHtml(ca, foot) {
     var w = WEEKLY, nar = w && w.narrative;
     if (!w || !w.weekOf) return "";
@@ -2679,6 +2687,8 @@
     // np129 (10.10.2026, איציק: "יותר מידע ופחות נתונים טכניים… קצר תמציתי"): כשהסיכום נושא drivers —
     // שורת שוק אחת (S&P שבועי · ברנט · אג"ח 10 שנים, חי מ-TICKD), פסקת "מה הניע את השוק", ושורת "השבוע הבא".
     // המד/הרוחב/אריחי הסקטורים יורדים מהבית — הם בטאב השוק. בלי drivers (גרסה 1–2) — הפריסה הקודמת.
+    var wkHome = leadHomeHtml(nar.home, "השבוע הבא");
+    if (wkHome) return head + wkHome + foot;
     if (nar.drivers) {
       var tk = {}; ((TICKD && TICKD.items) || []).forEach(function (it) { tk[it.key] = it; });
       var line = ['<b>S&amp;P 500</b> <span class="num ' + cls(s.spxPct) + '" dir="ltr">' + pct(s.spxPct) + "</span>"];
@@ -2887,6 +2897,7 @@
       // preview/preopen: ה-event הוא כבר כותרת שלמה ("לקראת פתיחת המסחר") — בלי "עדכון"
       var euLbl = (eu.kind === "preview" || eu.kind === "preopen" ? "" : "עדכון ") + esc(eu.event || "אירוע");
       var pst = eu.kind === "preview" ? previewStamp(eu) : null;
+      var euHome = euCalm && !eu.forecast ? leadHomeHtml(eu.home, "מה הלאה") : "";   // np250; הצפי השבועי ועדכון המאקרו האדום — בפריסה שלהם
       // np222 (איציק: "סגירת יום רביעי… מיותר ומבלבל"): בעדכון-אירוע הכותרת היא של היום — תאריך העדכון, לא הסגירה האחרונה
       if (ls && !pst && /^\d{4}-\d\d-\d\d$/.test(eu.date || "")) ls.innerHTML = 'יום ' + MD_DOW[new Date(eu.date + "T12:00:00").getDay()] + ' · <b class="num" dir="ltr">' + esc(fmtTradeDate(eu.date)) + "</b>";
       if (pst && ls) ls.innerHTML = pst.sub;   // "שבוע המסחר · 26–30.10.2026" במקום "סגירת יום שישי"
@@ -2896,6 +2907,9 @@
           " " + euLbl + (pst ? "" : ' · <b dir="ltr">' + esc(eu.time || "") + "</b>") + "</span>" +
         (pst ? pst.line : "") +
         '<h2 class="np-h1">' + esc(eu.headline) + "</h2>" +
+        (euHome ? euHome + (eu.kind === "preview" ? forecastHtml(FCAST && FCAST.current, true) : "") + (eu.kind === "preview" && FCAST && FCAST.current ? footPlain : foot) : "");
+      if (euHome) return;
+      el.innerHTML +=
         // 20.9.2026: כותרות רגועות באותו שלד של שאר הכותרות — 3 נתונים חיים + משפט אחד;
         // עדכון מאקרו אדום (CPI/פד) נשאר עם הטקסט המלא, שם הפירוט הוא העיקר
         // np218 (27.11.2026, איציק): בלי אריחי החוזים החיים בכותרות הרגועות — הטקסט נכתב בשעה מסוימת
@@ -2918,6 +2932,7 @@
 
     if (ca) {
       // מבנה רזה: קיקר עם התאריך + האחוז · כותרת אנליטית · משפט-מהות · שורה תחתונה
+      var caHome = leadHomeHtml(ca.home, "מה הלאה");   // np250
       var pm = /([+−-]\d+(?:\.\d+)?%)/.exec(c.headline || "");
       var pmCls = pm ? (pm[1].charAt(0) === "+" ? "up" : "down") : "";
       // המניה הממוצעת = המדד השוויוני; הנתון קיים רק בטקסט של מנוע המסקנות
@@ -2938,6 +2953,9 @@
           ((ca._meta && ca._meta.updatedAt && /\d{1,2}:\d{2}/.test(ca._meta.updatedAt))
             ? ' · <span class="np-upd">עודכן <b dir="ltr">' + esc(/(\d{1,2}:\d{2})/.exec(ca._meta.updatedAt)[1]) + "</b></span>" : "") + "</span>" +
         '<h2 class="np-h1">' + esc(ca.headline) + "</h2>" +
+        (caHome ? caHome + foot : "");
+      if (caHome) return;
+      el.innerHTML +=
         dayStats +
         // בבית רק המשפט הראשון של ה-tldr; המלא בטאב מדדים ("הניתוח המלא ←")
         (ca.tldr ? '<p class="np-dek">' + esc(firstSentence(ca.tldr)) + "</p>" : "") +

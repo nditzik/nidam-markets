@@ -3211,3 +3211,14 @@ b.ta-mid, :root:not([data-theme="light"]) b.ta-mid { color: var(--text-soft); }
   .bs-c h3::after { content: ""; display: inline-block; width: 8px; height: 8px; margin-inline-start: 9px; vertical-align: 3px; border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg); }
   .bs-c[open] h3::after { transform: rotate(-135deg); vertical-align: -2px; }
 }
+
+/* np250: גוף הכותרת הראשית — מאקרו, מה עוד קורה, ובבורסה, מה הלאה (leadHomeHtml) */
+.hl-dek { margin: 0 0 18px; font-size: 16px; line-height: 1.6; color: var(--text); }
+.hl { margin: 0; } .hl > div { padding: 11px 0; border-top: 1px solid var(--border); }
+.hl dt { font-size: 14px; font-weight: 700; line-height: 1.6; color: var(--text); } .hl dd { margin: 0; font-size: 15px; line-height: 1.6; color: var(--text-soft); }
+@media (min-width: 701px) {
+  .bd-lead .np-h1:not(.np-h1-long):has(+ .hl-dek) { font-size: 36px; }
+  .hl-dek { font-size: 20px; margin-bottom: 26px; }
+  .hl > div { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 14px; padding: 19px 0; }
+  .hl dt { font-size: 16px; line-height: 1.75; } .hl dd { font-size: 18px; }
+}
