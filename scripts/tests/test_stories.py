@@ -72,4 +72,6 @@ assert st.gate(root, datetime(2026, 12, 29, tzinfo=timezone.utc)).startswith("SK
 assert ch.check("המיזוג עם SpaceX ירד מהפרק, וטסלה צנחה 12%") == [] and ch.check("הבורסה עלתה, אבל רוב המניות ירדו") == []
 assert len(ch.check("S&P 500 עלה 0.82%, VIX צנח ל-15.7: נתוני אינפלציה רגועים, אך האופציות דוביות שוב")) >= 3
 assert ch.check("הבורסה עלתה היום", ["הבורסה עלתה אתמול"])
+good = {"what": "א" * 80, "also": "ב" * 40, "market": "S&P 500 עלה 1.2% היום, ורוב המניות עלו איתו.", "next": "ביום רביעי פרוטוקול הפד."}
+assert ch.check_home(good) == [] and len(ch.check_home(dict(good, what="VIX " + "א" * 80, market="המדד עלה " + "א" * 40, next=""))) == 3
 print("OK")
