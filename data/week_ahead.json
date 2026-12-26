@@ -211,78 +211,58 @@
    "note": "לניתוח: רמזור ה-VIX צהוב — S&P 500 5.0% מתחת לשיא 52 השבועות, אבל VIX (14.8) מתחת לממוצע שלו ל-50 יום (21.4). ציין זאת במשפט אחד: המדד עדיין רחוק מהשיא, והפחד בשוק נרגע; זה מצב, לא תחזית להמשך. אל תצטט סטטיסטיקה היסטורית — לצירוף הזה אין בדיקה."
   },
   "lastWeek": {
-   "label": "14–18.12",
+   "label": "21–24.12",
    "summary": {
-    "combStart": 46,
-    "combEnd": 48,
-    "spxPct": 3.33,
-    "vixStart": 23.25,
-    "vixEnd": 17.39,
-    "sellDays": 2,
-    "combLow": 27,
-    "combHigh": 48
+    "combStart": 48,
+    "combEnd": 66,
+    "spxPct": 1.78,
+    "vixStart": 17.39,
+    "vixEnd": 14.82,
+    "sellDays": 0,
+    "combLow": 47,
+    "combHigh": 66
    },
    "sectors": {
-    "date": "2026-12-19",
-    "file": "data/sectors/sectors-2026-12-19.html",
-    "title": "לאן זרם הכסף השבוע? | שבוע 21 | 19.12.2026",
-    "lead": "חדשות השבבים הובילו ריבאונד של 3% — הטכנולוגיה זינקה וחצתה מעלה את ה-CRS, והסקטורים הדפנסיביים שהחזיקו בירידה נשארו מאחור.",
+    "date": "2026-12-26",
+    "file": "data/sectors/sectors-2026-12-26.html",
+    "title": "לאן זרם הכסף השבוע? | שבוע 22 | 26.12.2026",
+    "lead": "מגבלות השבבים לסין העיבו על הטכנולוגיה, אבל העלייה התרחבה לכל 11 הסקטורים — האנרגיה, התקשורת והנדל\"ן הובילו.",
     "out": [
      {
-      "name": "צריכה בסיסית",
-      "from": 61,
-      "to": 33
-     },
-     {
-      "name": "חומרים",
-      "from": 33,
-      "to": 21
-     },
-     {
-      "name": "צריכה מחזורית",
-      "from": 49,
-      "to": 43
-     },
-     {
-      "name": "תעשייה",
-      "from": 54,
-      "to": 48
-     },
-     {
-      "name": "נדל\"ן",
-      "from": 60,
-      "to": 57
+      "name": "טכנולוגיה",
+      "from": 55,
+      "to": 51
      }
     ],
     "held": [
      {
-      "name": "טכנולוגיה",
-      "from": 26,
-      "to": 55
+      "name": "תשתיות",
+      "from": 27,
+      "to": 60
      },
      {
-      "name": "אנרגיה",
-      "from": 0,
-      "to": 14
+      "name": "נדל\"ן",
+      "from": 57,
+      "to": 77
      },
      {
       "name": "תקשורת",
-      "from": 64,
-      "to": 68
+      "from": 68,
+      "to": 86
      },
      {
-      "name": "בריאות",
-      "from": 47,
-      "to": 51
+      "name": "תעשייה",
+      "from": 48,
+      "to": 66
      }
     ],
     "heldIn": true,
     "best": {
-     "name": "טכנולוגיה",
-     "pct": 6.81
+     "name": "אנרגיה",
+     "pct": 3.95
     },
-    "marketBreadth": 42,
-    "marketBreadthPrev": 40
+    "marketBreadth": 52,
+    "marketBreadthPrev": 42
    }
   }
  },
@@ -312,11 +292,41 @@
  "calendar": {
   "macro": [],
   "special": [],
-  "earnings": [],
+  "earnings": [
+   {
+    "date": "2026-12-29",
+    "label": "29/12",
+    "dow": "ג׳",
+    "count": 1,
+    "tickers": [
+     "CHRN"
+    ]
+   }
+  ],
   "note": "יומן המאקרו כאן חלקי (אירועים מרכזיים בלבד) — להשלים בחיפוש: נאומי פד, נתונים משניים, פגישות מדיניות"
  },
  "weekend": {
   "pulse": [
+   {
+    "t": "2026-12-26T11:13",
+    "src": "Walter Bloomberg",
+    "text": "🚨 IRANIAN MILITARY SAY FOUR TANKERS CAUGHT FIRE AFTER HITTING MINES NEAR THE STRAIT OF HORMUZ ON SATURDAY - STATE MEDIA @walter_bloomberg | Source"
+   },
+   {
+    "t": "2026-12-26T04:46",
+    "src": "@Barchart",
+    "text": "BlackRock Bitcoin $BTC ETF short interest hits highest level in history 🚨Jeff Walton (@PunterJeff)Santa dropped the new short report down the chimney last night. The…"
+   },
+   {
+    "t": "2026-12-25T23:37",
+    "src": "@Barchart",
+    "text": "JUST IN 🚨: Bitcoin $BTC back at $50,000 📈 🤑 🥳 Merry Christmas! @​Barchart • Dec 25, 2026"
+   },
+   {
+    "t": "2026-12-25T23:06",
+    "src": "@Barchart",
+    "text": "$DELL forms a Death Cross ☠️ for the first time since January 🚨 The last one marked a bottom 👀 @​Barchart • Dec 25, 2026"
+   },
    {
     "t": "2026-12-25T21:15",
     "src": "@eWhispers",
@@ -346,35 +356,15 @@
     "t": "2026-12-25T17:23",
     "src": "@KobeissiLetter",
     "text": "קרנות מניות טכנולוגיה אמריקאיות משכו 58 מיליארד דולר השנה, הקליטה הגדולה ביותר מכל סקטור."
-   },
-   {
-    "t": "2026-12-25T16:59",
-    "src": "@StockMKTNewz",
-    "text": "הערה: כללתי רק שמות שהיו במדד כל השנה. מודרנה וסנדיסק עולות על פאלו אלטו אך נוספו ל-NASDAQ 100 במהלך 2026."
-   },
-   {
-    "t": "2026-12-25T16:56",
-    "src": "@StockMKTNewz",
-    "text": "הנה המניה עם הביצועים הטובים ביותר ב-NASDAQ 100 מכל שנה ב-20 השנים האחרונות."
-   },
-   {
-    "t": "2026-12-25T15:40",
-    "src": "@StockMKTNewz",
-    "text": "הנה האחזקה הגדולה ביותר של משקיעים מובילים רבים בעולם."
-   },
-   {
-    "t": "2026-12-25T15:23",
-    "src": "@wallstengine",
-    "text": "משרד המסחר הסיני: \"בהחלט ינקוט אמצעי נגד נחרצים\" אם הצעת החוק האמריקאית לשבבי AI תהפוך לחוק"
    }
   ],
   "news": [
-   "העסק של כולם: בשנה של אינפלציה בורחת, מחירי הנפט מגניבים",
-   "מניית דיסני: לקנות, למכור או להחזיק ב-2027?",
-   "בנק הסוחרים בסין אומר שהטענה שדלפה היא מזויפת - Caixin Global Investing.com",
-   "הבנק המרכזי של סין מסמן את סיכוני שוק האג\"ח לאחר ירידת התשואות",
-   "סקירת תיק ההשקעות בסוף השנה שאני מבצע בכל דצמבר",
-   "נשיא אוזבקי מבטיח הפרטות בנקאיות והנפקות ב-2027"
+   "דלדול מאגר הגז של האיחוד האירופי מואט כשהמניות חוזרות לרמות של 2021",
+   "SpaceX עשויה להפוך ללקוחה הגדולה ביותר של Nvidia בשנת 2027. הנה מה שזה אומר עבור יצרנית השבבים.",
+   "נשיא אוזבקי מבטיח הפרטות בנקאיות והנפקות ב-2027",
+   "סין מתכננת פיקוח על קיבולת הייצור של אנרגיה סולארית וסוללות בשנת 2027",
+   "האם אתה צריך למכור את מניות אפל כמו שוורן באפט עשה?",
+   "האקרים גנבו נתוני תשלום בתקרית סייבר ב-Nexi האיטלקית, כך נכתב בבלוג החברה"
   ],
   "briefings": {
    "morning": {
@@ -383,10 +373,10 @@
      "text": ""
     },
     "headlines": [
-     "הסיפור של הלילה: לפי Reuters, ממשלת יפן אישרה תקציב שיא לשנת הכספים הבאה. היקף ההוצאות מחזיר למוקד את עלות החוב ואת תשואות האג״ח ביפן.",
-     "אחרי הסגירה: לפי Reuters, אינפלציית הליבה בטוקיו האיצה ל־3.1% בדצמבר, לעומת 2.8% בנובמבר. הנתון מחזק את האפשרות להעלאת ריבית נוספת ביפן.",
-     "אסיה, אירופה וסחורות: לפי Reuters, ברנט התייצב בערב החג כשהחשש משיבוש מיידי באספקה מאיראן נרגע. הפער מול הירידה ב־WTI ממחיש שלא כל שוק הנפט נע יחד.",
-     "מה על הפרק היום: NYSE ונאסד״ק סגורות לחג המולד, לרבות בשעת הפתיחה הרגילה, 16:30 בישראל. לא אותר נתון אמריקאי מרכזי להיום, ולכן אין צפי או קריאה קודמת. מקור ·"
+     "הסיפור של הלילה: לפי Reuters, ראש עיריית קייב דיווח על מתקפת טילים לאחר תום הפוגת חג המולד. חידוש הלחימה משאיר סיכון אנרגיה לאירופה לקראת פתיחת השבוע.",
+     "אחרי הסגירה: לא היה מסחר רגיל בארה״ב ביום שישי. לפי Reuters, תחקיר חדש מצביע על לחץ על יהלומים טבעיים מצד גידול בהיצע יהלומי מעבדה בסין.",
+     "אסיה, אירופה וסחורות: הבנק המרכזי בסין התחייב לשמור על נזילות מספקת ולעקוב אחר מסחר חריג באג״ח, לפי הודעה שצוטטה ב־Reuters. לא הוכרז שינוי ריבית.",
+     "מה על הפרק היום: אין מסחר מניות רגיל בארה״ב בשבת. הפתיחה הבאה ביום שני ב־16:30 בישראל; לא אותר נתון אמריקאי מרכזי להיום, ולכן אין צפי או קריאה קודמת."
     ]
    },
    "afternoon": {
@@ -403,134 +393,146 @@
    }
   },
   "web": {
-   "trumpAI": [
+   "trump": [
+    {
+     "t": "12-26 11:00",
+     "title": "55% Canadians want delay in U.S. trade deal until Trump’s gone: poll - Global News"
+    },
+    {
+     "t": "12-26 10:00",
+     "title": "Canada Takes New Step to Diversify Trade Away From Trump’s America - Newsweek"
+    },
+    {
+     "t": "12-26 09:48",
+     "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - The Motley Fool"
+    },
+    {
+     "t": "12-26 09:31",
+     "title": "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Globe and Mail"
+    },
+    {
+     "t": "12-26 04:09",
+     "title": "US Democrats probe $5m JBS Trump donation - The Weekly Times"
+    },
+    {
+     "t": "12-25 20:55",
+     "title": "What Has Trump’s Trade War Ever Done For Us? - Foreign Policy"
+    },
     {
      "t": "12-25 20:36",
      "title": "China weighs rare-earth export ban as Trump prepares to sign AI chip-export law - CEO Economy"
     },
     {
-     "t": "12-25 20:33",
-     "title": "Trump says he will sign bill restricting China access to AI chips - Daily Voice Of Asia"
+     "t": "12-25 20:02",
+     "title": "Opinion | The Cost of Auto Tariffs: $103 Billion - WSJ"
     },
     {
-     "t": "12-25 19:08",
-     "title": "Iran Threatens To Hit US AI Centres If Trump Launches Fresh Attack | Watch - The Times of India"
+     "t": "12-25 19:26",
+     "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration - Al Jazeera"
     },
     {
-     "t": "12-25 19:01",
-     "title": "Trump Says He Will Sign Bipartisan Bill Tightening AI Chip Export Controls - The Ritz Herald"
+     "t": "12-25 19:00",
+     "title": "Trump’s Deregulation of the American Economy: What Can Europe Learn from It? - Liberal.hr"
     },
     {
-     "t": "12-25 18:47",
-     "title": "Trump to sign sweeping AI chip export bill as defense legislation stalls - Yahoo"
+     "t": "12-25 18:19",
+     "title": "Trump’s Christmas post today takes political turn, targeting Blue states, immigration and Biden with claim - The Economic Times"
     },
     {
-     "t": "12-25 18:01",
-     "title": "‘We're going to be in good shape': Trump shrugs off China's threat of retaliations and 'enormous shocks and chaos' new AI chip bill would trigger - Investor Junkie"
-    },
-    {
-     "t": "12-25 17:51",
-     "title": "Beijing vows to hit back at US over AI chip curbs, raising trade war fears - The Irish Times"
-    },
-    {
-     "t": "12-25 17:18",
-     "title": "China to retaliate over Trump’s AI chips export control bill - The Times"
-    },
-    {
-     "t": "12-25 16:58",
-     "title": "China warns of 'chaos' if Trump signs AI chip export control Bill - Business Standard"
-    },
-    {
-     "t": "12-25 16:53",
-     "title": "Trump to sign bipartisan AI chip export legislation to counter China - Fox News"
-    },
-    {
-     "t": "12-25 16:06",
-     "title": "China threatens 'resolute countermeasures' as Trump nears signing of AI chip export law - CEO Economy"
-    },
-    {
-     "t": "12-25 16:02",
-     "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of retaliation - The Indian Express"
+     "t": "12-25 17:00",
+     "title": "I Asked ChatGPT How Trump's Economy Will Impact My Retirement - Yahoo Finance"
     }
    ],
-   "fed": [
+   "trumpAI": [
     {
-     "t": "12-25 20:33",
-     "title": "Trump vs. the Fed: How Much Could America Save on Its $40.8T Debt? - Coinpaper"
+     "t": "12-26 09:41",
+     "title": "Harry Sisson Tells Trump, MAGA To Stop Blocking AI Guardrails - Howl.link"
     },
     {
-     "t": "12-25 13:03",
-     "title": "Davos 2027: Dates, Topics and Why Markets Watch in January - Admirals"
+     "t": "12-26 08:38",
+     "title": "Donald Trump moves to restrict China’s access to US AI chips - GhanaWeb"
     },
     {
-     "t": "12-25 06:37",
-     "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos"
+     "t": "12-26 06:59",
+     "title": "China vows countermeasures as Trump prepares to sign AI chip bill - Nation Thailand"
     },
     {
-     "t": "12-25 04:15",
-     "title": "Wall Street Expects Fed to Raise Rates Twice Starting January - 조선일보"
+     "t": "12-26 06:19",
+     "title": "China Warns US AI Chip Curbs Will Spark Global ‘Chaos’ - Tasnim"
     },
     {
-     "t": "12-25 00:45",
-     "title": "Gold climbs 0.5% but heads for third consecutive weekly loss - Nation Thailand"
+     "t": "12-26 03:20",
+     "title": "From Xi-Trump-Putin trilateral to AI in maths: top 10 SCMP expert interviews in 2026 - South China Morning Post"
     },
     {
-     "t": "12-24 18:56",
-     "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com"
+     "t": "12-26 02:01",
+     "title": "Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’ - Gizmodo"
     },
     {
-     "t": "12-24 16:18",
-     "title": "Trump Says Federal Reserve Is A Bigger Problem Than China In Christmas Eve Broadside - AOL.com"
+     "t": "12-26 01:25",
+     "title": "Clip: Is 2026 the last normal year before AI changes everything? - PBS"
     },
     {
-     "t": "12-24 16:18",
-     "title": "Trump blasts Federal Reserve in bizarre late-night Truth Social rant - inkl"
+     "t": "12-25 23:56",
+     "title": "Trump to sign bill curbing China’s access to US AI chips - Tech in Asia"
     },
     {
-     "t": "12-24 15:32",
-     "title": "Trump slams Federal Reserve as worse for America than China - Washington Times"
+     "t": "12-25 23:16",
+     "title": "Trump Will Sign AI Chip Export Bill - Vocal"
     },
     {
-     "t": "12-24 13:28",
-     "title": "Why Trump Calls the Fed America's 'Biggest Problem' - Tempo.co English"
+     "t": "12-25 22:11",
+     "title": "China again threatens retaliation if Trump signs chip export bill - NewsBreak: Local News & Alerts"
     },
     {
-     "t": "12-24 12:33",
-     "title": "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone - 24/7 Wall St."
+     "t": "12-25 21:55",
+     "title": "Trump plans to sign new restrictions on AI chips to China - KVOA"
     },
     {
-     "t": "12-24 12:22",
-     "title": "Trump rails against Fed in late night post before sharing pic with Hollywood icon - The Independent"
+     "t": "12-25 19:15",
+     "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes - Fox News"
     }
    ],
    "china": [
     {
-     "t": "12-25 16:04",
-     "title": "US-China relations and the battle against a fractured world - The Manila Times"
+     "t": "12-26 05:30",
+     "title": "China warns of global economic chaos over US chip law - Capital FM Africa"
+    },
+    {
+     "t": "12-26 00:34",
+     "title": "China and US held tough talks before agreeing to extend trade truce: Hong Kong media - 联合早报"
+    },
+    {
+     "t": "12-26 00:34",
+     "title": "China warns US chip bill will trigger ‘massive disruption and chaos’ in supply chains - Nine.com.au"
+    },
+    {
+     "t": "12-25 21:32",
+     "title": "China warns of \"chaos\" if Trump signs chip exports bill - Axios"
+    },
+    {
+     "t": "12-25 17:56",
+     "title": "China vows to retaliate against US chip export controls - The Express Tribune"
+    },
+    {
+     "t": "12-25 16:21",
+     "title": "US, China agree to extend trade truce by six months - PressReader"
     },
     {
      "t": "12-25 15:51",
      "title": "U.S.-China Trade Truce Shaken by Semiconductor Bill - 조선일보"
     },
     {
+     "t": "12-25 14:27",
+     "title": "ASA Urges Progress on Soybean Trade Ahead of Trump-Xi Meeting - Oklahoma Farm Report"
+    },
+    {
      "t": "12-25 13:03",
      "title": "US, China extend trade truce to July 2027 after mutual threats over chip and rare earth export controls - Organiser"
     },
     {
-     "t": "12-25 12:27",
-     "title": "China urges Trump to block US chip bill; export of rare-earth metals could take a hit - Connected to India"
-    },
-    {
      "t": "12-25 09:46",
      "title": "U.S. and China extend trade truce for 6 months - NPR"
-    },
-    {
-     "t": "12-25 08:08",
-     "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips - WKOW"
-    },
-    {
-     "t": "12-25 03:56",
-     "title": "Trump announces six-month extension of US-China trade truce - Mid-Day"
     },
     {
      "t": "12-25 03:22",
@@ -539,74 +541,132 @@
     {
      "t": "12-25 02:56",
      "title": "CHINA SAYS US CHIP BILL VIOLATES TRUMP-XI TRADE UNDERSTANDING | The Daily Guardian - newspaper - Magzter"
+    }
+   ],
+   "oil": [
+    {
+     "t": "12-26 10:56",
+     "title": "Brent crude expected to average $82 per barrel in 2027 - Anadolu Ajansı"
     },
     {
-     "t": "12-25 02:55",
-     "title": "US-China trade truce extended by six months; Trump hails deal with Beijing | The Daily Guardian - newspaper - Magzter"
+     "t": "12-26 07:52",
+     "title": "UAE Petrol Prices for January 2027 Could Ease as Oil Retreats - ClashReport"
     },
     {
-     "t": "12-25 02:52",
-     "title": "China threatens retaliation over Trump plan to sign new US chip bill - Interesting Engineering"
+     "t": "12-26 06:12",
+     "title": "Sensex, Nifty Extend Losses As Brent Crude Climbs Above $93 - BW Businessworld"
     },
     {
-     "t": "12-25 02:30",
-     "title": "The US and China have agreed to extend their trade truce for six months, unrelated to the semiconductor export restrictions bill. - GIGAZINE"
+     "t": "12-26 04:50",
+     "title": "Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027? - The Economic Times"
+    },
+    {
+     "t": "12-26 02:24",
+     "title": "Gasoline and diesel prices today, December 26, 2026: Prices fall across the board, Brent crude drops below $90/barrel. - Vietnam.vn"
+    },
+    {
+     "t": "12-26 01:29",
+     "title": "Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand - FXEmpire"
+    },
+    {
+     "t": "12-25 23:51",
+     "title": "Fuel prices today, December 26th: Awaiting the final adjustment of 2026. - Vietnam.vn"
+    },
+    {
+     "t": "12-25 20:12",
+     "title": "Brent Crude Price: $90.80 Last Close; Tanker Hit Off Jubail - globaloilshock.com"
+    },
+    {
+     "t": "12-25 18:21",
+     "title": "Oil market faces wide range of price scenarios for 2027 - AzerNews"
+    },
+    {
+     "t": "12-25 18:17",
+     "title": "Oil Price Forecast: Brent Gains 48% in 2026, but Could Fall to $77 Next Year - CryptoRank"
+    },
+    {
+     "t": "12-25 14:42",
+     "title": "Oil Prices Steady At $90 As Brent Eyes 48% Annual Gain - Arise News"
+    },
+    {
+     "t": "12-25 14:10",
+     "title": "Crude Oil Prices Mixed as Iran Fears Ease - Business Post Nigeria"
     }
    ],
    "bigtech": [
     {
-     "t": "12-25 21:52",
-     "title": "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26% - The Globe and Mail"
+     "t": "12-26 11:45",
+     "title": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker. - The Motley Fool"
     },
     {
-     "t": "12-25 21:39",
-     "title": "Could the AI Stock Bubble Burst in 2027? RBC Warning Puts Nvidia and AMD Stocks in Focus - Stocks Down Under"
+     "t": "12-26 11:27",
+     "title": "Should You Sell Apple Stock Like Warren Buffett Did? - The Motley Fool"
     },
     {
-     "t": "12-25 20:08",
-     "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Motley Fool"
+     "t": "12-26 10:30",
+     "title": "Michael Burry Pivots From Nvidia to Short an AI 'Bubble Stock' Lurking in Most Retirement Portfolios - FinanceBuzz"
     },
     {
-     "t": "12-25 19:07",
-     "title": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership? - Yahoo Finance"
+     "t": "12-26 10:12",
+     "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell? - The Motley Fool"
     },
     {
-     "t": "12-25 18:53",
-     "title": "The 3 Best Stocks to Buy Before the New Year - The Globe and Mail"
+     "t": "12-26 10:02",
+     "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - The Motley Fool"
     },
     {
-     "t": "12-25 18:29",
-     "title": "The 3 Best Stocks to Buy Before the New Year - The Motley Fool"
+     "t": "12-26 09:45",
+     "title": "3 reasons why Nvidia stock could rise 63.7% and beat the S&P 500 in 2027 - Yahoo Finance UK"
     },
     {
-     "t": "12-25 18:17",
-     "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia - 24/7 Wall St."
+     "t": "12-26 09:33",
+     "title": "META_TITLE_QUOTE - Yahoo Finance"
     },
     {
-     "t": "12-25 18:17",
-     "title": "Nvidia’s biggest bull resets his stock price target for 2027 - Yahoo Finance"
+     "t": "12-26 08:36",
+     "title": "I asked ChatGPT to find me the next ‘Nvidia stock’ and it gave me this… - Yahoo Finance UK"
     },
     {
-     "t": "12-25 18:03",
-     "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia - Nasdaq"
+     "t": "12-26 08:30",
+     "title": "SpaceX Could Be Worth This Much if Its Nvidia-Powered Space Data Centers Take Off - The Motley Fool"
     },
     {
-     "t": "12-25 17:15",
-     "title": "ChatGPT predicts Nvidia stock price for 2027 - Cryptonews.net"
+     "t": "12-26 08:28",
+     "title": "Nvidia Spent $62 Billion Buying Its Own Stock at an Average Price of $205 - Coinpaper"
     },
     {
-     "t": "12-25 17:07",
-     "title": "‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week - Yahoo Finance"
+     "t": "12-26 05:30",
+     "title": "What does Nvidia's profit margin actually mean for NASDAQ:NVDA by chanceuponatrade - TradingView"
     },
     {
-     "t": "12-25 17:00",
-     "title": "Catalyst Watch: Santa Claus rally hopes, Tesla deliveries, and M&A votes (SPY) - Seeking Alpha"
+     "t": "12-26 05:24",
+     "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth. - Nasdaq"
     }
    ],
    "weekAhead": [
     {
-     "t": "12-25 17:21",
-     "title": "Prediction: This Stock Could Double by the End of 2027 - The Globe and Mail"
+     "t": "12-26 11:01",
+     "title": "Wall Street and European Equities Rally Ahead of Christmas; Dow Jones Surpasses 50,500 Mark - The Hawk"
+    },
+    {
+     "t": "12-26 11:01",
+     "title": "Asian Markets Deliver Mixed Weekly Performance Despite Wall Street Rally; Hang Seng Advances While Nikkei Retreats - The Hawk"
+    },
+    {
+     "t": "12-26 10:08",
+     "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - The Boston Globe"
+    },
+    {
+     "t": "12-26 04:57",
+     "title": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com"
+    },
+    {
+     "t": "12-26 04:47",
+     "title": "Wall Street rises ahead of Christmas, market divided on 2027 outlook. - Vietnam.vn"
+    },
+    {
+     "t": "12-25 18:53",
+     "title": "Watch Barron's Roundtable Online - Fox Business"
     },
     {
      "t": "12-25 15:36",
@@ -621,86 +681,16 @@
      "title": "S&P 500 Futures Rise 0.66% to 7,490.25 as China Truce Lifts Wall Street: What to Expect When Markets Reopen After Christmas - BBN Times"
     },
     {
-     "t": "12-25 05:04",
-     "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters"
+     "t": "12-25 08:00",
+     "title": "DrJaguar8 | WEEKLY MARKET INTELLIGENCE: The Year-End Illusion: Is Wall Street Building a Stronger Bull Market or Simply Dressing Up for 2027? The Weekly Recap and Forecast 122126–123126 - Moomoo"
     },
     {
      "t": "12-25 03:40",
      "title": "Wall Street rises ahead of Christmas, tech stocks support index rally - IDNFinancials"
     },
     {
-     "t": "12-25 01:32",
-     "title": "Watch Barron's Roundtable Online - Fox Business"
-    },
-    {
-     "t": "12-24 23:14",
-     "title": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com"
-    },
-    {
-     "t": "12-24 21:01",
-     "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News"
-    },
-    {
-     "t": "12-24 19:15",
-     "title": "US Stock Market today: Christmas cheers Wall Street as S&P 500, Nasdaq, Dow Jones jump ahead of holiday pe - The Economic Times"
-    },
-    {
-     "t": "12-24 17:31",
-     "title": "Earnings Calendar, Analyst Estimates And Stocks To Watch - Investor's Business Daily"
-    },
-    {
-     "t": "12-24 15:56",
-     "title": "SpaceX Stock Is Up 17% in a Month as Dan Ives Raises His Target to $250. Can SPCX Hit $200 Before the End of 2027? - 24/7 Wall St."
-    }
-   ],
-   "influencers": [
-    {
-     "t": "12-25 19:50",
-     "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million - Yahoo Finance"
-    },
-    {
-     "t": "12-25 15:00",
-     "title": "EXCLUSIVE: America Is ‘Far Too Dependent’ on Elon Musk’s SpaceX — Expert Warns Starship Transition Could - Benzinga"
-    },
-    {
-     "t": "12-25 13:30",
-     "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income? - MarketWatch"
-    },
-    {
-     "t": "12-25 12:00",
-     "title": "Elon Musk's Tesla Had a Wild 2026: From Flying Roadster, SpaceX Merger Drama, Robotaxis to a $100 Billion Chip Bet - Benzinga"
-    },
-    {
-     "t": "12-25 11:57",
-     "title": "Elon Musk issues dramatic 2027 prediction - Yahoo Finance"
-    },
-    {
-     "t": "12-25 11:53",
-     "title": "Warren Buffett's \"Casino\" Warning Fits the Prediction-Market Boom - The Motley Fool"
-    },
-    {
-     "t": "12-25 08:38",
-     "title": "Elon Musk Predicts Digital Superintelligence Will Exceed ‘Almost All’ Humans at ‘Everything in 2027’ - Benzinga"
-    },
-    {
-     "t": "12-25 07:39",
-     "title": "Scott Bessent Disputes Iran Claim of Tankers Hitting Mines - United States Brent Oil Fund, LP ETV (ARCA:B - Benzinga"
-    },
-    {
-     "t": "12-25 02:55",
-     "title": "‘You Are a Traitor’: Elon Musk Hits Out at Jimmy Panetta Over SpaceX’s Starlink Limits on Ukraine - Benzinga"
-    },
-    {
-     "t": "12-24 15:31",
-     "title": "Warren Buffett's Strategy To Handle A Stock Market Crash - rancakmedia.com"
-    },
-    {
-     "t": "12-24 14:45",
-     "title": "Warren Buffett Said Big Market Declines \"Offer Extraordinary Opportunities.\" Berkshire Hathaway Stock Has Recovered From All 5 of Its 30% Drops Since 1980. - The Motley Fool"
-    },
-    {
-     "t": "12-24 14:36",
-     "title": "Robinhood CEO Vlad Tenev could earn $17 billion in Musk-style pay deal - Yahoo Finance"
+     "t": "12-24 21:39",
+     "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters"
     }
    ]
   },
@@ -708,44 +698,35 @@
  },
  "record": {
   "record": {
-   "scored": 13,
-   "hits": 6,
-   "inRange": 4
+   "scored": 14,
+   "hits": 7,
+   "inRange": 5
   },
   "last": {
-   "weekOf": "2026-12-14",
-   "label": "שבוע שלילי מתון",
-   "prob": 60,
-   "close": 7301.33,
-   "actual": 3.33,
-   "hit": false,
-   "inRange": false,
+   "weekOf": "2026-12-21",
+   "label": "ריבאונד טכנולוגי, רוחב חלש",
+   "prob": 55,
+   "close": 7430.93,
+   "actual": 1.78,
+   "hit": true,
+   "inRange": true,
    "claims": {
     "sellDay": {
-     "hit": true,
-     "days": [
-      {
-       "date": "2026-12-14",
-       "chg": -1.15
-      },
-      {
-       "date": "2026-12-15",
-       "chg": -1.3
-      }
-     ]
+     "hit": false,
+     "days": []
     },
     "breadth": {
-     "hit": true,
-     "value": 40.9,
+     "hit": false,
+     "value": 51.4,
      "source": "pctMa50"
     },
     "vix": {
-     "hit": false,
-     "value": -17.6,
+     "hit": true,
+     "value": -30.6,
      "source": "vixLight"
     }
    },
-   "scoredAt": "19/12/2026 05:46"
+   "scoredAt": "26/12/2026 05:46"
   },
   "history": [
    {
@@ -1377,14 +1358,37 @@
      }
     ],
     "headline": "שבוע מקוצר לפני חג: ריבאונד מובל-טכנולוגיה מול רוחב חלש, ומבחן אינפלציה ברביעי",
-    "savedAt": "20/12/2026 15:01"
+    "savedAt": "20/12/2026 15:01",
+    "result": {
+     "close": 7430.93,
+     "actual": 1.78,
+     "hit": true,
+     "inRange": true,
+     "claims": {
+      "sellDay": {
+       "hit": false,
+       "days": []
+      },
+      "breadth": {
+       "hit": false,
+       "value": 51.4,
+       "source": "pctMa50"
+      },
+      "vix": {
+       "hit": true,
+       "value": -30.6,
+       "source": "vixLight"
+      }
+     },
+     "scoredAt": "26/12/2026 05:46"
+    }
    }
   ]
  },
  "_meta": {
-  "updatedAt": "26/12/2026 00:01",
+  "updatedAt": "26/12/2026 14:01",
   "builtDay": "2026-12-26",
-  "builtHour": 0,
+  "builtHour": 14,
   "source": "build_week_ahead"
  }
 }
