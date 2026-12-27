@@ -77,6 +77,7 @@ assert ch.check_home(good) == [] and len(ch.check_home(dict(good, what="VIX " + 
 for bad in ("העסקאות על ה-SPY ירדו 1% השבוע, וזה היה חריג מאוד.", "S&P 500 עלה 1.2% השבוע, אבל האופציות נשארו דובי.", "S&P 500 עלה 1.2% השבוע, אבל האופציות דוביות מאוד."):
     assert len(ch.check_home(dict(good, market=bad))) == 1, bad
 assert ch.check_home(dict(good, market="S&P 500 עלה 1.2% השבוע, אחרי דיווח מדובאי ושורת נתונים.")) == []
-fc = {"time": "14:50", "headline": "שבוע דליל עם נטייה קלה לירידה, והפד במרכז", "tldr": "למעלה מושך שבוע חזק. למטה מושך הפד.", "action": "א · ב · ג", "forecast": {"bear": ["ירידה ב-53% מהשנים."], "bull": []}}
+fc = {"time": "14:50", "headline": "הפד העלה ריבית, וביום רביעי נדע מה נאמר בחדר", "tldr": "למעלה מושך שבוע חזק. למטה מושך הפד.", "action": "א · ב · ג", "forecast": {"bear": ["ירידה ב-53% מהשנים."], "bull": []}}
 assert ch.check_forecast(fc) == [] and len(ch.check_forecast(dict(fc, time="07:50", home={"what": "x"}, action="א · ב · ג · ד", tldr="דובי " * 60))) == 5
+assert len(ch.check_forecast(dict(fc, headline="שבוע דליל עם נטייה קלה לירידה, והפד במרכז"))) == 1
 print("OK")
