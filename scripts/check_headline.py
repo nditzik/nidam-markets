@@ -3,6 +3,7 @@
 check_headline.py — בדיקת כותרת לפני כתיבה (26.12.2026). הכללים: scripts/prompts/_language.md, "איך כותבים כותרת".
 
   python3 scripts/check_headline.py "הכותרת" [--macro]
+  python3 scripts/check_headline.py --forecast    # כותרת ראשון אחר הצהריים (week_forecast.md): eventUpdate חדש כולו
   python3 scripts/check_headline.py --home        # השדה home בכל הכותרות השמורות (מבנה הכותרת הראשית)
 "OK" (קוד 0) או רשימת בעיות (קוד 3). --macro = עדכון על נתון שפורסם עכשיו: מותר לפתוח בשם הנתון ובמספר.
 הבדיקה עוזרת לכותב ואינה חוסמת: כשהאופציות, הרוחב או ה-VIX הם באמת הסיפור של היום — מותר להשאיר.
@@ -79,6 +80,29 @@ def check_home(h):
     return err
 
 
+def check_forecast(eu):
+    """כותרת הצפי השבועי: עדכון חדש ולא forecast שהודבק על עדכון הבוקר."""
+    f = eu.get("forecast") or {}
+    if not f:
+        return ["אין forecast ב-eventUpdate"]
+    err = ["headline " + x for x in check(eu.get("headline") or "")]
+    tl, act = (eu.get("tldr") or "").strip(), [x for x in (eu.get("action") or "").split(" · ") if x.strip()]
+    if (eu.get("time") or "")[:5] < "14:00":
+        err.append("time %s — זו השעה של עדכון הבוקר; לכתוב eventUpdate חדש כולו" % eu.get("time"))
+    if len(tl.split()) > 45 or len(re.findall(r"[.!?](?:\s|$)", tl)) != 2:
+        err.append("tldr: בדיוק שני משפטים, עד 45 מילים (עכשיו %d מילים)" % len(tl.split()))
+    if len(act) != 3:
+        err.append("action: שלושה פריטים מופרדים ב-' · ' (עכשיו %d)" % len(act))
+    if eu.get("home"):
+        err.append("home לא נכתב בכותרת הצפי — להסיר")
+    for k, v in [("tldr", tl), ("action", eu.get("action") or "")] + [(k, x) for k in ("bear", "bull") for x in f.get(k) or []]:
+        if JARGON.search(v):
+            err.append("%s: '%s' — לכתוב 'נוטות לירידות' / 'נוטות לעליות', ו-S&P 500 במקום SPY" % (k, JARGON.search(v).group()))
+        if SIGNED.search(v):
+            err.append("%s: מספר עם סימן מתהפך בעברית" % k)
+    return err
+
+
 def homes(root=ROOT):
     """כל הבלוקים השמורים: (שם, home או None)."""
     out = []
@@ -95,6 +119,11 @@ def homes(root=ROOT):
 
 
 if __name__ == "__main__":
+    if "--forecast" in sys.argv:
+        with open(os.path.join(ROOT, "data", "claude_analysis.json"), encoding="utf-8") as fh:
+            e = check_forecast(json.load(fh).get("eventUpdate") or {})
+        print("OK" if not e else "\n".join("· " + x for x in e))
+        sys.exit(3 if e else 0)
     if "--home" in sys.argv:
         bad = 0
         for name, h in homes():
