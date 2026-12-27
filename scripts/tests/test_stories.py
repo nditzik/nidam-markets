@@ -74,4 +74,7 @@ assert len(ch.check("S&P 500 עלה 0.82%, VIX צנח ל-15.7: נתוני אינ
 assert ch.check("הבורסה עלתה היום", ["הבורסה עלתה אתמול"])
 good = {"what": "א" * 80, "also": "ב" * 40, "market": "S&P 500 עלה 1.2% היום, ורוב המניות עלו איתו.", "next": "ביום רביעי פרוטוקול הפד."}
 assert ch.check_home(good) == [] and len(ch.check_home(dict(good, what="VIX " + "א" * 80, market="המדד עלה " + "א" * 40, next=""))) == 3
+for bad in ("העסקאות על ה-SPY ירדו 1% השבוע, וזה היה חריג מאוד.", "S&P 500 עלה 1.2% השבוע, אבל האופציות נשארו דובי.", "S&P 500 עלה 1.2% השבוע, אבל האופציות דוביות מאוד."):
+    assert len(ch.check_home(dict(good, market=bad))) == 1, bad
+assert ch.check_home(dict(good, market="S&P 500 עלה 1.2% השבוע, אחרי דיווח מדובאי ושורת נתונים.")) == []
 print("OK")

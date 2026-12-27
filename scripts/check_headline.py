@@ -16,6 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAX = 60
 INDEX_OPEN = re.compile(r"^\W*(?:S&P|SPY|QQQ|Nasdaq|נאסד|חוז[הי]|המדד|מדד S&P)", re.I)
 TECH = re.compile(r"אופציות|הרוחב|רוחב (?:צר|רחב|חלש)|VIX|ממוצע \d|הכסף הגדול|דובי|שורי|רמזור", re.I)
+JARGON = re.compile(r"(?<![א-ת])[הובלמש]{0,2}(?:דובי|שורי)(?:ת|ים|ות)?(?![א-ת])|\b(?:SPY|QQQ|SPX|RSP)\b")
 SIGNED = re.compile(r"(?:^|[\s(])[+−-]\d")
 
 
@@ -69,6 +70,8 @@ def check_home(h):
             err.append("home.%s: צריך %d–%d תווים (עכשיו %s)" % (k, lo, hi, len(v) if isinstance(v, str) else "חסר"))
         elif SIGNED.search(v):
             err.append("home.%s: מספר עם סימן מתהפך בעברית — לכתוב במילים" % k)
+        elif JARGON.search(v):
+            err.append("home.%s: '%s' — לקורא רגיל: 'נוטות לירידות' / 'נוטות לעליות', ו-S&P 500 במקום SPY" % (k, JARGON.search(v).group()))
         elif k != "market" and TECH.search(v):
             err.append("home.%s: מונח טכני — מקומו ב-market" % k)
     if isinstance(h, dict) and "%" not in str(h.get("market")):
