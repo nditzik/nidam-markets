@@ -86,6 +86,8 @@ def check_forecast(eu):
     if not f:
         return ["אין forecast ב-eventUpdate"]
     err = ["headline " + x for x in check(eu.get("headline") or "")]
+    if re.search(r"נטייה|שבוע (?:דליל|חיובי|שלילי|שקט|מפוצל)", eu.get("headline") or ""):
+        err.append("headline: זה הצפי ולא סיפור — לכתוב את סיפור המאקרו של השבוע; הצפי מוצג מתחת כמספר")
     tl, act = (eu.get("tldr") or "").strip(), [x for x in (eu.get("action") or "").split(" · ") if x.strip()]
     if (eu.get("time") or "")[:5] < "14:00":
         err.append("time %s — זו השעה של עדכון הבוקר; לכתוב eventUpdate חדש כולו" % eu.get("time"))
