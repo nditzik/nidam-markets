@@ -254,6 +254,11 @@ jobs:
         continue-on-error: true
         run: python scripts/build_sector_rs.py
 
+      # --- 29.12.2026: שורות הסקטורים של הדשבורד לפי sector_rs.json — מקור אחד לכל האתר ---
+      - name: Align dashboard sector lines
+        continue-on-error: true
+        run: python scripts/align_sectors.py
+
       # --- ימים חריגים — מה קרה אחר כך (6.11.2026, np182): כל נפילה של 3%+ ב-S&P מאז 2000 →
       #     data/unusual_days.json. בסיס Barchart (data/history/barchart) + history.json/indices.json לימים החדשים ---
       - name: Build unusual days (what happened after)
