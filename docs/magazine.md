@@ -36,7 +36,7 @@
 | `brief[5]` | "בקצרה" — חמש שורות |
 | `hero` | רשות (np245): גרף הפתיחה בדף הכתבה, `{title, groups[{name, rows[{l, v, t, est}]}], note}` — `est` = עמודה מפוספסת (תחזית), `t` = טקסט במקום המספר. בלי `hero` מוצגת `image`; בבית תמיד `image` |
 | `sections[]` | `{h, paras[], figure}` — פרק לכל כותרת. פסקה = טקסט, או `{h, t}` (כותרת משנה + טקסט), או `{split:[{h,t},{h,t}]}` (שני צדדים זה ליד זה) |
-| `sections[].figure` | רשות (np245): `{kind, after, title, sub, src, rows}`; `after` = אחרי כמה פסקאות. `bars` / `diverge`: rows `[{n, s, v, t}]` (v באחוזים, או `t` לטקסט אחר). `table`: `head[]`, rows `[שם, {v, s}, {v, s}]` |
+| `sections[].figure` | רשות (np245): `{kind, after, title, sub, src, rows}`; `after` = אחרי כמה פסקאות. `bars` / `diverge`: `max` רשות (np253) — סולם קבוע, 100 כשהשורות הן אחוזים מתוך 100; rows `[{n, s, v, t}]` (v באחוזים, או `t` לטקסט אחר). `table`: `head[]`, rows `[שם, {v, s}, {v, s}]` |
 | `known[3]` | `{head, mark: ok/part/no, items[{t, src}]}` — "מה ידוע, מה דווח ומה מוכחש" |
 | `table` | `{title, head, rows[[יום, סגירה, שינוי, מה קרה]], chartSkip[], mark{d,label}, note}` — הגרף נבנה מהשורות; `chartSkip` = ימים שלא בגרף |
 | `timeline[]` | `{d, t, txt, src, url, key, top}` — `top` = מוצג ב"עיקרי האירועים"; `key` = מודגש |
