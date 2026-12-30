@@ -1154,7 +1154,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np251";
+  var TA_VER = "np252";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
@@ -2681,7 +2681,7 @@
     var head = '<span class="np-today">' + todayLine() + "</span>" +
       // 26.9.2026 (איציק): שעת הכתיבה של הסיכום — כדי שיהיה ברור מתי הכותרת התחלפה משישי לשבועי
       '<span class="np-k np-evt-mid">🗓 סיכום השבוע · <b dir="ltr">' + esc(w.label || "") + "</b>" +
-        ((nar.writtenAt && /\d{1,2}:\d{2}/.test(nar.writtenAt)) ? ' · <span class="np-upd">נכתב <b dir="ltr">' + esc(/(\d{1,2}:\d{2})/.exec(nar.writtenAt)[1]) + "</b></span>" : "") +
+        ((nar.writtenAt && /\d{1,2}:\d{2}/.test(nar.writtenAt)) ? ' · <span class="np-upd">נכתב ' + stampDT(nar.writtenAt) + "</span>" : "") +
         (nar.pending ? ' · <span class="np-upd">הסיכום המילולי ייכתב בשעה הקרובה</span>' : "") + "</span>" +
       '<h2 class="np-h1' + (longH1 ? " np-h1-long" : "") + '">' + esc(first) + "</h2>";
     // np129 (10.10.2026, איציק: "יותר מידע ופחות נתונים טכניים… קצר תמציתי"): כשהסיכום נושא drivers —
@@ -2951,7 +2951,7 @@
           (pm ? ' · <b class="num ' + pmCls + '" dir="ltr">' + esc(pm[1]) + "</b>" : "") +
           // 25.9.2026 (איציק): שעת הכתיבה של הניתוח — כדי שיהיה ברור מתי "הבוקר" של הכותרת
           ((ca._meta && ca._meta.updatedAt && /\d{1,2}:\d{2}/.test(ca._meta.updatedAt))
-            ? ' · <span class="np-upd">עודכן <b dir="ltr">' + esc(/(\d{1,2}:\d{2})/.exec(ca._meta.updatedAt)[1]) + "</b></span>" : "") + "</span>" +
+            ? ' · <span class="np-upd">עודכן ' + stampDT(ca._meta.updatedAt) + "</span>" : "") + "</span>" +
         '<h2 class="np-h1">' + esc(ca.headline) + "</h2>" +
         (caHome ? caHome + foot : "");
       if (caHome) return;
@@ -3263,6 +3263,12 @@
     var age = Date.now() - ts;
     var ttl = (eu.kind === "preview" ? 26 : 18) * 3600e3;
     return (age > -3600e3 && age < ttl) ? eu : null;
+  }
+
+  /* np252 (30.12.2026, איציק: "תמיד תאריך ושעה"): "30/12/2026 06:18" → "30.12 · 06:18" — הסגירה והכתיבה הן בימים שונים */
+  function stampDT(s) {
+    var m = /(\d{1,2})\/(\d{1,2})\/\d{4}/.exec(s || ""), t = /(\d{1,2}:\d{2})/.exec(s || "");
+    return (m ? '<b dir="ltr">' + (+m[1]) + "." + (+m[2]) + "</b> · " : "") + (t ? '<b dir="ltr">' + esc(t[1]) + "</b>" : "");
   }
 
   /* np251 (30.12.2026, איציק: "יש רק שעה — התאריך ואז השעה"): "29.12 · " לפני השעה בעדכון-אירוע */
