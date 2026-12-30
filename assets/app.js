@@ -613,7 +613,7 @@
         }).join("") + "</tr>";
       }).join("") + "</tbody></table>";
     } else {
-      var dv = f.kind === "diverge", mx = f.max || Math.max.apply(null, f.rows.map(function (r) { return Math.abs(r.v); }));
+      var dv = f.kind === "diverge", mx = Math.max.apply(null, f.rows.map(function (r) { return Math.abs(r.v); }));
       body = '<div class="ma-bars">' + f.rows.map(function (r) {
         var w = Math.abs(r.v) / mx * (dv ? 50 : 100), t = r.t || maPct(r.v);
         return '<div class="ma-br"><span class="ma-bn"><bdi>' + esc(r.n) + "</bdi><small>" + magTx(r.s || "") + '</small></span><span class="ma-tr' + (dv ? " mid" : "") + '"><i class="' + (dv ? (r.v > 0 ? "u" : "d") : "") + '" style="' +
@@ -1154,7 +1154,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np253";
+  var TA_VER = "np252";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
