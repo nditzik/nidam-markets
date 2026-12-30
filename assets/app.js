@@ -1154,7 +1154,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np250";
+  var TA_VER = "np251";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
@@ -2904,7 +2904,7 @@
       el.innerHTML =
         '<span class="np-today">' + todayLine() + "</span>" +
         '<span class="np-k ' + (euCalm ? "np-evt-mid" : "np-evt") + '">' + euIco +
-          " " + euLbl + (pst ? "" : ' · <b dir="ltr">' + esc(eu.time || "") + "</b>") + "</span>" +
+          " " + euLbl + (pst ? "" : ' · ' + evDay(eu) + '<b dir="ltr">' + esc(eu.time || "") + "</b>") + "</span>" +
         (pst ? pst.line : "") +
         '<h2 class="np-h1">' + esc(eu.headline) + "</h2>" +
         (euHome ? euHome + (eu.kind === "preview" ? forecastHtml(FCAST && FCAST.current, true) : "") + (eu.kind === "preview" && FCAST && FCAST.current ? footPlain : foot) : "");
@@ -3265,6 +3265,12 @@
     return (age > -3600e3 && age < ttl) ? eu : null;
   }
 
+  /* np251 (30.12.2026, איציק: "יש רק שעה — התאריך ואז השעה"): "29.12 · " לפני השעה בעדכון-אירוע */
+  function evDay(eu) {
+    var m = /^\d{4}-(\d\d)-(\d\d)$/.exec(eu.date || "");
+    return m ? '<bdi class="num" dir="ltr">' + (+m[2]) + "." + (+m[1]) + "</bdi> · " : "";
+  }
+
   /* כרטיס "הניתוח היומי" המלא — בראש טאב מדדים */
   function claudeCardHtml(d) {
     var ca = (CA && CA.date === d.date) ? CA : null;
@@ -3274,7 +3280,7 @@
     var euLine = eu
       ? '<p class="' + (euCalm2 ? "np-evt-mid" : "np-evt") + '" style="margin:0 0 10px">' +
         (eu.kind === "midday" ? "🕑" : eu.kind === "preview" ? "🗓" : eu.kind === "preopen" ? "🔔" : "🔴") +
-        " <b>" + (eu.kind === "preview" || eu.kind === "preopen" ? "" : "עדכון ") + esc(eu.event || "") + " · " + esc(eu.time || "") + ":</b> " + esc(eu.headline) + "</p>"
+        " <b>" + (eu.kind === "preview" || eu.kind === "preopen" ? "" : "עדכון ") + esc(eu.event || "") + " · " + evDay(eu) + "<bdi>" + esc(eu.time || "") + "</bdi>:</b> " + esc(eu.headline) + "</p>"
       : "";
     return '<div class="section-title" style="margin-top:0">🧠 הניתוח היומי</div>' +
       '<div class="card np-ca">' +
