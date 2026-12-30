@@ -3,6 +3,11 @@
 קובץ זה נקרא בתחילת כל סשן ומתעדכן לפני כל push (ראו "נהלי סשן" ב-CLAUDE.md).
 שורה לכל סשן/משימה: תאריך · מה נעשה · מה נשאר פתוח.
 
+## 30.12.2026 (רביעי 06:09, רוטינת nidam-daily-market-analysis) — רק סעיף 8 (מה החברה עושה)
+- `daily_state.date` עדיין 29.12 (איציק עוד לא דחף) — אין ניתוח חדש. בדקתי את שלושת החריגים בסעיף 5: fourpillars 29.12 עם notes.json (נכתב מוקדם יותר הבוקר, commit 366d97d), earnings_prep.recent — כל `newReport` תואם ל-forDate ברשומת earnings_review_notes (ACN/MU/NKE); fundamentals חסרות `about` — 4 (BBTX, MDXG, PAVM, XRPN, נוספו ליקום ע"י ריצות ה-Action שאחרי כתיבת הערות ארבעת העמודים).
+- כתבתי משפט עברי זהיר לכל אחת (ביוטכנולוגיה/מכשור רפואי/קונגלומרט פיננסי, לפי sector/industry בלבד — לא הכרתי את כולן בביטחון), `data/company_blurbs.json` + `build_fundamentals.py` שכפל ל-`about`. commit+push בודד.
+- פתוח: לבדוק שהניתוח היומי המלא נכתב כש-daily_state יתקדם ל-30.12.
+
 ## 29.12.2026 (שלישי 06:xx, רוטינת nidam-daily-market-analysis) — ניתוח יומי מלא + מעבר למספרים
 ## 30.12.2026 — "דווקא" בלי ניגוד
 - `home.market` של הבוקר תוקן (המדד ורוב המניות ירדו יחד); כלל ב-`_language.md`.
