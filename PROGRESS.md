@@ -3,6 +3,11 @@
 קובץ זה נקרא בתחילת כל סשן ומתעדכן לפני כל push (ראו "נהלי סשן" ב-CLAUDE.md).
 שורה לכל סשן/משימה: תאריך · מה נעשה · מה נשאר פתוח.
 
+## 30.12.2026 (רביעי 06:09, רוטינת nidam-daily-market-analysis) — רק סעיף 8 (מה החברה עושה)
+- `daily_state.date` עדיין 29.12 (איציק עוד לא דחף) — אין ניתוח חדש. בדקתי את שלושת החריגים בסעיף 5: fourpillars 29.12 עם notes.json (נכתב מוקדם יותר הבוקר, commit 366d97d), earnings_prep.recent — כל `newReport` תואם ל-forDate ברשומת earnings_review_notes (ACN/MU/NKE); fundamentals חסרות `about` — 4 (BBTX, MDXG, PAVM, XRPN, נוספו ליקום ע"י ריצות ה-Action שאחרי כתיבת הערות ארבעת העמודים).
+- כתבתי משפט עברי זהיר לכל אחת (ביוטכנולוגיה/מכשור רפואי/קונגלומרט פיננסי, לפי sector/industry בלבד — לא הכרתי את כולן בביטחון), `data/company_blurbs.json` + `build_fundamentals.py` שכפל ל-`about`. commit+push בודד.
+- פתוח: לבדוק שהניתוח היומי המלא נכתב כש-daily_state יתקדם ל-30.12.
+
 ## 29.12.2026 (שלישי 06:xx, רוטינת nidam-daily-market-analysis) — ניתוח יומי מלא + מעבר למספרים
 ## 30.12.2026 — "דווקא" בלי ניגוד
 - `home.market` של הבוקר תוקן (המדד ורוב המניות ירדו יחד); כלל ב-`_language.md`.
@@ -1205,3 +1210,10 @@
 נבדקו שלושת החריגים לפני הכתיבה (לא רלוונטי כי התאריך התקדם — נכתב ניתוח מלא ישירות). אחרי הכתיבה: סעיף 5 (לקראת הדוח) — `items` ריק, אין מה לכתוב. סעיף 6 (אחרי הדוח) — כל 5 ה-`recent` עם `newReport` (ACN/MU/NKE/ORCL/AVGO) עם `forDate` תואם ל-`date` שלהן ב-`earnings_review_notes.json` (ה-`date` הוא שדה ה-`recent`, לא `newReport.date` שיכול להיות יום אחרי בדיווחי אחרי-הסגירה — ראו MU) — אין מה לכתוב. סעיף 7 (ארבעת העמודים) — אין תיקיית `fourpillars` חדשה בלי `notes.json` (האחרונה 2026-12-22, מלאה; אין תיקייה ל-23.12). **סעיף 8:** 16 חברות חסרות about (AIRT, ALK, ASLE, BMRN, BXP, CHRW, DNLI, ESOA, EXPO, FRMI, FVR, GLSI, HLLY, RVMD, SPHR, VMRK) — נכתבו משפטים מעוגנים ב-name/sector/industry → `data/company_blurbs.json`.
 
 `lint_advice.py` לפני ואחרי: 0 ניסוחים לביקורת. **קונפליקט ברבייס לפני הדחיפה:** ה-Action המקביל רענן את `data/fundamentals.json` באמצע (universe זהה 732, אבל count 2074 מול 2083 שלי מקודם — כולל 2 חברות נוספות שדרשו about: ESOA, GLSI). הרצתי בטעות `build_fundamentals.py` במלואו על הבסיס המקומי (ישן, בלי רשת) אחרי הרבייס — זה **מחק 15 סמלים** (ADSE, APPS, BRBS, BWAY, CF, CIX, CYPH, KINS, LXFR, MDA, MMLP, NVCT, PRTS, RNR, SERA) בגלל ניקוי-45-יום שהתבסס על קבצי יקום מקומיים לא עדכניים. תוקן בקומיט נפרד: `git show <remote-sha>:data/fundamentals.json` לבסיס הטרי, ופאטצ' ידני רק של שדה `about` ל-16 הסמלים (בלי להריץ את הסקריפט כולו) — אומת 0 הבדלים בשדות אחרים מול ה-remote. **כלל נוסף לזכור:** אחרי רבייס שמיזג `fundamentals.json` מה-remote, **אל תריץ `build_fundamentals.py` במלואו בסנדבוקס** — רק פאטצ' ידני של שדה `about` לסמלים החסרים; הסקריפט המלא (גם בלי רשת) עלול להפעיל לוגיקת ניקוי שתלויה בקבצי יקום מקומיים לא-עדכניים ולמחוק סמלים אמיתיים. heartbeat + שני קומיטים + push (הראשון נדחה once, הצליח אחרי rebase+תיקון).
+
+## 2026-12-30 (ריצה אוטומטית — daily-analysis, רביעי 07:09 IL)
+
+**נעשה:** `daily_state.date` (2026-12-29) זהה לתאריך שכבר ב-`claude_analysis.json` — לא נכתב ניתוח יומי חדש. נבדקו שלושת חריגי סעיף 5: (א) **`data/fourpillars/2026-12-29/`** — יש `report.json` (14 מניות, 12 כשירות) אבל **אין** `notes.json`; (ב) `data/fundamentals.json` — 0 חברות חסרות about; (ג) `earnings_prep.json.recent` מול `earnings_review_notes.json` — 3 מ-4 (ACN/MU/NKE) עם `forDate` תואם, הרביעית (LEN) בלי `newReport` כלל — תקין, אין מה לכתוב. בוצע רק סעיף 7:
+- **סעיף 7:** נכתב `data/fourpillars/2026-12-29/notes.json` — הערה לכל אחת מ-14 המניות (עוצמה גבוהה 4/4 PRCH/MGNI/SAIL/OSPN כולן עד כ-3% מהשיא; פריצה 5/7 (NXDR/PAY/GE/FSS/ARLO, כולן חוות דעת 72% קנייה מעל הטווח האידיאלי) ו-2 נכשלו (RKT/CBIO, עוצמה מתחת לסף); עוף חול 3/3 ATEC/NU/PINS — קו מגמה בקנייה וחוות דעת מכירה אך מתחת לממוצע 100, התבנית עוד לא הושלמה). מצב השוק זהיר (מד 46, SPY מתחת לממוצע 50, VIX 15.55 צהוב, S&P 5.4% מתחת לשיא). `top`: PRCH/SAIL/NXDR/GE/FSS (העדפת RSI 50–65 וקרבה לשיא, כנדרש בשוק מתחת לממוצע 50). נבדק: בלי חפיפה לדוחות קרובים (`earnings.json.week`/`window`) או ל"עומדות בתנאי הסריקה" (`picks.json`). `python3 scripts/build_fourpillars.py` רינדר את `data/trades/trades-2026-12-29.html`.
+
+`lint_advice.py` לפני ואחרי: 0 ניסוחים לביקורת. heartbeat + commit + push (הצליח בניסיון הראשון, בלי קונפליקט).
