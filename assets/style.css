@@ -3222,3 +3222,7 @@ b.ta-mid, :root:not([data-theme="light"]) b.ta-mid { color: var(--text-soft); }
   .hl > div { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 14px; padding: 19px 0; }
   .hl dt { font-size: 16px; line-height: 1.75; } .hl dd { font-size: 18px; }
 }
+/* np252: "נכתב 26.12 · 09:07" בסיכום השבוע — בלי תגיות ובלי שבירה באמצע (רק טווח השבוע בתגית) */
+.bd-lead .np-k .np-upd { white-space: nowrap; }
+.bd-lead .np-k.np-evt-mid .np-upd { font-size: .82em; font-weight: 500; color: var(--text-soft); }
+.bd-lead .np-k.np-evt-mid .np-upd b { background: none; color: inherit; padding: 0; }
