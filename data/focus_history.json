@@ -1,34 +1,6 @@
 {
  "entries": [
   {
-   "date": "2026-10-01",
-   "symbols": [
-    {
-     "sym": "FAST",
-     "ref": 50.23
-    },
-    {
-     "sym": "CON",
-     "ref": 34.97
-    }
-   ],
-   "result": {
-    "date_next": "2026-10-02",
-    "per": [
-     {
-      "sym": "FAST",
-      "pct": 1.04
-     },
-     {
-      "sym": "CON",
-      "pct": 1.94
-     }
-    ],
-    "avg": 1.49,
-    "spx": 0.73
-   }
-  },
-  {
    "date": "2026-10-02",
    "symbols": [
     {
@@ -2803,11 +2775,47 @@
      "sym": "CTKB",
      "ref": 6.78
     }
+   ],
+   "result": {
+    "date_next": "2026-12-29",
+    "per": [
+     {
+      "sym": "MTCH",
+      "pct": -2.08
+     },
+     {
+      "sym": "IOT",
+      "pct": 0.51
+     },
+     {
+      "sym": "ARLO",
+      "pct": 0.2
+     },
+     {
+      "sym": "KR",
+      "pct": -1.5
+     },
+     {
+      "sym": "CTKB",
+      "pct": -0.15
+     }
+    ],
+    "avg": -0.6,
+    "spx": -0.34
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "symbols": [
+    {
+     "sym": "ADPT",
+     "ref": 31.51
+    }
    ]
   }
  ],
  "_meta": {
-  "updatedAt": "29/12/2026 05:33",
+  "updatedAt": "30/12/2026 05:32",
   "source": "focus archive"
  }
 }
