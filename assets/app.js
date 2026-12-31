@@ -137,20 +137,21 @@
      הגרפים-המיניים נשארים מהשרת (15 דק'). */
   function refreshTickerLive() {
     if (!TICKD) return;
+    var FCOL = ["name", "close", "close[1]", "last_bar_update_time"];
     var reqs = [
       ["https://scanner.tradingview.com/america/scan",
        { symbols: { tickers: ["AMEX:SPY", "NASDAQ:QQQ", "AMEX:IWM", "TVC:VIX", "TVC:DXY"] },
          columns: ["name", "close", "change", "premarket_close", "premarket_change", "postmarket_close", "postmarket_change"] },
        { SPY: "spy", QQQ: "qqq", IWM: "iwm", VIX: "vix", DXY: "dxy" }],
       ["https://scanner.tradingview.com/futures/scan",
-       { symbols: { tickers: ["CME_MINI:ES1!", "CME_MINI:NQ1!"] }, columns: ["name", "close", "change"] },
+       { symbols: { tickers: ["CME_MINI:ES1!", "CME_MINI:NQ1!"] }, columns: FCOL },
        { "ES1!": "es", "NQ1!": "nq" }],
       ["https://scanner.tradingview.com/forex/scan",
        { symbols: { tickers: ["FX_IDC:USDILS"] }, columns: ["name", "close", "change"] },
        { USDILS: "usdils" }],
       // np180: ברנט בבקשה נפרדת — סמל שגוי לא יפיל את החוזים; כשל = נשאר ערך השרת (Yahoo BZ=F, 15 דק')
       ["https://scanner.tradingview.com/futures/scan",
-       { symbols: { tickers: ["ICEEUR:BRN1!"] }, columns: ["name", "close", "change"] },
+       { symbols: { tickers: ["ICEEUR:BRN1!"] }, columns: FCOL },
        { "BRN1!": "brent" }]
     ];
     var byKey = {};
@@ -170,11 +171,17 @@
     // np247 (24.12.2026, איציק: "SPY ו-QQQ אדומים, בפועל ירוק"): אחרי הסגירה הוצג השינוי של האפטר-מרקט מול סגירת היום
     // (‎−0.11%‎) במקום יום המסחר (‎+0.79%‎). ברצועה אחרי הסגירה: מחיר הסגירה והשינוי היומי. ואותו כלל כמו החוזים
     // (מול הסגירה הקודמת) גם לאג"ח, ברנט ודולר. פרה-מרקט ולילי — רק לתעודות.
-    var ETFQ = { spy: 1, qqq: 1, iwm: 1 };
-    function futPick(q) {
+    var ETFQ = { spy: 1, qqq: 1, iwm: 1 }, FUT = { es: 1, nq: 1, brent: 1 };
+    // np254 (31.12.2026, איציק: "הרצועה של החוזים לא נכונה"): ה-prev של Yahoo נתקע לפעמים על לפני יומיים, והמחיר שלו
+    // לחוזים מתעדכן פעם בשעה. הבסיס תמיד מ-market.json (fetch_market.settle_prev), ורק ציטוט חדש יותר מאותו יום מסחר נכנס.
+    function tDay(t) { return new Date((t + 6 * 3600) * 1000).toLocaleDateString("en-CA", { timeZone: "America/New_York" }); }
+    function futPick(q, it) {
       if (!q || q.price == null) return null;
-      var px = q.ext != null ? q.ext : q.price;
-      return [px, q.prev ? (px / q.prev - 1) * 100 : q.chg];
+      var px = q.ext != null ? q.ext : q.price, t = q.ext != null ? q.et : q.t;
+      if (!it || !it.ts || !it.prev) return [px, q.prev ? (px / q.prev - 1) * 100 : q.chg];
+      if (!t || t <= it.ts || tDay(t) !== tDay(it.ts)) return null;
+      it.ts = t;
+      return [px, (px / it.prev - 1) * 100];
     }
     // np246 (24.12.2026, איציק): "הסגירה הקודמת" ש-Yahoo נותן ל-^VIX היא לפעמים של לפני יומיים. הבסיס = market.json
     // (fetch_market.vix_prev): אותו יום מסחר → prev; ציטוט חי מיום מאוחר יותר → המחיר שבקובץ (הסגירה האחרונה).
@@ -185,11 +192,11 @@
       if (it && it.ts && q.t) b = day(q.t) === day(it.ts) ? it.prev : q.t > it.ts ? it.px0 : null;
       return [q.price, b ? (q.price / b - 1) * 100 : q.chg];
     }
-    var onFail = reqs.filter(function (r) { return /america|BRN1|ES1/.test(JSON.stringify(r)); });
+    var onFail = reqs.filter(function (r) { return /america/.test(JSON.stringify(r)); });
     reqs = reqs.filter(function (r) { return onFail.indexOf(r) < 0; });
     yqLive(Object.keys(YQK)).then(function (q) {
       Object.keys(YQK).forEach(function (s) {
-        var k = YQK[s], it = byKey[k], v = k === "vix" ? vixPick(q[s], it) : ETFQ[k] ? yqPick(q[s], ses === "post" ? "regular" : ses, night) : futPick(q[s]);
+        var k = YQK[s], it = byKey[k], v = k === "vix" ? vixPick(q[s], it) : ETFQ[k] ? yqPick(q[s], ses === "post" ? "regular" : ses, night) : futPick(q[s], it);
         if (!it || !v || (Y_BACKUP[k] && sOk[k])) return;
         it.nightY = !!v[2];
         it.pmNone = !!v[3];
@@ -205,6 +212,13 @@
         .then(function (d) {
           (d.data || []).forEach(function (row) {
             var v = row.d, key = r[2][v[0]], it = key && byKey[key];
+            // חוזים: רק כשהסטלמנט של הסורק זהה לשלנו (אותו חוזה, אותו יום) והציטוט חדש יותר
+            if (it && FUT[key]) {
+              if (v[1] && v[2] && it.prev && Math.abs(v[2] / it.prev - 1) < 0.0005 && v[3] > (it.ts || 0) && tDay(v[3]) === tDay(it.ts || v[3])) {
+                it.price = v[1]; it.ts = v[3]; it.chg = Math.round((v[1] / it.prev - 1) * 10000) / 100;
+              }
+              return;
+            }
             if (!it || yOk[key]) return;
             sOk[key] = 1;
             var px = v[1], chg = v[2];
@@ -1154,7 +1168,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np253";
+  var TA_VER = "np254";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)

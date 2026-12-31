@@ -103,6 +103,65 @@ def vix_prev(ts):
     return best[1] if best and (qday - best[0]).days <= 5 else None
 
 
+def trade_day(ts):
+    """יום המסחר של ציטוט חוזה/דולר: התאריך בניו יורק, ומ-18:00 (פתיחת הסשן הבא) היום שאחריו."""
+    t = datetime.fromtimestamp(ts, NY)
+    return (t + timedelta(days=1)).date() if t.hour >= 18 else t.date()
+
+
+def tv_futures():
+    """חוזים מהסורק של TradingView: {key: (מחיר, סטלמנט קודם, זמן)}. נדחה ב-10 דק'."""
+    keys = {"ES1!": "es", "NQ1!": "nq", "BRN1!": "brent"}
+    body = {"symbols": {"tickers": ["CME_MINI:ES1!", "CME_MINI:NQ1!", "ICEEUR:BRN1!"]},
+            "columns": ["name", "close", "close[1]", "last_bar_update_time"]}
+    req = urllib.request.Request("https://scanner.tradingview.com/futures/scan", data=json.dumps(body).encode(),
+                                 headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=15) as r:
+        rows = json.loads(r.read().decode("utf-8")).get("data") or []
+    return {keys[x["d"][0]]: tuple(x["d"][1:4]) for x in rows if x["d"][0] in keys and all(x["d"][1:4])}
+
+
+def near(a, b, tol=0.0005):
+    return bool(a and b) and abs(a / b - 1) < tol
+
+
+def settle_prev(price, cpc, ts, bars, tv=None):
+    """הסגירה הקודמת האמיתית (31.12.2026, איציק: "הרצועה של החוזים לא נכונה" — ‎-1.01% במקום ‎-0.17%).
+    chartPreviousClose של Yahoo נשאר לפעמים על הסטלמנט של לפני יומיים. bars = נרות יומיים [(ts, close)]:
+      cpc = הנר האחרון שלפני יום המסחר של הציטוט → תקין; cpc = הנר שלפניו → תקוע, לוקחים את האחרון;
+      לא זה ולא זה (הנרות על חוזה אחר, ימי גלגול — ברנט) → הסטלמנט של TradingView אם זה אותו חוזה; אחרת cpc."""
+    day, by = trade_day(ts), {}
+    for t, c in bars:
+        if c is not None and trade_day(t) < day:
+            by[trade_day(t)] = c
+    ds = sorted(by)[-2:]
+    if ds and (day - ds[-1]).days <= 5:
+        if not cpc or near(cpc, by[ds[-1]]) or (len(ds) > 1 and near(cpc, by[ds[0]])):
+            return by[ds[-1]]
+    if tv and near(tv[0], price, 0.015) and trade_day(tv[2]) == day:
+        return tv[1]
+    return cpc
+
+
+def fix_future(key, price, cpc, ts, tv):
+    """→ (מחיר, סגירה קודמת, זמן). המחיר של Yahoo לחוזים מתעדכן מאז 30.12 רק פעם בשעה, לכן כשהסורק של
+    TradingView על אותו חוזה (אותו סטלמנט) ועדכני יותר — המחיר ממנו."""
+    sym = next(x[2] for x in SYMBOLS if x[0] == key)
+    try:
+        res = _chart(sym, "10d")
+        bars = list(zip(res.get("timestamp") or [], res["indicators"]["quote"][0]["close"]))
+    except Exception as e:
+        print(f"[warn] {key} daily: {e}")
+        bars = []
+    q = tv.get(key)
+    prev = settle_prev(price, cpc, ts, bars, q)
+    if prev and cpc and not near(prev, cpc, 0.0001):
+        print(f"[{key}] סגירה קודמת {prev} (Yahoo נתן {cpc})")
+    if q and q[2] > ts and near(q[1], prev) and trade_day(q[2]) == trade_day(ts):
+        price, ts = q[0], int(q[2])
+    return price, prev, ts
+
+
 def vix_light(prev):
     """רמזור VIX (27.9.2026, איציק). מחקר 2005–2026 (scratchpad/research_vix.py, נשמר בזיכרון):
     הסימן היחיד שעבד בכל תקופה = VIX שעולה ביחס לממוצע 50 שלו כשהמדד ליד השיא (10%+ מעל: 18% מהמקרים →
@@ -223,6 +282,11 @@ def night_quotes(items):
 
 
 def main():
+    try:
+        tv = tv_futures()
+    except Exception as e:
+        print(f"[warn] TradingView futures: {e}")
+        tv = {}
     items = []
     for key, label, sym, digits in SYMBOLS:
         try:
@@ -235,6 +299,9 @@ def main():
                     if prev and abs(p - prev) > 0.015:
                         print(f"[vix] סגירה קודמת {p} (Yahoo נתן {prev})")
                     prev, chg = p, (price / p - 1) * 100
+            if key in ("es", "nq", "brent", "dxy", "tnx") and ts:
+                price, prev, ts = fix_future(key, price, prev, ts, tv)
+                chg = (price / prev - 1) * 100 if prev else chg
             items.append({
                 "key": key, "label": label,
                 "price": round(price, digits),
@@ -266,9 +333,7 @@ def main():
             # מסחר עצמו, שכבר כלולה בסגירת המדד. יום המסחר של החוזה = התאריך בניו יורק, ומ-18:00
             # (פתיחת הסשן הבא) — היום שאחריו. אם הוא לא אחרי יום הסגירה של המדד — אין תנועת לילה.
             if it["key"] in ("es", "nq") and it.get("chg") is not None and it.get("ts"):
-                t = datetime.fromtimestamp(it["ts"], NY)
-                tday = (t + timedelta(days=1)).date() if t.hour >= 18 else t.date()
-                it["sameSession"] = tday.isoformat() <= last["date"]
+                it["sameSession"] = trade_day(it["ts"]).isoformat() <= last["date"]
             if it["key"] == "es" and it.get("chg") is not None:
                 it["indexClose"] = last["spx"]
                 it["indexCloseDate"] = last["date"]
@@ -306,7 +371,7 @@ def main():
         print(f"[warn] רמזור VIX נכשל — נשאר הקודם: {e}")
 
     payload = {"items": items, "vixLight": light, "_meta": {"updatedAt": israel_stamp(), "source": "yahoo",
-               "note": "es/nq הם חוזים (ES=F/NQ=F, דצמבר) — מחירם גבוה מהמדד בבסיס של עשרות נקודות. תנועת הלילה = es.overnight (0 כש-sameSession: chg הוא יום המסחר שכבר בסגירה); רמת המדד המגולמת = es.indexEquiv."}}
+               "note": "es/nq הם חוזים (ES=F/NQ=F, החוזה הקרוב) — מחירם גבוה מהמדד בבסיס של עשרות נקודות. תנועת הלילה = es.overnight (0 כש-sameSession: chg הוא יום המסחר שכבר בסגירה); רמת המדד המגולמת = es.indexEquiv."}}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
