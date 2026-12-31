@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "updatedAt": "31/12/2026 22:46",
+  "updatedAt": "01/01/2027 01:02",
   "aheadDays": 14,
   "ver": 3,
   "source": "TradingView (מועדים) · Yahoo Finance (אנליסטים, אופציות, נרות)"
@@ -89,6 +89,33 @@
    ],
    "actions": [
     {
+     "date": "2026-12-08",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "grade": "Overweight",
+     "from": "Overweight",
+     "pt": 385.0,
+     "ptPrev": 390.0
+    },
+    {
+     "date": "2026-12-01",
+     "firm": "Jefferies",
+     "action": "main",
+     "grade": "Hold",
+     "from": "Hold",
+     "pt": 360.0,
+     "ptPrev": 365.0
+    },
+    {
+     "date": "2026-11-30",
+     "firm": "Rothschild & Co",
+     "action": "init",
+     "grade": "Buy",
+     "from": "",
+     "pt": 390.0,
+     "ptPrev": 0.0
+    },
+    {
      "date": "2026-11-02",
      "firm": "UBS",
      "action": "main",
@@ -114,37 +141,12 @@
      "from": "Hold",
      "pt": 361.0,
      "ptPrev": 352.0
-    },
-    {
-     "date": "2026-10-14",
-     "firm": "Barclays",
-     "action": "main",
-     "grade": "Overweight",
-     "from": "Overweight",
-     "pt": 425.0,
-     "ptPrev": 420.0
-    },
-    {
-     "date": "2026-10-14",
-     "firm": "RBC Capital",
-     "action": "reit",
-     "grade": "Outperform",
-     "from": "Outperform",
-     "pt": 370.0,
-     "ptPrev": 370.0
-    },
-    {
-     "date": "2026-10-14",
-     "firm": "Morgan Stanley",
-     "action": "main",
-     "grade": "Equal-Weight",
-     "from": "Equal-Weight",
-     "pt": 377.0,
-     "ptPrev": 370.0
     }
    ],
+   "yahooDate": "2027-01-14",
+   "analystsAt": "2026-12-31T23:02+00:00",
    "price": {
-    "close": 305.11,
+    "close": 305.29,
     "date": "2026-12-31",
     "high52": 365.18,
     "ma50": 322.31,
@@ -467,17 +469,16 @@
      ],
      [
       "2026-12-31",
-      305.11
+      305.29
      ]
     ],
     "off52": -16.4,
     "since": {
      "from": "2026-10-12",
-     "chg": -8.7
+     "chg": -8.7,
+     "spy": -7.0
     }
    },
-   "analystsAt": "2026-12-31T17:02+00:00",
-   "yahooDate": "2027-01-14",
    "options": {
     "asOf": "31/12 22:46",
     "price": 304.82,
