@@ -1,0 +1,13 @@
+name: probe
+on:
+  push:
+    branches: [claude/nice-cori-uxdf0d]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/tools/probe_futures.py
