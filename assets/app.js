@@ -1168,7 +1168,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np254";
+  var TA_VER = "np255";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
@@ -2644,10 +2644,10 @@
   /* np250 (26.12.2026, איציק: "קודם המאקרו, אחר כך כמה מילים על כותרות המשנה ואז הטכני"): גוף הכותרת הראשית משדה
      home {what, also, market, next} שהרוטינה כותבת לצד headline (ב-weekly.narrative, בשורש claude_analysis וב-eventUpdate).
      בלי home — הפריסות הקודמות. הכללים: "מבנה הכותרת הראשית" ב-scripts/prompts/_language.md. */
-  function leadHomeHtml(h, nextLabel) {
+  function leadHomeHtml(h, nextLabel, alsoLabel) {
     if (!h || !h.what || !h.market) return "";
     function row(l, x) { return x ? "<div><dt>" + l + "</dt><dd>" + bidiHe(x) + "</dd></div>" : ""; }
-    return '<p class="hl-dek">' + bidiHe(h.what) + '</p><dl class="hl">' + row("מה עוד קורה", h.also) + row("ובבורסה", h.market) + row(nextLabel, h.next) + "</dl>";
+    return '<p class="hl-dek">' + bidiHe(h.what) + '</p><dl class="hl">' + row(alsoLabel || "מה עוד קורה", h.also) + row("ובבורסה", h.market) + row(nextLabel, h.next) + "</dl>";
   }
   function weekendLeadHtml(ca, foot) {
     var w = WEEKLY, nar = w && w.narrative;
@@ -2906,12 +2906,15 @@
     var eu = freshEventUpdate(CA);
     if (eu) {
       // אירוע מאקרו = אדום/דחוף; אמצע-יום/לקראת-מסחר/לקראת-פתיחה = ניטרלי
-      var euCalm = eu.kind === "midday" || eu.kind === "preview" || eu.kind === "preopen";
-      var euIco = eu.kind === "midday" ? "🕑" : eu.kind === "preview" ? "🗓" : eu.kind === "preopen" ? "🔔" : "🔴";
+      // np255 (1.1.2027, איציק: "ברגע שהמגזין עולה אני רוצה כותרת מפוצצת בדף הראשי"): kind "magazine" = הכותרת היא
+      // גיליון המגזין, עם כפתור לכתבה. נכתב ידנית עם פרסום הגיליון; בשבת סיכום השבוע מחליף אותו כרגיל.
+      var euMag = eu.kind === "magazine";
+      var euCalm = euMag || eu.kind === "midday" || eu.kind === "preview" || eu.kind === "preopen";
+      var euIco = euMag ? "📖" : eu.kind === "midday" ? "🕑" : eu.kind === "preview" ? "🗓" : eu.kind === "preopen" ? "🔔" : "🔴";
       // preview/preopen: ה-event הוא כבר כותרת שלמה ("לקראת פתיחת המסחר") — בלי "עדכון"
-      var euLbl = (eu.kind === "preview" || eu.kind === "preopen" ? "" : "עדכון ") + esc(eu.event || "אירוע");
+      var euLbl = (euMag || eu.kind === "preview" || eu.kind === "preopen" ? "" : "עדכון ") + esc(eu.event || "אירוע");
       var pst = eu.kind === "preview" ? previewStamp(eu) : null;
-      var euHome = euCalm && !eu.forecast ? leadHomeHtml(eu.home, "מה הלאה") : "";   // np250; הצפי השבועי ועדכון המאקרו האדום — בפריסה שלהם
+      var euHome = euCalm && !eu.forecast ? leadHomeHtml(eu.home, euMag ? eu.nextLabel : "מה הלאה", euMag ? eu.alsoLabel : "") : "";   // np250; הצפי השבועי ועדכון המאקרו האדום — בפריסה שלהם
       // np222 (איציק: "סגירת יום רביעי… מיותר ומבלבל"): בעדכון-אירוע הכותרת היא של היום — תאריך העדכון, לא הסגירה האחרונה
       if (ls && !pst && /^\d{4}-\d\d-\d\d$/.test(eu.date || "")) ls.innerHTML = 'יום ' + MD_DOW[new Date(eu.date + "T12:00:00").getDay()] + ' · <b class="num" dir="ltr">' + esc(fmtTradeDate(eu.date)) + "</b>";
       if (pst && ls) ls.innerHTML = pst.sub;   // "שבוע המסחר · 26–30.10.2026" במקום "סגירת יום שישי"
@@ -2921,7 +2924,7 @@
           " " + euLbl + (pst ? "" : ' · ' + evDay(eu) + '<b dir="ltr">' + esc(eu.time || "") + "</b>") + "</span>" +
         (pst ? pst.line : "") +
         '<h2 class="np-h1">' + esc(eu.headline) + "</h2>" +
-        (euHome ? euHome + (eu.kind === "preview" ? forecastHtml(FCAST && FCAST.current, true) : "") + (eu.kind === "preview" && FCAST && FCAST.current ? footPlain : foot) : "");
+        (euMag && euHome ? euHome + '<p class="hl-go"><a href="#magazine" onclick="__goTab(\'magazine\');return false">' + esc(eu.button || "לקריאת הכתבה") + " ←</a></p>" : euHome ? euHome + (eu.kind === "preview" ? forecastHtml(FCAST && FCAST.current, true) : "") + (eu.kind === "preview" && FCAST && FCAST.current ? footPlain : foot) : "");
       if (euHome) return;
       el.innerHTML +=
         // 20.9.2026: כותרות רגועות באותו שלד של שאר הכותרות — 3 נתונים חיים + משפט אחד;
@@ -3296,11 +3299,11 @@
     var ca = (CA && CA.date === d.date) ? CA : null;
     if (!ca) return "";
     var eu = freshEventUpdate(CA);
-    var euCalm2 = eu && (eu.kind === "midday" || eu.kind === "preview" || eu.kind === "preopen");
+    var euCalm2 = eu && (eu.kind === "magazine" || eu.kind === "midday" || eu.kind === "preview" || eu.kind === "preopen");
     var euLine = eu
       ? '<p class="' + (euCalm2 ? "np-evt-mid" : "np-evt") + '" style="margin:0 0 10px">' +
-        (eu.kind === "midday" ? "🕑" : eu.kind === "preview" ? "🗓" : eu.kind === "preopen" ? "🔔" : "🔴") +
-        " <b>" + (eu.kind === "preview" || eu.kind === "preopen" ? "" : "עדכון ") + esc(eu.event || "") + " · " + evDay(eu) + "<bdi>" + esc(eu.time || "") + "</bdi>:</b> " + esc(eu.headline) + "</p>"
+        (eu.kind === "magazine" ? "📖" : eu.kind === "midday" ? "🕑" : eu.kind === "preview" ? "🗓" : eu.kind === "preopen" ? "🔔" : "🔴") +
+        " <b>" + (eu.kind === "magazine" || eu.kind === "preview" || eu.kind === "preopen" ? "" : "עדכון ") + esc(eu.event || "") + " · " + evDay(eu) + "<bdi>" + esc(eu.time || "") + "</bdi>:</b> " + esc(eu.headline) + "</p>"
       : "";
     return '<div class="section-title" style="margin-top:0">🧠 הניתוח היומי</div>' +
       '<div class="card np-ca">' +
