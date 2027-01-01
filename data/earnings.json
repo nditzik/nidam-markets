@@ -1,9 +1,16 @@
 {
-  "today": "2026-12-31",
-  "todayCount": 0,
+  "today": "2027-01-01",
+  "todayCount": 1,
   "todayBig": [],
   "reactions": null,
-  "reporting": [],
+  "reporting": [
+    {
+      "ticker": "CHRN",
+      "name": "ChronoScale Holdings Corporation",
+      "when": "",
+      "logo": "data/earnings/logos/CHRN.png"
+    }
+  ],
   "more": 0,
   "upcoming": [],
   "week": [
@@ -39,11 +46,19 @@
       "date": "2027-01-01",
       "dow": "שישי",
       "label": "1.1",
-      "total": 0,
-      "companies": []
+      "total": 1,
+      "companies": [
+        {
+          "ticker": "CHRN",
+          "name": "ChronoScale Holdings Corporation",
+          "when": "",
+          "logo": "data/earnings/logos/CHRN.png"
+        }
+      ]
     }
   ],
   "window": {
+    "CHRN": "2027-01-01",
     "RPM": "2027-01-05",
     "PENG": "2027-01-05",
     "EPAC": "2027-01-05",
@@ -66,7 +81,7 @@
     "GBX": "2027-01-07"
   },
   "_meta": {
-    "updatedAt": "31/12/2026 06:16",
+    "updatedAt": "01/01/2027 06:46",
     "source": "tradingview"
   }
 }
