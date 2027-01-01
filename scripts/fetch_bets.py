@@ -7,7 +7,7 @@ fetch_bets.py — "מה השווקים מהמרים": הסתברויות משו�
 
 שלושה שווקים (נבדקו 10/08/2026):
   • ישיבת הפד הקרובה — מאותרת אוטומטית (next_fed_event), מתגלגלת לבד אחרי כל ישיבה
-  • how-many-fed-rate-cuts-in-2026 — מספר הורדות עד סוף השנה (ההימור המוביל)
+  • how-many-fed-rate-cuts-in-<השנה> / how-many-fed-rate-hikes-in-<השנה> — year_event() (ההימור המוביל)
   • fed-rate-hike-in-2026 — הסתברות להעלאת ריבית השנה
 
 עמידות: כשל משיכה → משאיר bets.json קיים. כתיבה מודעת-תוכן.
@@ -121,6 +121,22 @@ def next_fed_event(fetch=None, today=None):
     return None
 
 
+def year_event(prefix, title, year, get=None, fetch=None):
+    """השוק הפתוח על השנה הנוכחית (1.1.2027: שאלות "עד סוף 2026" נשארו באתר אחרי שהמועד עבר, כי ה-slug היה קבוע).
+    קודם slug רגיל + השנה, ואז חיפוש ציבורי לפי הכותרת המדויקת (ל-slug נוספת לפעמים סיומת מספרים).
+    שוק סגור או שלא נמצא → None: בלי שורה עדיף על שאלה שהוכרעה."""
+    get, fetch = get or get_event, fetch or _gamma
+    ev = get(prefix + year)
+    if ev and not ev.get("closed"):
+        return ev
+    want = (title + " " + year).lower()
+    res = fetch("public-search?limit_per_type=20&q=" + urllib.request.quote(want)) or {}
+    for e in res.get("events") or []:
+        if (e.get("title") or "").strip().lower().rstrip("?") == want and not e.get("closed") and e.get("slug"):
+            return get(e["slug"]) or e
+    return None
+
+
 def yes_price(m):
     try:
         return float(json.loads(m.get("outcomePrices") or "[]")[0])
@@ -196,7 +212,7 @@ def cpi_row():
     if not best:
         return None
     month = ""
-    mm = re.search(r"-26([A-Z]{3})-", best[2].get("ticker") or "")
+    mm = re.search(r"-\d{2}([A-Z]{3})-", best[2].get("ticker") or "")
     heb = {"JAN": "ינואר", "FEB": "פברואר", "MAR": "מרץ", "APR": "אפריל", "MAY": "מאי", "JUN": "יוני",
            "JUL": "יולי", "AUG": "אוגוסט", "SEP": "ספטמבר", "OCT": "אוקטובר", "NOV": "נובמבר", "DEC": "דצמבר"}
     if mm:
@@ -263,6 +279,11 @@ def yesno_row(key, label, yes_he, no_he, p, chg, url):
                 "pct": round(p * 100), "chg": chg, "url": url}
     return {"key": key, "label": label, "sub": "ההימור המוביל: " + no_he,
             "pct": round((1 - p) * 100), "chg": (-chg if chg is not None else None), "url": url}
+
+
+def hikes_label(title):
+    n = str(title).split(" ")[0]
+    return "0 העלאות" if n == "0" else "העלאה אחת" if n == "1" else n + " העלאות"
 
 
 def cuts_label(title):
@@ -398,29 +419,21 @@ def main():
             })
     except Exception as e:
         print(f"[warn] sept: {e}")
-    try:
-        ev = get_event("how-many-fed-rate-cuts-in-2026")
-        best = leading(ev.get("markets")) if ev else None
-        if best:
-            m, p = best
-            rows.append({
-                "key": "cuts_2026", "label": "הורדות ריבית עד סוף 2026",
-                "sub": "ההימור המוביל: " + cuts_label(m.get("groupItemTitle") or ""),
-                "pct": round(p * 100), "chg": chg_pp(m),
-                "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026",
-            })
-    except Exception as e:
-        print(f"[warn] cuts: {e}")
-    try:
-        ev = get_event("another-fed-rate-hike-in-2026")   # "fed-rate-hike-in-2026" הוכרע בהעלאת ספטמבר
-        m = (ev.get("markets") or [None])[0] if ev else None
-        p = yes_price(m) if m else None
-        if p is not None:
-            rows.append(yesno_row("hike_again_2026", "העלאת ריבית נוספת עד סוף 2026",
-                                  "תהיה העלאה נוספת", "לא תהיה העלאה נוספת", p, chg_pp(m),
-                                  "https://polymarket.com/event/another-fed-rate-hike-in-2026"))
-    except Exception as e:
-        print(f"[warn] hike: {e}")
+    yr = datetime.now(timezone.utc).strftime("%Y")
+    for kind, label, name in (("hikes", "כמה העלאות ריבית ב-", hikes_label), ("cuts", "כמה הורדות ריבית ב-", cuts_label)):
+        try:
+            ev = year_event("how-many-fed-rate-%s-in-" % kind, "how many fed rate %s in" % kind, yr)
+            best = leading(ev.get("markets")) if ev else None
+            if best:
+                m, p = best
+                rows.append({
+                    "key": "%s_%s" % (kind, yr), "label": label + yr,
+                    "sub": "ההימור המוביל: " + name(m.get("groupItemTitle") or ""),
+                    "pct": round(p * 100), "chg": chg_pp(m),
+                    "url": "https://polymarket.com/event/" + ev["slug"],
+                })
+        except Exception as e:
+            print(f"[warn] {kind}: {e}")
     try:
         r = cpi_row()
         if r:
@@ -428,13 +441,13 @@ def main():
     except Exception as e:
         print(f"[warn] cpi: {e}")
     try:
-        ev = get_event("us-recession-by-end-of-2026")
+        ev = year_event("us-recession-by-end-of-", "us recession by end of", yr)
         m = (ev.get("markets") or [None])[0] if ev else None
         p = yes_price(m) if m else None
         if p is not None:
-            rows.append(yesno_row("recession", "מיתון בארה\"ב עד סוף 2026",
+            rows.append(yesno_row("recession", 'מיתון בארה"ב עד סוף ' + yr,
                                   "יהיה מיתון", "לא יהיה מיתון", p, chg_pp(m),
-                                  "https://polymarket.com/event/us-recession-by-end-of-2026"))
+                                  "https://polymarket.com/event/" + ev["slug"]))
     except Exception as e:
         print(f"[warn] recession: {e}")
     try:
@@ -471,6 +484,10 @@ def main():
     new_fed = next((r for r in rows if r.get("key") == "fed_next"), {})
     if new_fed and old_fed.get("slug") != new_fed.get("slug"):
         hist.pop("fed_next", None)   # ישיבה חדשה = סדרה חדשה
+    old_url = {r.get("key"): r.get("url") for r in (existing or {}).get("rows", [])}
+    for r in rows:               # אותו מפתח, שוק אחר (מיתון 2026 → 2027) = סדרה חדשה
+        if old_url.get(r["key"]) and old_url[r["key"]] != r.get("url"):
+            hist.pop(r["key"], None)
     for r in rows:
         h = [e for e in hist.get(r["key"], []) if e.get("d") != today][-7:]
         h.append({"d": today, "pct": r["pct"]})
