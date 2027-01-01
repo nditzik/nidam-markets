@@ -14,12 +14,9 @@ for m in range(1,13):
 json.dump(h,open('/tmp/claude-0/s/383637354269/scratchpad/spx26.json','w'))
 S=[["Energy","אנרגיה",38.5]]
 sec=json.loads(os.popen('python3 scripts/tools/year_review.py').read())
-# סקטורים אחרי הקובץ הרשמי האחרון: שינוי תעודות הסל (sector_rs.json) — אומדן, עד שמגיע הקובץ של שבת
-SR=json.load(open('data/sector_rs.json'))['closes']; OFF=D[-10:]; offday=sec["other"]["TNX"]["asOf"]; EST=offday<'2026-12-31'
-KEY={"טכנולוגיה":"IT","תקשורת":"COM","צריכה מחזורית":"CD","צריכה בסיסית":"CS","אנרגיה":"ENE","פיננסים":"FIN","בריאות":"HC","תעשייה":"IND","חומרים":"MAT",'נדל"ן':"RE","תשתיות":"UTL"}
-if EST:
-    a,b=SR['dates'].index(offday),SR['dates'].index('2026-12-31')
-    sec["sectors"]=sorted([[n,round(((1+v/100)*SR[KEY[n]][b]/SR[KEY[n]][a]-1)*100,1)+0.0] for n,v in sec["sectors"]],key=lambda x:-x[1])
+# סקטורים: הסגירות הרשמיות של 31.12 מ-sectors_final.json
+FIN=json.load(open('scripts/tools/magazine8/sectors_final.json'))['close']; EST=False
+sec["sectors"]=sorted([[Y.SEC[k],round((b/a-1)*100,1)] for k,(a,b) in FIN.items()],key=lambda x:-x[1])
 V=dict(map(tuple,sec["sectors"])); print('EST' if EST else 'OFFICIAL',sec["sectors"])
 P=lambda t,**k:t
 U={
@@ -47,14 +44,16 @@ src=[
 ["Bloomberg, הנפקת SpaceX","https://news.bloomberglaw.com/financial-accounting/elon-musks-spacex-set-to-make-history-with-record-breaking-ipo"],
 ["Al Jazeera, הנפקת Anthropic, 19.11.2026","https://aljazeera.com/economy/2026/11/19/anthropic-raises-81-3bn-in-biggest-ipo-of-all-time"],
 ["Reuters, גירעון הסחר בסחורות, 28.12.2026","https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/"],
-["Saxo, עשר המניות הבולטות של 2026","https://www.home.saxo/en-gb/content/articles/equities/spx-top-10-2026-23122026"],
+["AtlasBig, המניות הטובות והגרועות של 2026, 31.12.2026","https://www.atlasbig.com/finance/sp-500-best-and-worst-stocks"],
+["The Guardian, הנפט עולה על רקע איראן, 31.12.2026","https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"],
+["OilPrice, מחיר הסליקה של ברנט, 31.12.2026","https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"],
 ["Reuters, הארכת הסדר הסחר עם סין, 23.12.2026","https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"],
 ["USTR, מכס השבבים","https://public-inspection.federalregister.gov/2025-23912.pdf"],
 ["JPMorganChase, מועדי הדוחות ב-2027","https://www.jpmorganchase.com/ir/news/2026/jpmc-updates-2027-earnings-release-date-info"],
 ["MarketWatch, ההנפקות של 2027","https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0"],
 ["S&P 500 והסקטורים: מדדי המחיר הרשמיים, דרך Barchart",None]]
 d={
-"_meta":{"about":"גיליון של מגזין סוף השבוע (np207). קובץ ידני — המבנה והכללים ב-docs/magazine.md. מידע בלבד, לא המלצה.","updatedAt":"2027-01-01T07:10:00+02:00","edit":"טיוטה לגיליון 8. חומר: Year 2027 – Outlook (ChatGPT) ו-Year 2026 – X (גרוק), 30.12.2026. מספרי השוק מנתוני האתר (year_review.py), סגירת 31.12. הסקטורים: אומדן ל-28–31.12 עד הקובץ הרשמי של שבת."},
+"_meta":{"about":"גיליון של מגזין סוף השבוע (np207). קובץ ידני — המבנה והכללים ב-docs/magazine.md. מידע בלבד, לא המלצה.","updatedAt":"2027-01-01T07:25:00+02:00","edit":"גיליון 8. חומר: Year 2027 – Outlook (ChatGPT) ו-Year 2026 – X (גרוק), 30.12.2026. מספרי השוק מנתוני האתר (year_review.py), סגירת 31.12. הסקטורים: סגירה רשמית של 31.12."},
 "id":"2027-01-01-year","no":8,"date":"2027-01-01","updatedLabel":"נתונים עד סגירת 31.12.2026","kind":"macro","kindLabel":"סיכום שנה","sym":"",
 "tags":["גילוי: הכתבה מזכירה את Anthropic"],
 "title":"2026 במספרים, ומה צפוי ב-2027: שנה של מלחמה, שתי העלאות ריבית ושתי הנפקות שיא",
@@ -91,9 +90,9 @@ f"האנרגיה הייתה הסקטור החזק של השנה, והתקשור�
 {"h":"162.7 מיליארד דולר","t":"הגירעון של ארצות הברית בסחר בסחורות בנובמבר, שיא. לפי Reuters, יבוא של ציוד לבינה מלאכותית הוביל את העלייה."},
 {"h":"3.7% אינפלציה","t":"עליית המחירים לצרכן בנובמבר מול נובמבר אשתקד. היעד של הפד הוא 2%, במדד קרוב (PCE) שעומד על 3.8%."}]},
 {"h":"המנצחים והמפסידים","paras":[
-"רוב הסקטורים עלו. האנרגיה הובילה בפער גדול, אחרי שהנפט התייקר. אחריה סקטורים שנחשבים יציבים: בריאות וצריכה בסיסית.",
-"הטכנולוגיה, שסביבה היו רוב הכותרות, סיימה באמצע. סקטור התקשורת, שבו נמצאות גוגל ומטא, היה החלש ביותר וירד. התשתיות והפיננסים סיימו כמעט ללא שינוי.",
-"בין המניות בלטה Moderna: לפי Saxo היא עלתה 745% עד 22.12, הכי הרבה ב-S&P 500. בתחתית הרשימות היו בעיקר חברות תוכנה ותשלומים."],
+"תשעה מתוך 11 הסקטורים עלו. האנרגיה הובילה בפער גדול, אחרי שהנפט התייקר. אחריה סקטורים שנחשבים יציבים: בריאות וצריכה בסיסית.",
+"הטכנולוגיה, שסביבה היו רוב הכותרות, סיימה באמצע. סקטור התקשורת, שבו נמצאות גוגל ומטא, היה החלש ביותר וירד. הפיננסים והתשתיות סיימו כמעט ללא שינוי.",
+"בין המניות בלטה Moderna: לפי AtlasBig היא עלתה ב-765%, הכי הרבה ב-S&P 500. בתחתית הרשימה היו בעיקר חברות תוכנה ותשלומים: Fair Isaac ירדה ב-65%, ו-FIS ב-64%."],
 "figure":{"after":1,"kind":"diverge","title":"האנרגיה הובילה בפער גדול","sub":"שינוי ב-2026, מדדי הסקטורים של S&P, בלי דיבידנדים"+(". שבוע המסחר האחרון: אומדן לפי תעודות הסל" if EST else ""),"rows":[{"n":n,"s":"","v":v or 0} for n,v in sec["sectors"]],"src":"מדדי הסקטורים הרשמיים של S&P, דרך Barchart"}},
 {"h":"מה הפתיע","paras":[
 {"split":[{"h":"חשבו: הריבית תרד","t":"בתחילת 2026 ציפו בתי ההשקעות לשתי הורדות ריבית, לפי Reuters."},{"h":"קרה: היא עלתה פעמיים","t":"הפד העלה ברבע אחוז ב-16.9 ושוב ב-9.12."}]},
