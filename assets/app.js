@@ -2917,6 +2917,9 @@
   function renderLead() {
     var el = document.getElementById("lead-main");
     if (!el || !INDD) return;
+    // np257 (1.1.2027, איציק): רקע "2027" חגיגי לכותרת — עד שהצפי השבועי של ראשון 3.1 נכתב (ולכל היותר עד סוף אותו יום)
+    var nyIso = ilNowParts().iso, nyEu = freshEventUpdate(CA);
+    el.closest(".bd-lead").classList.toggle("ny27", nyIso >= "2027-01-01" && nyIso <= "2027-01-03" && !(nyEu && nyEu.forecast && nyEu.date >= "2027-01-03"));
     var d = INDD, c = d.conclusion || {}, v = d.verdict || {};
     var ai = (d.aiSummary && d.aiSummary.date === d.date) ? d.aiSummary : null;
     var ca = (CA && CA.date === d.date) ? CA : null;   // ניתוח Claude היומי — עדיפות ראשונה
