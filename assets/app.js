@@ -540,6 +540,63 @@
             : '<a class="mg-btn" href="#magazine" onclick="' + go + '">לקריאת הכתבה המלאה</a>') +
       "</div></div>";
   }
+  /* np256 (1.1.2027, איציק): מצגת בתוך הכתבה — שדה `slides` בקובץ הגיליון {title, sub, base, ext, alts[], note};
+     שקופית = base + NN + ext, מספר השקופיות = alts.length. מסך מלא = <dialog> (באייפון אין requestFullscreen לאלמנט),
+     ובטלפון זקוף השקופית מסובבת ב-90° כדי שהטקסט ייקרא. */
+  var SL_I = 0;
+  function slHtml(s) {
+    if (!s || !(s.alts || []).length) return "";
+    var ctl = '<div class="sl-ctl"><button type="button" data-st="-1" aria-label="השקופית הקודמת">→</button><button type="button" data-st="1" aria-label="השקופית הבאה">←</button><span class="num sl-n" dir="ltr" aria-live="polite"></span>';
+    var img = '<img class="sl-img" alt="" width="1680" height="945">';
+    return '<section class="ma-sl" id="ma-slides"><h2>' + maHead(s.title) + "</h2>" + (s.sub ? "<p>" + magTx(s.sub) + "</p>" : "") +
+      '<div class="sl-box">' + img + ctl + '<button type="button" class="sl-full">מסך מלא</button></div></div>' +
+      (s.note ? '<p class="ma-src">' + magTx(s.note) + "</p>" : "") +
+      '<dialog class="sl-dlg" aria-label="' + esc(s.title) + '"><div class="sl-stage">' + img + ctl + '<button type="button" class="sl-x">סגירה</button></div></div></dialog></section>';
+  }
+  function slBind(el, s) {
+    var sec = el.querySelector(".ma-sl");
+    if (!sec) return;
+    var n = s.alts.length, dlg = sec.querySelector("dialog");
+    function src(i) { return s.base + ("0" + (i + 1)).slice(-2) + (s.ext || ".webp"); }
+    function show(i) {
+      SL_I = Math.max(0, Math.min(n - 1, i));
+      sec.querySelectorAll(".sl-img").forEach(function (m) { m.src = src(SL_I); m.alt = s.alts[SL_I]; });
+      sec.querySelectorAll(".sl-n").forEach(function (x) { x.textContent = (SL_I + 1) + " / " + n; });
+      sec.querySelectorAll("[data-st]").forEach(function (b) { b.disabled = b.dataset.st === "1" ? SL_I === n - 1 : SL_I === 0; });
+      if (SL_I < n - 1) new Image().src = src(SL_I + 1);
+    }
+    function full() { if (dlg.showModal) dlg.showModal(); else window.open(src(SL_I), "_blank"); }
+    sec.querySelectorAll("[data-st]").forEach(function (b) { b.addEventListener("click", function () { show(SL_I + +b.dataset.st); }); });
+    sec.querySelector(".sl-full").addEventListener("click", full);
+    sec.querySelector(".sl-x").addEventListener("click", function () { dlg.close(); });
+    sec.addEventListener("keydown", function (e) {
+      var st = e.key === "ArrowLeft" ? 1 : e.key === "ArrowRight" ? -1 : 0;
+      if (st) { e.preventDefault(); show(SL_I + st); }
+    });
+    sec.querySelectorAll(".sl-img").forEach(function (m) {
+      var p = null, sw = false, inDlg = dlg.contains(m);
+      m.addEventListener("touchstart", function (e) { sw = false; p = e.touches.length === 1 ? [e.touches[0].clientX, e.touches[0].clientY] : null; }, { passive: true });
+      m.addEventListener("touchend", function (e) {
+        if (!p) return;
+        var t = e.changedTouches[0], dx = t.clientX - p[0], dy = t.clientY - p[1];
+        if (inDlg && window.matchMedia("(orientation: portrait) and (max-width: 700px)").matches) { var k = dx; dx = dy; dy = -k; }   // השקופית מסובבת
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) { sw = true; show(SL_I + (dx > 0 ? 1 : -1)); }
+      });
+      m.addEventListener("click", function () { if (sw) { sw = false; return; } if (inDlg) show(SL_I + 1); else full(); });
+    });
+    if (SL_I >= n) SL_I = 0;
+    show(SL_I);
+  }
+  window.__magSlides = function () {
+    MAG_SEL = null; activate("magazine");
+    var tries = 0;
+    (function go() {
+      var t = document.getElementById("ma-slides");
+      if (t && t.offsetParent) { maSpy(); t.scrollIntoView({ block: "start" }); }
+      else if (tries++ < 40) setTimeout(go, 150);
+    })();
+  };
+  var SL_LINK = '<a class="sl-go" href="#magazine" onclick="__magSlides();return false">';
   function renderHomeMag() {
     var el = document.getElementById("home-mag");
     if (!el) return;
@@ -551,13 +608,13 @@
       el.innerHTML = panHd("מגזין סוף השבוע", '<span class="mute">גיליון ' + esc(a.no) + " · " + magDate(a.date, false) + "</span>",
           '<a class="go" href="#magazine" onclick="' + go + '">' + ((MAG.issues || []).length > 1 ? "כל הגיליונות" : "הכתבה המלאה") + "</a>") +
         '<a class="pb mg-mini" href="#magazine" onclick="' + go + '">' + (a.image && a.image.src && a.image.kind !== "chart" ? '<img class="mg-mini-pic" src="' + esc(a.image.src) + '" alt="" loading="lazy">' : "") + '<span class="mg-tag fill">' + esc(a.kindLabel || "כתבה") + (a.sym ? ' · <span class="num" dir="ltr">' + esc(a.sym) + "</span>" : "") + "</span>" +
-        '<b class="mg-mini-t">' + esc(a.title) + '</b><span class="mg-mini-go">לקריאה</span></a>';
+        '<b class="mg-mini-t">' + esc(a.title) + '</b><span class="mg-mini-go">לקריאה</span></a>' + (a.slides ? '<p class="mg-slp">' + SL_LINK + "לצפייה במצגת</a></p>" : "");
       return;
     }
     el.innerHTML = panHd("מגזין סוף השבוע", '<span class="mute">גיליון ' + esc(a.no) + " · " + magDate(a.date, false) + "</span>",
         '<a class="go" href="#magazine" onclick="' + go + '">' + ((MAG.issues || []).length > 1 ? "כל הגיליונות" : "הכתבה המלאה") + "</a>") +
       '<div class="pb mg-teaser">' + magHero(a, false) +
-        '<div class="mg-side">' + (nums ? '<div><div class="mg-lab">במספרים</div>' + nums + "</div>" : "") +
+        '<div class="mg-side">' + (a.slides ? '<p class="mg-slp">' + SL_LINK + "לצפייה במצגת: " + esc(a.slides.title) + "</a></p>" : "") + (nums ? '<div><div class="mg-lab">במספרים</div>' + nums + "</div>" : "") +
           (nx ? '<div><div class="mg-lab">מה הלאה</div><ul class="mg-next">' + nx + "</ul></div>" : "") + "</div></div>";
   }
 
@@ -719,11 +776,14 @@
         (a.corrections || []).map(function (c) { return '<p class="ma-src">תיקון ' + maNum(c.at) + ": " + magTx(c.text) + "</p>"; }).join("") +
         '<p class="ma-disc"><b>מידע בלבד.</b> הכתבה מתארת אירועים ונתונים ממקורות פומביים, וכל טענה בה מיוחסת למקור שלה. היא אינה המלצה לקנות, למכור או להחזיק נייר ערך, אינה ייעוץ השקעות ואינה מותאמת לאדם מסוים. מפעיל האתר עשוי להחזיק בניירות ערך הנזכרים. <a href="legal.html">ההבהרה המלאה</a></p></section>';
 
+    var sl = slHtml(a.slides);
+    if (sl) toc.unshift(["ma-slides", "המצגת"]);
     el.innerHTML = '<article class="ma">' + hero + nums +
       '<nav class="ma-toc" aria-label="פרקי הכתבה">' + toc.map(function (t) { return '<button type="button" data-go="' + t[0] + '">' + esc(t[1]) + "</button>"; }).join("") + "</nav>" +
-      ((a.brief || []).length ? '<section class="ma-sec ma-brief"><h2>בקצרה</h2><ul class="ma-col">' + a.brief.map(function (t) { return "<li>" + magTx(t) + "</li>"; }).join("") + "</ul></section>" : "") +
+      sl + ((a.brief || []).length ? '<section class="ma-sec ma-brief"><h2>בקצרה</h2><ul class="ma-col">' + a.brief.map(function (t) { return "<li>" + magTx(t) + "</li>"; }).join("") + "</ul></section>" : "") +
       body + '<div class="ma-end">' + fin + "</div></article>";
 
+    slBind(el, a.slides);
     el.querySelectorAll("details.ma-d").forEach(function (d) {
       var k = id + "|" + d.dataset.k;
       d.open = !!MAG_OPEN[k];
@@ -1168,7 +1228,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np255";
+  var TA_VER = "np256";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
@@ -2924,7 +2984,7 @@
           " " + euLbl + (pst ? "" : ' · ' + evDay(eu) + '<b dir="ltr">' + esc(eu.time || "") + "</b>") + "</span>" +
         (pst ? pst.line : "") +
         '<h2 class="np-h1">' + esc(eu.headline) + "</h2>" +
-        (euMag && euHome ? euHome + '<p class="hl-go"><a href="#magazine" onclick="__goTab(\'magazine\');return false">' + esc(eu.button || "לקריאת הכתבה") + " ←</a></p>" : euHome ? euHome + (eu.kind === "preview" ? forecastHtml(FCAST && FCAST.current, true) : "") + (eu.kind === "preview" && FCAST && FCAST.current ? footPlain : foot) : "");
+        (euMag && euHome ? euHome + '<p class="hl-go"><a href="#magazine" onclick="__goTab(\'magazine\');return false">' + esc(eu.button || "לקריאת הכתבה") + " ←</a>" + (eu.slidesLabel ? SL_LINK + esc(eu.slidesLabel) + "</a>" : "") + "</p>" : euHome ? euHome + (eu.kind === "preview" ? forecastHtml(FCAST && FCAST.current, true) : "") + (eu.kind === "preview" && FCAST && FCAST.current ? footPlain : foot) : "");
       if (euHome) return;
       el.innerHTML +=
         // 20.9.2026: כותרות רגועות באותו שלד של שאר הכותרות — 3 נתונים חיים + משפט אחד;

@@ -3229,3 +3229,31 @@ b.ta-mid, :root:not([data-theme="light"]) b.ta-mid { color: var(--text-soft); }
 
 /* np255 — כותרת המגזין בבית: כפתור לכתבה */
 .hl-go { margin: 20px 0 0; } .hl-go a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 8px; background: var(--ink); color: var(--ink-text); font-size: 17px; font-weight: 700; text-decoration: none; }
+
+/* np256 — מצגת בתוך כתבת המגזין (slHtml) + קישור "לצפייה במצגת" בבית */
+.hl-go { display: flex; flex-wrap: wrap; gap: 10px; }
+.hl-go a.sl-go { background: none; color: var(--accent); border: 1px solid var(--accent); font-weight: 600; }
+.mg-slp { margin: 0; } .pan > .mg-slp { padding: 0 18px 12px; }
+.mg-slp .sl-go { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); font-size: 15px; font-weight: 600; text-decoration: none; }
+.mg-slp .sl-go:hover { text-decoration: underline; }
+.ma-sl { margin-inline: var(--gx); padding-block: 42px 34px; border-bottom: 1px solid var(--border); scroll-margin-top: calc(var(--ma-top, 0px) + 40px); }
+.ma-sl > h2 { margin: 0 0 6px; font-size: 28px; line-height: 1.25; font-weight: 700; color: var(--text); }
+.ma-sl > p { margin: 0 0 16px; font-size: 16px; color: var(--text-soft); }
+.ma-sl > p.ma-src { margin: 12px 0 0; font-size: 13px; }
+.sl-box { max-width: 960px; }
+.sl-img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #f3f6fa; }
+.sl-box .sl-img { border: 1px solid var(--border); border-radius: 10px; cursor: zoom-in; }
+.sl-ctl { display: flex; align-items: center; gap: 10px; margin-top: 14px; }
+.sl-ctl button { min-width: 48px; min-height: 44px; padding: 0 16px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+.sl-ctl button:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.sl-ctl button:disabled { opacity: .35; cursor: default; }
+.sl-ctl button:last-child { margin-inline-start: auto; }
+.sl-n { font-size: 15px; color: var(--text-soft); }
+.sl-dlg { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #10151d; overflow: hidden; }
+.sl-dlg::backdrop { background: #10151d; }
+.sl-stage { --sw: 100vw; --sh: 100vh; position: absolute; top: 50%; left: 50%; width: min(var(--sw) - 24px, (var(--sh) - 68px) * 16 / 9); transform: translate(-50%, -50%); }
+.sl-stage .sl-img { border-radius: 6px; cursor: pointer; }
+.sl-stage .sl-ctl { margin-top: 10px; } .sl-stage .sl-ctl button { background: #1c2430; color: #eef2f7; border-color: #3a4657; } .sl-stage .sl-n { color: #c5cfdb; }
+@supports (height: 100dvh) { .sl-stage { --sh: 100dvh; } }
+@media (orientation: portrait) and (max-width: 700px) { .sl-stage { --sw: 100vh; --sh: 100vw; transform: translate(-50%, -50%) rotate(90deg); } @supports (height: 100dvh) { .sl-stage { --sw: 100dvh; } } }
+@media (max-width: 700px) { .ma-sl { padding-block: 30px 24px; } .ma-sl > h2 { font-size: 24px; } }
