@@ -69,3 +69,6 @@
 `assets/app.js`, בלוק "np207 … מגזין סוף השבוע": `loadMagazine` (נקרא מ-loadLiveContent, רינדור מחדש רק כשהקבצים השתנו), `renderHomeMag`, `renderMagazine`, `magChart`, `magLive`. CSS: בלוק np207 בסוף `style.css` (`.mg-*`). `lint_advice.py` בודק את הגיליון הנוכחי ("מגזין סוף השבוע").
 
 המנגנון הקודם — `data/story.json`, `#home-story`, `renderHomeStory` (np195) — הוסר; כתבה דחופה באמצע השבוע נכנסת כגיליון רגיל.
+
+## מצגת בכתבה (np256)
+`slides`: {title, sub, base, ext, alts[], note} — קבצים `base + 01.webp…`, מספר השקופיות = `alts.length` (כל alt = מה כתוב בשקופית). רשות. בדיקה לפני פרסום: כל מספר מול הכתבה, בלי שקופיות המלצה, `note` מציין במה נוצרה. קישור מהכותרת: `eventUpdate.slidesLabel`.
