@@ -3226,3 +3226,6 @@ b.ta-mid, :root:not([data-theme="light"]) b.ta-mid { color: var(--text-soft); }
 .bd-lead .np-k .np-upd { white-space: nowrap; }
 .bd-lead .np-k.np-evt-mid .np-upd { font-size: .82em; font-weight: 500; color: var(--text-soft); }
 .bd-lead .np-k.np-evt-mid .np-upd b { background: none; color: inherit; padding: 0; }
+
+/* np255 — כותרת המגזין בבית: כפתור לכתבה */
+.hl-go { margin: 20px 0 0; } .hl-go a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 8px; background: var(--ink); color: var(--ink-text); font-size: 17px; font-weight: 700; text-decoration: none; }
