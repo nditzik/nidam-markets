@@ -1228,7 +1228,7 @@
   function escChart(e) { if (e.key === "Escape") closeChart(); }
   /* 29.9.2026: המודאל מציג שני מבטים — "ניתוח טכני" (המנוע שלנו, assets/ta_engine.js + ta_ui.js,
      על 500 נרות שהבוט שומר ב-data/bars) ו"גרף TradingView". ברירת המחדל: ניתוח כשיש נרות לסמל. */
-  var TA_VER = "np256";
+  var TA_VER = "np257";
   // np157: "שכבה 2" של נתח מניה — כתובת ה-Cloudflare Worker (docs/cloudflare/bars-worker.js).
   // ריקה = לא מוגדר: טיקר בלי נרות שמורים מקבל ניתוח מקוצר מהסורק.
   window.__barsProxy = "https://shy-recipe-9a10.nditzik.workers.dev";   // np161: ה-Worker של איציק (27.10.2026)
@@ -2917,6 +2917,9 @@
   function renderLead() {
     var el = document.getElementById("lead-main");
     if (!el || !INDD) return;
+    // np257 (1.1.2027, איציק): רקע "2027" חגיגי לכותרת — עד שהצפי השבועי של ראשון 3.1 נכתב (ולכל היותר עד סוף אותו יום)
+    var nyIso = ilNowParts().iso, nyEu = freshEventUpdate(CA);
+    el.closest(".bd-lead").classList.toggle("ny27", nyIso >= "2027-01-01" && nyIso <= "2027-01-03" && !(nyEu && nyEu.forecast && nyEu.date >= "2027-01-03"));
     var d = INDD, c = d.conclusion || {}, v = d.verdict || {};
     var ai = (d.aiSummary && d.aiSummary.date === d.date) ? d.aiSummary : null;
     var ca = (CA && CA.date === d.date) ? CA : null;   // ניתוח Claude היומי — עדיפות ראשונה
