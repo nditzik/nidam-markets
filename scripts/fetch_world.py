@@ -41,7 +41,8 @@ IL_WEEK = (0, 1, 2, 3, 4)          # שני–שישי (TASE מינואר 2026; 
 # "סגור" בזמן שהציטוטים זזו (16.10: 10:00–13:44), וביום ראשון "לפני פתיחה" כשאין
 # מסחר. יום שישי קצר: הציטוטים ב-git נגמרים ~13:44, הסגירה מוגדרת כאן 14:00.
 IL_FRI_CLOSE = 14.0
-WEST_WEEK = (0, 1, 2, 3, 4)        # שני–שישי
+IL_HOURS = (9.9, 17.25)
+WEST_WEEK = (0, 1, 2, 3, 4)        # שני–שישי — אותם ימים כמו ת"א, ולכן אסור לזהות את ת"א לפי הימים (ראו effective_hours)
 ALL_WEEK = (0, 1, 2, 3, 4, 5, 6)   # קריפטו — 24/7
 
 # ישראל מפוצלת לשתי קבוצות: 11 שורות ברצף הן קיר טקסט, והפרדה בין "כמה השוק
@@ -112,8 +113,10 @@ def israel_stamp():
 
 def effective_hours(hours, days, now=None):
     """לוח השעות של היום: בת"א יום שישי קצר (סגירה IL_FRI_CLOSE), שאר הימים כרגיל."""
+    # 1.1.2027: הזיהוי היה לפי days == IL_WEEK, אבל זה בדיוק WEST_WEEK — בכל יום שישי כל הבורסות "נסגרו" ב-14:00,
+    # וגם הוצגו כ"סגור" בזמן שאירופה וארה"ב נסחרו. מזהים את ת"א לפי השעות שלה.
     now = now or il_now()
-    if tuple(days) == IL_WEEK and now.weekday() == 4:
+    if tuple(hours) == IL_HOURS and now.weekday() == 4:
         return (hours[0], IL_FRI_CLOSE)
     return tuple(hours)
 
@@ -253,7 +256,7 @@ def keep_newer(key, ts, old, hours, days):
     if o["ts"] > datetime.now(timezone.utc).timestamp() + 3600:
         return None            # חותמת שמורה מהעתיד = שגויה; לא נתקעים עליה
     st, he = session_state(o["ts"], hours, days)
-    return dict(o, state=st, stateHe=he)
+    return dict(o, state=st, stateHe=he, hours=list(effective_hours(hours, days)))
 
 
 def main():

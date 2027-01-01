@@ -36,6 +36,27 @@ def strip_indices(d):
                 b["lines"] = [l for l in b["lines"] if not (isinstance(l, str) and ADVICE_LINE.search(l))]
         if isinstance(ai.get("paragraphs"), list):
             ai["paragraphs"] = [p for p in ai["paragraphs"] if not (isinstance(p, str) and ADVICE_LINE.search(p))]
+    return align_new_positions(d)
+
+
+NEW_POS = re.compile(r"פוזיציות חדשות \(ToOpen\) נוטות \S+(?: — מדגם קטן)?")
+
+
+def align_new_positions(d):
+    """1.1.2027: "ניתוח לפי תחום" כתב "פוזיציות חדשות נוטות דובי" ושאר העמוד "שורי". הדשבורד בונה את המשפט
+    מהמדד הישן (openingLean — קוד ToOpen, מדגם קטן), והאתר מציג את openLabel (נפח מעל הפוזיציות הפתוחות, v6).
+    מחליפים למדד שהאתר מציג; אין openLabel — המשפט נשאר כמו שהוא."""
+    f = (d or {}).get("flow") or {}
+    ai = (d or {}).get("aiSummary")
+    if not f.get("openLabel") or not isinstance(ai, dict) or ai.get("date") != d.get("date"):
+        return d
+    new = "פוזיציות חדשות ($%dM) נוטות ל%s" % (round((f.get("openP") or 0) / 1e6), f["openLabel"])
+    fix = lambda l: NEW_POS.sub(lambda _: new, l) if isinstance(l, str) else l
+    for b in ai.get("blocks") or []:
+        if isinstance(b, dict) and isinstance(b.get("lines"), list):
+            b["lines"] = [fix(l) for l in b["lines"]]
+    if isinstance(ai.get("paragraphs"), list):
+        ai["paragraphs"] = [fix(l) for l in ai["paragraphs"]]
     return d
 
 
