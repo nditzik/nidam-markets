@@ -1,214 +1,216 @@
 {
- "weekOf": "2026-12-28",
- "weekLabel": "28–1.1",
+ "weekOf": "2027-01-04",
+ "weekLabel": "4–8.1",
  "seasonality": {
-  "label": "שבוע -2 ביחס לפקיעה החודשית של ינואר",
-  "weeksFromOpex": -2,
+  "label": "השבוע שלפני הפקיעה החודשית של ינואר",
+  "weeksFromOpex": -1,
   "since": 1990,
   "all": {
-   "n": 36,
-   "avg": 0.46,
-   "median": 0.18,
-   "upPct": 53,
-   "up": 19
+   "n": 37,
+   "avg": 0.09,
+   "median": 0.88,
+   "upPct": 59,
+   "up": 22
   },
   "last15": {
    "n": 15,
-   "avg": 0.49,
-   "median": -0.16,
-   "upPct": 47,
-   "up": 7
+   "avg": 0.39,
+   "median": 0.88,
+   "upPct": 67,
+   "up": 10
   },
   "last10": [
    {
     "year": 2017,
-    "pct": 1.7
+    "pct": -0.1
    },
    {
     "year": 2018,
-    "pct": 2.6
+    "pct": 1.57
    },
    {
     "year": 2019,
-    "pct": 1.86
+    "pct": 2.54
    },
    {
     "year": 2020,
-    "pct": -0.16
+    "pct": 0.94
    },
    {
     "year": 2021,
-    "pct": 1.43
+    "pct": 1.83
    },
    {
     "year": 2022,
-    "pct": -1.87
+    "pct": -0.3
    },
    {
     "year": 2023,
-    "pct": 1.45
+    "pct": 2.67
    },
    {
     "year": 2024,
-    "pct": -1.52
+    "pct": 1.84
    },
    {
     "year": 2025,
-    "pct": -0.48
+    "pct": -1.94
    },
    {
     "year": 2026,
-    "pct": -1.03
+    "pct": 1.57
    }
   ],
   "mondayOnly": {
-   "n": 36,
-   "avg": 0.12,
-   "median": 0.0,
-   "upPct": 33,
-   "up": 12
+   "n": 37,
+   "avg": 0.11,
+   "median": 0.17,
+   "upPct": 54,
+   "up": 20
   },
   "baselineAnyWeek": {
-   "n": 1862,
+   "n": 1863,
    "avg": 0.19,
    "median": 0.32,
    "upPct": 57,
-   "up": 1068
+   "up": 1069
   },
   "lastClose": {
-   "date": "2026-12-24",
-   "close": 7430.93
+   "date": "2026-12-31",
+   "close": 7265.61
   }
  },
  "state": {
-  "date": "2026-12-24",
+  "date": "2026-12-31",
   "scores": {
-   "tech": 84,
-   "breadth": 66,
-   "flow": 3,
-   "combined": 66
+   "tech": 36,
+   "breadth": 37,
+   "flow": 73,
+   "combined": 42
   },
   "evidence": {
-   "spxPrice": 7430.93,
-   "spxMa200": 7390.88,
-   "pctMa200": 58.7,
-   "pctMa50": 51.4,
-   "vix": 14.82,
-   "nhCount": 89,
-   "nlCount": 94,
-   "eqSpx20": 1.56
+   "spxPrice": 7265.61,
+   "spxMa200": 7404.57,
+   "pctMa200": 51.0,
+   "pctMa50": 35.1,
+   "vix": 17.69,
+   "nhCount": 70,
+   "nlCount": 105,
+   "eqSpx20": 3.0
   },
-  "sellDays": "לחץ מכירות מצטבר (7 ימי מכירה ב-25) · ציון משולב 66",
+  "sellDays": "לחץ מכירות מצטבר (7 ימי מכירה ב-25) · ציון משולב 42",
   "options": {
-   "dailyScore": 3,
-   "meterScore": 4,
-   "bigMoney": "דובי",
-   "newMoney": "דובי",
+   "dailyScore": 73,
+   "meterScore": 76,
+   "bigMoney": "שורי",
+   "newMoney": "שורי",
    "spxWarning": {
-    "active": false,
-    "putSb": 0.457,
-    "pct": 20,
-    "text": ""
+    "active": true,
+    "putSb": 1.877,
+    "pct": 82,
+    "text": "מכירת ביטוח חריגה ב-SPX (אחוזון 82 מול 60 יום). במחקר שלנו זה הקדים יום מכירה מוסדית בתוך 3 ימי מסחר ב-66% מהמקרים, מול 31% בשאר הימים."
    }
   },
   "rotation": {
    "leadingSectors": [
     "COM",
+    "IT",
+    "HC",
     "IND"
    ],
    "sectorRs": {
-    "HC": {
-     "rs5": -0.71,
-     "rs20": -1.71,
-     "leading": false
-    },
-    "CD": {
-     "rs5": -1.41,
-     "rs20": -5.96,
-     "leading": false
-    },
-    "COM": {
-     "rs5": 2.21,
-     "rs20": 5.51,
+    "IND": {
+     "rs5": 0.12,
+     "rs20": 0.69,
      "leading": true
     },
-    "UTL": {
-     "rs5": -0.62,
-     "rs20": -4.37,
-     "leading": false
-    },
     "MAT": {
-     "rs5": -0.29,
-     "rs20": -7.15,
-     "leading": false
-    },
-    "RE": {
-     "rs5": -1.14,
-     "rs20": -4.77,
-     "leading": false
-    },
-    "ENE": {
-     "rs5": -0.65,
-     "rs20": -15.53,
-     "leading": false
-    },
-    "IT": {
-     "rs5": -1.71,
-     "rs20": 7.3,
+     "rs5": 0.88,
+     "rs20": -3.71,
      "leading": false
     },
     "FIN": {
-     "rs5": 0.25,
-     "rs20": -6.17,
+     "rs5": 0.84,
+     "rs20": -3.2,
      "leading": false
     },
-    "IND": {
-     "rs5": 0.27,
-     "rs20": 1.2,
+    "UTL": {
+     "rs5": 0.35,
+     "rs20": -1.81,
+     "leading": false
+    },
+    "COM": {
+     "rs5": 2.04,
+     "rs20": 6.58,
      "leading": true
     },
+    "CD": {
+     "rs5": -0.38,
+     "rs20": -2.82,
+     "leading": false
+    },
     "CS": {
-     "rs5": -2.26,
-     "rs20": -10.03,
+     "rs5": 1.03,
+     "rs20": -4.77,
+     "leading": false
+    },
+    "RE": {
+     "rs5": -1.2,
+     "rs20": -2.31,
+     "leading": false
+    },
+    "IT": {
+     "rs5": 0.37,
+     "rs20": 3.55,
+     "leading": true
+    },
+    "HC": {
+     "rs5": 1.1,
+     "rs20": 2.66,
+     "leading": true
+    },
+    "ENE": {
+     "rs5": -0.64,
+     "rs20": -15.93,
      "leading": false
     }
    },
-   "cyclicalLeading": 1,
-   "defensiveLeading": 0,
+   "cyclicalLeading": 2,
+   "defensiveLeading": 1,
    "series": [
-    1.456,
-    2.504,
-    4.428,
-    3.256,
-    3.52,
-    2.005,
-    -1.696,
-    -0.62,
-    0.037,
-    -1.278,
-    -0.986,
-    -1.69,
-    -2.487,
-    -2.165,
-    -1.433,
-    -0.48,
-    -0.053,
-    -0.371,
-    -0.746,
-    -0.895
+    0.265,
+    -1.25,
+    -4.952,
+    -3.876,
+    -3.218,
+    -4.533,
+    -4.241,
+    -4.946,
+    -5.743,
+    -5.42,
+    -4.688,
+    -3.736,
+    -3.309,
+    -3.627,
+    -4.002,
+    -4.151,
+    -4.48,
+    -4.294,
+    -4.107,
+    -4.777
    ]
   },
   "vixLight": {
    "state": "yellow",
    "reason": "offHighCalm",
    "spike": false,
-   "vix": 14.82,
-   "ma50": 21.36,
-   "ratio": 0.694,
-   "spxOffHigh": -4.96,
-   "spx10d": 5.45,
-   "vix10d": -43.5,
-   "note": "לניתוח: רמזור ה-VIX צהוב — S&P 500 5.0% מתחת לשיא 52 השבועות, אבל VIX (14.8) מתחת לממוצע שלו ל-50 יום (21.4). ציין זאת במשפט אחד: המדד עדיין רחוק מהשיא, והפחד בשוק נרגע; זה מצב, לא תחזית להמשך. אל תצטט סטטיסטיקה היסטורית — לצירוף הזה אין בדיקה."
+   "vix": 17.69,
+   "ma50": 21.23,
+   "ratio": 0.833,
+   "spxOffHigh": -7.08,
+   "spx10d": 4.18,
+   "vix10d": -25.6,
+   "note": "לניתוח: רמזור ה-VIX צהוב — S&P 500 7.1% מתחת לשיא 52 השבועות, אבל VIX (17.7) מתחת לממוצע שלו ל-50 יום (21.2). ציין זאת במשפט אחד: המדד עדיין רחוק מהשיא, והפחד בשוק נרגע; זה מצב, לא תחזית להמשך. אל תצטט סטטיסטיקה היסטורית — לצירוף הזה אין בדיקה."
   },
   "lastWeek": {
    "label": "21–24.12",
@@ -269,102 +271,115 @@
  "knn": {
   "horizonDays": 20,
   "latest": {
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "gap": false,
-   "fcMin": -12.27,
-   "fcMax": 8.53,
-   "fcQ25": -0.32,
-   "fcQ75": 5.18,
-   "fcMedian": 2.71,
+   "fcMin": -7.04,
+   "fcMax": 7.59,
+   "fcQ25": -1.35,
+   "fcQ75": 4.31,
+   "fcMedian": 3.23,
    "actual": null,
    "hit": null,
    "coreHit": null,
    "confidence": "low",
-   "medDist": 1.26
+   "medDist": 1.08
   },
   "record": {
-   "matured": 128,
+   "matured": 132,
    "directionHitPct": 50,
    "avgForecast": 1.66,
-   "avgActual": -0.49
+   "avgActual": -0.48
   }
  },
  "calendar": {
-  "macro": [],
-  "special": [],
-  "earnings": [
+  "macro": [
    {
-    "date": "2026-12-29",
-    "label": "29/12",
-    "dow": "ג׳",
-    "count": 1,
-    "tickers": [
-     "CHRN"
-    ]
+    "date": "2027-01-08T13:30",
+    "ilDate": "8.1",
+    "ilTime": "15:30",
+    "he": "תעסוקה NFP",
+    "period": "Dec. 2026",
+    "forecast": "67K",
+    "previous": "-6K",
+    "actual": null,
+    "surprise": null
+   },
+   {
+    "date": "2027-01-08T13:30",
+    "ilDate": "8.1",
+    "ilTime": "15:30",
+    "he": "שיעור אבטלה",
+    "period": "Dec. 2026",
+    "forecast": "4.1%",
+    "previous": "4%",
+    "actual": null,
+    "surprise": null
    }
   ],
+  "special": [],
+  "earnings": [],
   "note": "יומן המאקרו כאן חלקי (אירועים מרכזיים בלבד) — להשלים בחיפוש: נאומי פד, נתונים משניים, פגישות מדיניות"
  },
  "weekend": {
   "pulse": [
    {
-    "t": "2026-12-27T11:38",
+    "t": "2027-01-01T21:34",
+    "src": "@StockMKTNewz",
+    "text": "כך ביצעו המניות הגדולות ביותר בארה\"ב ב-2026"
+   },
+   {
+    "t": "2027-01-01T21:25",
+    "src": "@KobeissiLetter",
+    "text": "ביטקוין מרחיב הפסדים ויורד מתחת ל-48,000 דולר על רקע דיווחים שטראמפ שוקל להפציץ את איראן"
+   },
+   {
+    "t": "2027-01-01T20:43",
+    "src": "@StockMKTNewz",
+    "text": "כך ביצעה כל מניה במדד דאו ג'ונס ב-2026"
+   },
+   {
+    "t": "2027-01-01T20:42",
     "src": "Walter Bloomberg",
-    "text": "🚨 PUTIN SAYS HE TRUSTS TRUMP, CALLS FOR SWIFT PEACE IN UKRAINE Russian President Vladimir Putin says he trusts President Trump, describing their relationship as having…"
+    "text": "טראמפ אומר שאיראן צריכה להיענש לפי כתב אקסיון"
    },
    {
-    "t": "2026-12-27T10:13",
+    "t": "2027-01-01T20:40",
     "src": "Walter Bloomberg",
-    "text": "🚨 CHINA COMPLETES INVESTIGATIONS INTO U.S. TRADE BARRIERS China’s Commerce Ministry says it has completed two investigations into U.S. trade practices that Beijing…"
+    "text": "אנת'רופיק מתנצלת על שיתוף נתוני משתמשים עם ספק צד שלישי"
    },
    {
-    "t": "2026-12-27T10:13",
-    "src": "Walter Bloomberg",
-    "text": "🚨 ISRAEL LAUNCHES MAJOR AIRSTRIKES ON LEBANON AS HEZBOLLAH COMMANDER KILLED Israel launched more than 17 airstrikes in eastern Lebanon on Sunday, targeting Hezbollah…"
+    "t": "2027-01-01T20:06",
+    "src": "@StockMKTNewz",
+    "text": "כך ביצעה מניית אפל $AAPL בכל שנה מלאה מאז ההנפקה"
    },
    {
-    "t": "2026-12-27T02:51",
-    "src": "@Barchart",
-    "text": "Gold will hit $5,000 by the end of next year, possibly reaching as high as $6,000, forecasts UBS @​Barchart • Dec 27, 2026"
+    "t": "2027-01-01T19:27",
+    "src": "@KobeissiLetter",
+    "text": "פעילות הנפקות ביפן מאטה משמעותית: מספר ההנפקות ירד ל-56 ב-2026, הנמוך ביותר מאז 2013"
    },
    {
-    "t": "2026-12-26T23:34",
-    "src": "FinancialJuice",
-    "text": "SK Hynix: Begins mass production of HBM4E"
-   },
-   {
-    "t": "2026-12-26T22:14",
-    "src": "@Barchart",
-    "text": "Australian Housing Prices suffer largest decline in 40 years 📉 🏡 @​Barchart • Dec 26, 2026"
-   },
-   {
-    "t": "2026-12-26T19:36",
-    "src": "FinancialJuice",
-    "text": "Polish Army: Russian UAV breached Polish airspace at 19:24 Preliminary findings suggest the object most likely entered as a result of the impact of Ukrainian electronic…"
-   },
-   {
-    "t": "2026-12-26T14:12",
-    "src": "FinancialJuice",
-    "text": "Iraqi Interior Minister orders deployment of security forces across Baghdad, tightening of security measures Iraq Defence Ministry: Will firmly confront any threat to…"
-   },
-   {
-    "t": "2026-12-26T04:46",
-    "src": "@Barchart",
-    "text": "BlackRock Bitcoin $BTC ETF short interest hits highest level in history 🚨Jeff Walton (@PunterJeff)Santa dropped the new short report down the chimney last night. The…"
-   },
-   {
-    "t": "2026-12-25T21:15",
+    "t": "2027-01-01T18:21",
     "src": "@eWhispers",
-    "text": "חג שמח לכולם! מועד שחרור הדוחות הבא (של חברה עם כיסוי אנליסטים) הוא ב-5 בינואר 2027"
+    "text": "RT @eWhispers: $AMZN $DHI $PANW הסיפורים המובילים של דוחות כספיים לסיום 2026"
+   },
+   {
+    "t": "2027-01-01T18:08",
+    "src": "Walter Bloomberg",
+    "text": "משרד החוץ הבריטי: הצוות הבריטי באיראן נמשך זמנית בשל מצב הביטחון"
+   },
+   {
+    "t": "2027-01-01T18:01",
+    "src": "@KobeissiLetter",
+    "text": "דחוף: טראמפ שוקל חידוש פעולות לחימה משמעותיות נגד איראן לפי Axios; ישראל בכוננות ובריטניה משכה צוות מאיראן"
    }
   ],
   "news": [
-   "רוסיה נאבקת להחזיר את החימום והמים בנמל Key Arctic",
-   "אנו עדים לשוק המניות עושה משהו רק בפעם השישית מאז ינואר 1871, וההיסטוריה לא יכלה להיות ברורה יותר לגבי ההמשך במניות",
-   "Coinbase אומר שהאקרים ניצלו באג כדי לגנוב מזומנים של החברה",
-   "שר בוצואנה בנושא דה בירס ויהלום אאוטלוק",
-   "3 דברים שכדאי לדעת על קלט/פלט נתונים Q3",
-   "SK Hynix מתחילה בייצור המוני של שבבי HBM4E מהדור הבא"
+   "הרבה מוזרים: סיפור השנה שהיה מוגזם",
+   "נובו נורדיסק עשויה לעשות קאמבק משמעותי בשנת 2027. הנה מה שצריך ללכת נכון",
+   "מבצע לשנה החדשה: בחירות מניות הבינה המלאכותית של ינואר הן בשידור חי. פתח אותם עם 55% הנחה",
+   "ד.ע. קרנות הגידור הרב-אסטרטגיות של שו מזנקות עד 35.5% בשנת 2026",
+   "אתה עומד לשלוף את ה-W-2 שלך. 1,000 דולר בבלוק H&R לפני חמש שנים הוכפל יותר מכפילו",
+   "חוק הבטיחות של AI בניו יורק נכנס לתוקף, המחייב מפתחים לדווח על תקריות קריטיות בתוך 72 שעות"
   ],
   "briefings": {
    "morning": {
@@ -373,274 +388,224 @@
      "text": ""
     },
     "headlines": [
-     "הסיפור של הלילה: רווחי התעשייה בסין עלו 14.8% בינואר–נובמבר, אך רווחי יצרניות הרכב ירדו. הפער מצביע על התאוששות שאינה אחידה בין ענפים.",
-     "אחרי הסגירה: אין סגירה חדשה בוול סטריט. לפי Reuters, עיראק העלתה כוננות בעקבות איומי מיליציה; החשש לאספקת הנפט ייבחן עם חזרת המסחר.",
-     "אסיה, אירופה וסחורות: לפי Reuters, יירוט טיל מעל ריאד הסתיים בנפגעים. התקרית מחדדת את הסיכון לתשתיות במפרץ, אך לא אומתה פגיעה בתפוקת הנפט.",
-     "מה על הפרק היום: לפי Reuters, יותר מ־30 טיסות שתוכננו להיום בביירות בוטלו. אין שעת פרסום לנתון אמריקאי מרכזי שאומת להיום, ולכן אין צפי או קריאה קודמת."
+     "הסיפור של הלילה: בנאום השנה החדשה קרא נשיא סין ליחסים שקטים יותר עם טאיוואן. לפי Reuters, הטון התרכך, אך לא הוכרז שינוי מדיניות.",
+     "אחרי הסגירה: ASP Isotopes ‏(ASPI) ו־ENDRA ‏(NDRA) דיווחו על הארכת המועד האחרון בעסקה. העסקה לא הושלמה; תגובת המניות במסחר המאוחר לא אומתה.",
+     "אסיה, אירופה וסחורות: לפי Reuters, ברנט עלה לאחר דיווח על דיון אמריקאי בצעדים נוספים מול איראן. טראמפ אמר שאין פעולה מיידית מתוכננת.",
+     "מה על הפרק היום: NYSE סגורה לחג השנה החדשה. לא אותר פרסום מאקרו אמריקאי מרכזי להיום, ולכן אין שעת פרסום, צפי או קריאה קודמת."
     ]
    },
    "afternoon": {
     "sentiment": {
      "emoji": "🟡",
-     "text": "סנטימנט: ניטרלי־זהיר סוף־שבוע ללא מסחר בארה״ב"
+     "text": "סנטימנט: ניטרלי־זהיר"
     },
     "headlines": [
-     "וול סטריט סגורה בסוף־השבוע; המסחר האמריקאי הבא ייפתח ביום שני, 28.12, בשעה 16:30 לפי ישראל.",
-     "לא פורסם שינוי חדש בהפסקת האש בין ארה״ב לסין; ההסכם עדיין מוארך עד יולי 2027.",
-     "המתח הטכנולוגי נותר במוקד: טראמפ צפוי לחתום על חוק שמחמיר מגבלות על גישה סינית לשבבים מתקדמים.",
-     "מניות השבבים סיימו את המסחר האחרון במגמה מעורבת; Nvidia התחזקה, AMD ו־Broadcom נחלשו."
+     "שוקי ארה״ב סגורים היום לרגל השנה החדשה; לכן אין פתיחת מסחר או תמונת חוזים רשמית למסחר במניות.",
+     "Brent עלה מעל 90 דולר בעקבות החרפת המתיחות סביב איראן; עלות אנרגיה גבוהה מחזירה חשש אינפלציוני.",
+     "סין איימה בצעדי תגובה לחוק האמריקאי המגביל מכירת כלי רכב סיניים בארה״ב; הסיכון המסחרי בין המדינות גדל.",
+     "אין היום נתוני מאקרו מרכזיים בארה״ב; פרסומי הפד והנתונים היומיים נדחו ל־4 בינואר."
     ]
    }
   },
   "web": {
    "trump": [
     {
-     "t": "12-27 09:03",
-     "title": "Trump backs a new Space Academy to prepare specialists for Mars missions - logos-pres"
+     "t": "01-01 21:42",
+     "title": "Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes - CBC"
     },
     {
-     "t": "12-27 09:00",
-     "title": "Trump, the lame duck: he insists on tariffs and NATO spending - la Repubblica"
+     "t": "01-01 19:52",
+     "title": "U.S. hikes Canadian auto tariffs to 35% as Carney disputes Trump’s math - Toronto Sun"
     },
     {
-     "t": "12-27 08:58",
-     "title": "Trump’s 50% Canada auto tariff deadline nears without a written order - JournalArta"
+     "t": "01-01 19:45",
+     "title": "Opinion | Trump’s Cuba rationale exposes the contradictions of his tariffs - The Washington Post"
     },
     {
-     "t": "12-27 08:55",
-     "title": "Trump May Soon Double Tariffs on Canadian Cars. So Why Is No One Panicking? — New Turk Post - نيو ترك بوست"
+     "t": "01-01 19:19",
+     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada - The New York Times"
     },
     {
-     "t": "12-27 07:49",
-     "title": "Five major challenges for the global economy in 2027 - vijesti.me"
+     "t": "01-01 19:08",
+     "title": "LeBlanc calls U.S. tariff hikes 'not helpful,' with talks expected to continue over weekend - CBC"
     },
     {
-     "t": "12-27 07:00",
-     "title": "TRUMP THREATENS TO DOUBLE CANADIAN AUTO TARIFFS AS US INDUSTRY LEADERS WARN OF CATASTROPHIC CONSEQUENCES - OGM News NG - Digging Deep for Verifiable Truth"
+     "t": "01-01 18:38",
+     "title": "Canada is the real trade bully — and K Street is helping it fight Trump - Fox News"
     },
     {
-     "t": "12-27 06:45",
-     "title": "Trump Tariffs on Canada: 50% Auto Tariff Threat Looms as January 1 Deadline Nears - Aktualita.co"
+     "t": "01-01 18:19",
+     "title": "Trump signs a bill to tackle the repair backlog at national parks and forests - Toronto Star"
     },
     {
-     "t": "12-27 01:12",
-     "title": "Vance vs Free Marketers: Republicans Split Over the Economy - Times Now"
+     "t": "01-01 18:17",
+     "title": "I'm Seriously Begging You NOT To Show This Report To Your MAGA-Supporting Family (Unless You Want To Start A Fight At The Holiday Dinner Table) - BuzzFeed"
     },
     {
-     "t": "12-26 23:54",
-     "title": "Trump Canada Auto Tariffs Deadline: What Happens on January 1, and Is It Legal? - Diplomacy and Law"
+     "t": "01-01 18:16",
+     "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran - Toronto Star"
     },
     {
-     "t": "12-26 22:05",
-     "title": "January a Crossroads for U.S. Tariffs as Trump Again Pressures South Korea Over Its Trade Surplus - 뉴스1"
+     "t": "01-01 18:00",
+     "title": "Trump threat to boost auto tariffs on Canada has ‘no upside’ for United States: Volpe - Toronto Star"
     },
     {
-     "t": "12-26 13:57",
-     "title": "While Wall Street Slept, China’s Tech Stocks Tumbled: What Trump’s AI Chip Export Bill Means When US Markets Reopen Monday - BBN Times"
+     "t": "01-01 17:14",
+     "title": "Trump Administration announces new batch of tariffs on Canadian made cars and car parts - KYMA"
     },
     {
-     "t": "12-26 13:26",
-     "title": "China Threatens Retaliation as Trump Backs Chip Export Bill - cwibc.co.id"
+     "t": "01-01 17:00",
+     "title": "Trump plans higher auto tariffs on Canada, escalating trade war - Axios"
     }
    ],
    "fed": [
     {
-     "t": "12-26 21:04",
-     "title": "Kevin Warsh Fed Policy: 2026 Rate Hikes And Inflation Focus - rancakmedia.com"
+     "t": "01-01 15:15",
+     "title": "If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market - The Motley Fool"
     },
     {
-     "t": "12-26 17:19",
-     "title": "What Would Another Fed Rate Hike Mean for Crypto & Stocks? - Coinpaper"
+     "t": "01-01 13:36",
+     "title": "2026 was eventful year for Federal Reserve; 2027 could be much of the same - Baltimore Sun"
     },
     {
-     "t": "12-26 15:33",
-     "title": "The U.S. Dollar's 8-Week Winning Streak Just Ended. Its Best Year Since 2022 Is Still Within Reach. - 24/7 Wall St."
+     "t": "01-01 10:35",
+     "title": "Financial experts examine possible bond-equity reshuffling in 2027-News-Radio Taiwan International - Rti 中央廣播電臺"
     },
     {
-     "t": "12-26 12:02",
-     "title": "Gold, Silver Prices Down On Weekly Basis Amid Fed Rate Hike Fears - Ommcom News"
+     "t": "01-01 00:05",
+     "title": "Federal Reserve Outlines Path for Additional Interest Rate Hikes by 2027 - 재경일보"
     },
     {
-     "t": "12-26 11:00",
-     "title": "Trump and Federal Reserve set for confrontation in 2027 - The Hill"
+     "t": "12-31 20:30",
+     "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos"
     },
     {
-     "t": "12-26 09:05",
-     "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - WRAL"
+     "t": "12-31 19:20",
+     "title": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters"
     },
     {
-     "t": "12-26 08:00",
-     "title": "ANOTHER VIEWPOINT: Fed chair looking out for Main Street - The Facts"
+     "t": "12-31 18:14",
+     "title": "Marry the House and Date the Rate: What Determines Whether This Strategy Will Work? - Substack"
     },
     {
-     "t": "12-26 00:06",
-     "title": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - Forex.com"
+     "t": "12-31 17:28",
+     "title": "Fed minutes show nearly all officials expect more US rate rises - DNE Africa"
     },
     {
-     "t": "12-25 20:33",
-     "title": "Trump vs. the Fed: How Much Could America Save on Its $40.8T Debt? - Coinpaper"
+     "t": "12-31 17:19",
+     "title": "What to Look Out for in Economic Data This Week (January 4-8) - Kiplinger"
     },
     {
-     "t": "12-25 18:59",
-     "title": "Trump Says China Isn’t “The Biggest Problem,” It’s the Fed - NewsBreak: Local News & Alerts"
+     "t": "12-31 17:12",
+     "title": "Fed signals more rate hikes into 2027 — here's why - Investor Junkie"
     },
     {
-     "t": "12-25 18:21",
-     "title": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation - Washington Times"
+     "t": "12-31 14:36",
+     "title": "The Fed Is Preparing To Shatter Trump’s Interest Rate Dream - Newsweek"
     },
     {
-     "t": "12-25 13:03",
-     "title": "Davos 2027: Dates, Topics and Why Markets Watch in January - Admirals"
-    }
-   ],
-   "china": [
-    {
-     "t": "12-26 17:28",
-     "title": "China again threatens retaliation if Trump signs chip export bill - Gephardt Daily"
-    },
-    {
-     "t": "12-26 13:18",
-     "title": "TRUMP-XI POWER GAMES: The Friendship, The Trade War and the Battle for Global Power | Explained - Moneycontrol.com"
-    },
-    {
-     "t": "12-26 10:30",
-     "title": "US economic edge over China is easier to keep than use - Policy Circle"
-    },
-    {
-     "t": "12-26 04:53",
-     "title": "US-China trade ties to complicate again? How Beijing could retaliate if Trump signs AI chip curbs bill - ET Now"
-    },
-    {
-     "t": "12-26 00:34",
-     "title": "China and US held tough talks before agreeing to extend trade truce: Hong Kong media - 联合早报"
-    },
-    {
-     "t": "12-26 00:34",
-     "title": "China warns US chip bill will trigger ‘massive disruption and chaos’ in supply chains - Nine.com.au"
-    },
-    {
-     "t": "12-25 23:35",
-     "title": "US and China agree to extend their trade truce for 6 months - ABC News - Breaking News, Latest News and Videos"
-    },
-    {
-     "t": "12-25 21:53",
-     "title": "China warns of \"chaos\" if Trump signs chip exports bill - Axios"
-    },
-    {
-     "t": "12-25 20:06",
-     "title": "Trump-Xi \"smile diplomacy\" ends: How the US-China trade war is escalating - Vox News Albania"
-    },
-    {
-     "t": "12-25 19:07",
-     "title": "China warns of global economic chaos over US chip law - MyJoyOnline"
-    },
-    {
-     "t": "12-25 17:56",
-     "title": "China vows to retaliate against US chip export controls - The Express Tribune"
-    },
-    {
-     "t": "12-25 16:21",
-     "title": "US, China agree to extend trade truce by six months - PressReader"
+     "t": "12-31 13:30",
+     "title": "Eric Trump lost nearly $1B as his Bitcoin investment collapsed — is your portfolio exposed to the same costly risk? - MoneyWise.com"
     }
    ],
    "oil": [
     {
-     "t": "12-27 09:47",
-     "title": "Analysts: Singapore’s regulated electricity tariff likely to rise then fall next year if Middle East tensions ease - 联合早报"
+     "t": "01-01 20:25",
+     "title": "How Brent crude reacted to twelve turning points of the Iran war - globaloilshock.com"
     },
     {
-     "t": "12-27 08:49",
-     "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran - WSJ"
+     "t": "01-01 20:17",
+     "title": "Iran war latest: what is confirmed, what is not, and what it means for prices - globaloilshock.com"
     },
     {
-     "t": "12-27 07:24",
-     "title": "What will happen to global oil prices in 2028? Forecasts from leading banks and energy agencies - Latest news from Azerbaijan"
+     "t": "01-01 20:07",
+     "title": "Brent Crude Price: $90.33 Last Close; UK Pulls Iran Staff - globaloilshock.com"
     },
     {
-     "t": "12-27 04:32",
-     "title": "Gasoline and oil prices today, December 27: Brent oil prices have increased sharply by about 48% since the beginning of the year - Laodong.vn"
+     "t": "01-01 18:15",
+     "title": "Brent crude rises 7.1% to close at $90.33 amid US-Iran tensions - International Business Times"
     },
     {
-     "t": "12-27 03:33",
-     "title": "Sensex, Nifty Extend Losses As Brent Crude Climbs Above $93 - BW Businessworld"
+     "t": "01-01 17:58",
+     "title": "Oil Price Forecast — WTI +5.9% at $80.87 Eyes $86.11, Brent +7.1% at $90.33 Targets $94.80 - TradingNEWS"
     },
     {
-     "t": "12-27 03:06",
-     "title": "Fuel prices today, December 27th: Global prices remain stable this week, domestic prices increase. - Vietnam.vn"
+     "t": "01-01 15:50",
+     "title": "Trump says Iran strike not imminent as oil holds near 2027 highs, markets shut for holiday - CEO Economy"
     },
     {
-     "t": "12-27 00:06",
-     "title": "Fuel prices today, December 27th: World oil prices remain stable, awaiting year-end price adjustments. - Vietnam.vn"
+     "t": "01-01 15:11",
+     "title": "Oil Ends 2026 With “Little Stock Buffer” as Brent Jumps 7%. That’s Good News for Exxon - TIKR.com"
     },
     {
-     "t": "12-26 23:53",
-     "title": "Today's fuel prices (December 27): Unchanged - Vietnam.vn"
+     "t": "01-01 14:30",
+     "title": "Reuters Poll Sees Brent Averaging $82.33 in 2027, but Oil Closed 2026 at $90.33 - Energy News Beat"
     },
     {
-     "t": "12-26 21:08",
-     "title": "Oil prices steady as Iran fears ease - Business Recorder"
+     "t": "01-01 14:05",
+     "title": "U.S. Blockade Chokes Off Cash Flow: Iran's Oil Revenue Estimated to Hit Zero for First Time, 43 Million Barrels Stranded in Persian Gulf - BigGo Finance"
     },
     {
-     "t": "12-26 20:24",
-     "title": "Crude Oil Prices: Brent at $90.80, Petrol Prices Unchanged - HDFC Sky"
+     "t": "01-01 13:20",
+     "title": "Crude oil prices retreat from highs, India's fuel price relief hinges on 2027 outlook - ET EnergyWorld"
     },
     {
-     "t": "12-26 15:10",
-     "title": "Oil prices surge in response to killing of Iranian commander - oEnergetice.cz"
+     "t": "01-01 11:53",
+     "title": "Global oil price swings raise uncertainty ahead of January EPRA fuel review - People Daily"
     },
     {
-     "t": "12-26 15:08",
-     "title": "Iran Says Tankers Hit Mines Near Hormuz on 25 December 2026 - Admirals"
+     "t": "01-01 11:32",
+     "title": "Oil Enters 2027 After Massive Year-End Rally – WTI Gains 41% and Brent 48% in 2026 - EnergyNow.com"
     }
    ],
    "bigtech": [
     {
-     "t": "12-27 11:20",
-     "title": "Should You Buy Nvidia Stock Right Now? - The Motley Fool"
+     "t": "01-01 21:35",
+     "title": "Tesla Q4 Deliveries: What to Watch for Saturday’s Report - Barron's"
     },
     {
-     "t": "12-27 10:41",
-     "title": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - The Motley Fool"
+     "t": "01-01 19:27",
+     "title": "Where did Jensen Huang's $126 million Nvidia stock donation go? His foundation and a donor-advised fund - Nacionale"
     },
     {
-     "t": "12-27 09:31",
-     "title": "Tesla (NASDAQ:TSLA) Stock in Focus as Elon Musk’s US$8 Billion AI Chip Factory Secures Texas Funding - Stocks Down Under"
+     "t": "01-01 19:15",
+     "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in 2027 - Yahoo Finance"
     },
     {
-     "t": "12-27 09:10",
-     "title": "If You Buy Nvidia Today, Here's What It Needs to Do to Double Your Money in 2027 - The Motley Fool"
+     "t": "01-01 18:54",
+     "title": "The Best Growth Stocks to Buy in 2027 With $1,000 - The Globe and Mail"
     },
     {
-     "t": "12-27 09:06",
-     "title": "Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027. - The Motley Fool"
+     "t": "01-01 18:30",
+     "title": "The Best Growth Stocks to Buy in 2027 With $1,000 - The Motley Fool"
     },
     {
-     "t": "12-27 08:37",
-     "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - The Motley Fool"
+     "t": "01-01 17:43",
+     "title": "Trump’s Best Big Stock Buy of 2026 Nearly Tripled - 24/7 Wall St."
     },
     {
-     "t": "12-27 08:25",
-     "title": "Tesla-SpaceX Merger Talks Expected to Resume…\"A 3-to-1 Stock Swap Ratio Would Seal the Deal\" - BigGo Finance"
+     "t": "01-01 17:30",
+     "title": "Tesla Is About to Do Something It Hasn't Done in 3 Years. Is the Stock a Buy? - The Motley Fool"
     },
     {
-     "t": "12-27 07:30",
-     "title": "Why does Apple's number of shares keep falling for NASDAQ:AAPL by chanceuponatrade - TradingView"
+     "t": "01-01 17:29",
+     "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money - Barchart.com"
     },
     {
-     "t": "12-27 07:09",
-     "title": "The Last Time Nvidia Was This Far Below Its High, It Took 6 Months to Recover. Here's What That Could Mean for 2027. - The Motley Fool"
+     "t": "01-01 17:23",
+     "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA - The Globe and Mail"
     },
     {
-     "t": "12-27 05:20",
-     "title": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land. - Nasdaq"
+     "t": "01-01 16:20",
+     "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - Nasdaq"
     },
     {
-     "t": "12-27 05:13",
-     "title": "Export Controls Might Change The Case For Investing In Nvidia Stock (NVDA) - Simply Wall St"
+     "t": "01-01 16:17",
+     "title": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year - The Globe and Mail"
     },
     {
-     "t": "12-27 05:09",
-     "title": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look - Yahoo Finance"
+     "t": "01-01 16:05",
+     "title": "Tesla's European Comeback Could Get Another Boost - Yahoo Finance"
     }
    ]
   },
@@ -679,91 +644,6 @@
    "scoredAt": "26/12/2026 05:46"
   },
   "history": [
-   {
-    "weekOf": "2026-11-02",
-    "direction": "split",
-    "label": "שבוע מפוצל: AI מול הרוחב",
-    "prob": 56,
-    "claim": "שהשבוע יסתיים בירידה (סגירה מתחת ל-7,580)",
-    "ref": 7580.07,
-    "test": "below",
-    "rangeLow": -2.0,
-    "rangeHigh": 1.0,
-    "summary": "",
-    "bear": [
-     "הפד מאותת על עוד העלאות ריבית - פוליימרקט מתמחר 70% סיכוי להעלאה נוספת בדצמבר, בזמן שתשואת האג\"ח ל-10 שנים נוגעת ב-5%",
-     "הנפט מזנק (ברנט מעל 110 דולר, עלייה של יותר מ-15% בחודש) על הסלמה חדה בין ארה\"ב לאיראן, כולל דיווח על טנקר שנפגע ממכרה בבאב הורמוז",
-     "רמזור ה-VIX אדום: S&P 500 כ-3% מתחת לשיא 52 השבועות, ו-VIX 19.4 מול ממוצע 50 יום של 16.2 - התיקון כבר בפועל",
-     "מכירת ביטוח חריגה באופציות ה-SPX (אחוזון 90 מול 60 הימים האחרונים) הקדימה היסטורית יום מכירה מוסדי בתוך 3 ימים ב-66% מהמקרים",
-     "שבוע הדוחות הכבד ביותר של ענקיות הבינה המלאכותית (אפל, AMD, ARM, קוואלקום) נפתח ממש אחרי נפילה של 1.82% ביום שישי שהובילה אינטל עם צניחה של 28.6% בעקבות הדוח שלה"
-    ],
-    "bull": [
-     "ציון הכסף הגדול באופציות על ה-S&P זינק מ-29 ל-83 - סימן לקנייה בדיפ ולא לבריחה",
-     "עונתיות חיובית: בשבוע המקביל (שבועיים לפני הפקיעה החודשית של נובמבר) המדד עלה ב-67% מהשנים מאז 1990, מול 57% בשבוע ממוצע",
-     "הרוחב עדיין בריא ולא מתכווץ: 61.3% מהמניות מעל הממוצע ל-50 יום, ו-113 שיאים חדשים מול 88 שפלים בלבד",
-     "הכסף ממשיך לזרום גם לסקטורים מחזוריים (חומרים, צריכה מחזורית, תעשייה, פיננסים) ולא רק לסקטורים הגנתיים - תמונה של רוטציה ולא פאניקה",
-     "ארה\"ב וסין התקדמו בהפחתת המכסים ההדדיים, ומודל הדמיון ההיסטורי שלנו ממשיך לצפות עלייה ב-20 ימי המסחר הקרובים, אם כי הוא נוטה לאופטימיות יתר"
-    ],
-    "pivot": "דוחות אפל (שני בערב) ו-AMD (שלישי) הם המבחן המיידי לחששות ממשך הוצאות ה-AI שהציפו את השוק ביום שישי: הכאה והנחיות חזקות יכולות להרגיע את המכירה, החטאה תעמיק אותה; דוח התעסוקה של יום שישי, לצד ההסלמה באיראן והנפט, יקבעו את הטון לסוף השבוע",
-    "invalidation": "סגירה יומית של S&P 500 מעל 7,650 בליווי רמזור VIX שחוזר לכיוון ירוק, או הירגעות משמעותית במחיר הנפט, תבטל את הצפי לירידה",
-    "claims": [
-     {
-      "key": "sellDay",
-      "text": "יום מכירה רחבה אחד לפחות השבוע",
-      "prob": 72
-     },
-     {
-      "key": "breadth",
-      "text": "הרוחב יישאר מעל 50% מהמניות מעל הממוצע הנע ל-50 יום",
-      "metric": "pctMa50",
-      "op": ">",
-      "value": 50,
-      "prob": 60
-     },
-     {
-      "key": "vix",
-      "text": "רמזור ה-VIX יישאר לא-ירוק (VIX לפחות 10% מעל הממוצע ל-50 יום)",
-      "metric": "vixOverMa50",
-      "op": ">=",
-      "value": 10,
-      "prob": 65
-     }
-    ],
-    "headline": "שבוע דוחות: אפל ו-AMD מדווחות, תעסוקה ביום שישי, ונפט מזנק על הסלמה באיראן",
-    "savedAt": "01/11/2026 15:01",
-    "result": {
-     "close": 7376.86,
-     "actual": -2.68,
-     "hit": true,
-     "inRange": false,
-     "claims": {
-      "sellDay": {
-       "hit": true,
-       "days": [
-        {
-         "date": "2026-11-02",
-         "chg": -0.51
-        },
-        {
-         "date": "2026-11-05",
-         "chg": -4.36
-        }
-       ]
-      },
-      "breadth": {
-       "hit": true,
-       "value": 62.7,
-       "source": "pctMa50"
-      },
-      "vix": {
-       "hit": true,
-       "value": 51.5,
-       "source": "vixLight"
-      }
-     },
-     "scoredAt": "07/11/2026 05:46"
-    }
-   },
    {
     "weekOf": "2026-11-09",
     "direction": "up",
@@ -1332,13 +1212,66 @@
      },
      "scoredAt": "26/12/2026 05:46"
     }
+   },
+   {
+    "weekOf": "2026-12-28",
+    "direction": "down",
+    "label": "שבוע דליל, נטייה שלילית",
+    "prob": 55,
+    "claim": "שהשבוע יסתיים בירידה (סגירה מתחת ל-7,430)",
+    "ref": 7430.93,
+    "test": "below",
+    "rangeLow": -1.8,
+    "rangeHigh": 0.8,
+    "summary": "",
+    "bear": [
+     "בארבעת ימי המסחר האחרונים של השנה, אלה של השבוע הזה, המדד עלה מאז 2000 רק ב-12 מ-26 השנים. רוב העלייה של ראלי סנטה מגיעה בתחילת ינואר.",
+     "העסקאות הגדולות באופציות נטו לירידות שלושה ימי מסחר ברציפות.",
+     "לפי דיווחים, טראמפ מאיים להכפיל ל-50% את המכס על מכוניות מקנדה עד מועד ה-1.1 שמתקרב, וסין מזהירה מ\"שיבוש אדיר\" אם טראמפ יחתום על חוק שמגביל יצוא שבבים מתקדמים.",
+     "לפי Reuters, עיראק העלתה כוננות, טיל יורט מעל ריאד עם נפגעים, ועשרות טיסות בוטלו היום בביירות — מתיחות שמעלה את הסיכון למחירי הנפט.",
+     "פרוטוקול ישיבת הריבית של הפד מדצמבר מתפרסם ברביעי, ושוקי החיזוי כבר מעלים את הסיכוי להעלאת ריבית בינואר ל-90%."
+    ],
+    "bull": [
+     "ראלי סנטה: מאז 2000 עלה S&P 500 ב-18 מ-26 השנים בשבעת ימי המסחר של סוף דצמבר ותחילת ינואר, והשנה הוא נפתח בעלייה של 0.71%.",
+     "הרוחב השתפר מהשבוע הקודם — אחוז המניות מעל הממוצע הנע ל-50 יום עלה מ-42% ל-52%, וה-S&P 500 עלה 1.78% כשכל 11 הסקטורים נסגרו בעלייה.",
+     "הסקטורים המחזוריים (תעשייה, תקשורת) מובילים מול ההגנתיים, וציון המודל המשולב עלה מ-48 ל-66 בשבוע אחד.",
+     "לפי דיווחים, ארה\"ב וסין הסכימו להאריך את הפוגת הסחר בחצי שנה.",
+     "רמזור ה-VIX צהוב רק בגלל המרחק מהשיא — ה-VIX עצמו (14.8) נמוך ב-30.6% מהממוצע שלו ל-50 יום, סימן לשוק רגוע."
+    ],
+    "pivot": "פרוטוקול ישיבת הריבית של הפד מדצמבר מתפרסם ברביעי 30.12: אם הוא חושף דיון תומך בהעלאה חדה מהצפוי, הלחץ השלילי עשוי להתחזק; אם הוא מתון יותר ממה ששוקי החיזוי כבר מתמחרים (90% סיכוי להעלאה בינואר), ייתכן רגיעה.",
+    "invalidation": "סגירה יומית של S&P 500 מעל 7,500 נקודות, כ-0.9% מעל סגירת יום חמישי, תפריך את הצפי לירידה.",
+    "claims": [
+     {
+      "key": "sellDay",
+      "text": "יום מכירה רחבה אחד לפחות השבוע",
+      "prob": 60
+     },
+     {
+      "key": "breadth",
+      "text": "הרוחב ייחלש מעט: פחות מ-50% מהמניות מעל הממוצע הנע ל-50 יום",
+      "metric": "pctMa50",
+      "op": "<",
+      "value": 50,
+      "prob": 55
+     },
+     {
+      "key": "vix",
+      "text": "רמזור ה-VIX יישאר עם VIX מתחת לממוצע שלו ל-50 יום",
+      "metric": "vixOverMa50",
+      "op": "<",
+      "value": 0,
+      "prob": 72
+     }
+    ],
+    "headline": "הפד מעלה ריבית, סנטה מעלה מניות. מי ינצח השבוע?",
+    "savedAt": "27/12/2026 18:46"
    }
   ]
  },
  "_meta": {
-  "updatedAt": "27/12/2026 14:01",
-  "builtDay": "2026-12-27",
-  "builtHour": 14,
+  "updatedAt": "02/01/2027 00:01",
+  "builtDay": "2027-01-02",
+  "builtHour": 0,
   "source": "build_week_ahead"
  }
 }

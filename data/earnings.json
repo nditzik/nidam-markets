@@ -1,44 +1,203 @@
 {
-  "today": "2027-01-01",
+  "today": "2027-01-02",
   "todayCount": 0,
   "todayBig": [],
   "reactions": null,
   "reporting": [],
   "more": 0,
-  "upcoming": [],
+  "upcoming": [
+    {
+      "date": "2027-01-05",
+      "label": "5/1",
+      "dow": "ג׳",
+      "count": 3,
+      "tickers": [
+        "RPM",
+        "PENG",
+        "EPAC"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "label": "6/1",
+      "dow": "ד׳",
+      "count": 10,
+      "tickers": [
+        "STZ",
+        "JEF",
+        "MSM",
+        "CAG",
+        "PSMT",
+        "AIR"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "label": "7/1",
+      "dow": "ה׳",
+      "count": 6,
+      "tickers": [
+        "SNX",
+        "AYI",
+        "LW",
+        "CMC",
+        "APLD",
+        "SMPL"
+      ]
+    }
+  ],
   "week": [
     {
-      "date": "2026-12-28",
+      "date": "2027-01-04",
       "dow": "שני",
-      "label": "28.12",
+      "label": "4.1",
       "total": 0,
       "companies": []
     },
     {
-      "date": "2026-12-29",
+      "date": "2027-01-05",
       "dow": "שלישי",
-      "label": "29.12",
-      "total": 0,
-      "companies": []
+      "label": "5.1",
+      "total": 3,
+      "companies": [
+        {
+          "ticker": "RPM",
+          "name": "RPM International Inc.",
+          "when": "before",
+          "logo": "data/earnings/logos/RPM.png"
+        },
+        {
+          "ticker": "PENG",
+          "name": "Penguin Solutions Incorporation",
+          "when": "after",
+          "logo": "data/earnings/logos/PENG.png"
+        },
+        {
+          "ticker": "EPAC",
+          "name": "Enerpac Tool Group Corp Class A",
+          "when": "after",
+          "logo": "data/earnings/logos/EPAC.png"
+        }
+      ]
     },
     {
-      "date": "2026-12-30",
+      "date": "2027-01-06",
       "dow": "רביעי",
-      "label": "30.12",
-      "total": 0,
-      "companies": []
+      "label": "6.1",
+      "total": 10,
+      "companies": [
+        {
+          "ticker": "STZ",
+          "name": "Constellation Brands, Inc. Class A",
+          "when": "after",
+          "logo": "data/earnings/logos/STZ.png"
+        },
+        {
+          "ticker": "JEF",
+          "name": "Jefferies Financial Group Inc.",
+          "when": "after",
+          "logo": "data/earnings/logos/JEF.png"
+        },
+        {
+          "ticker": "MSM",
+          "name": "MSC Industrial Direct Co., Inc. Class A",
+          "when": "before",
+          "logo": "data/earnings/logos/MSM.png"
+        },
+        {
+          "ticker": "CAG",
+          "name": "Conagra Brands, Inc.",
+          "when": "before",
+          "logo": "data/earnings/logos/CAG.png"
+        },
+        {
+          "ticker": "PSMT",
+          "name": "PriceSmart, Inc.",
+          "when": "after",
+          "logo": "data/earnings/logos/PSMT.png"
+        },
+        {
+          "ticker": "AIR",
+          "name": "AAR CORP.",
+          "when": "after",
+          "logo": "data/earnings/logos/AIR.png",
+          "logoBg": "dark"
+        },
+        {
+          "ticker": "AZZ",
+          "name": "AZZ Inc.",
+          "when": "after",
+          "logo": "data/earnings/logos/AZZ.png"
+        },
+        {
+          "ticker": "UNF",
+          "name": "UniFirst Corporation",
+          "when": "",
+          "logo": "data/earnings/logos/UNF.png"
+        },
+        {
+          "ticker": "CALM",
+          "name": "Cal-Maine Foods, Inc.",
+          "when": "before",
+          "logo": "data/earnings/logos/CALM.png",
+          "logoBg": "dark"
+        },
+        {
+          "ticker": "WS",
+          "name": "Worthington Steel, Inc.",
+          "when": "after",
+          "logo": "data/earnings/logos/WS.png"
+        }
+      ]
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-07",
       "dow": "חמישי",
-      "label": "31.12",
-      "total": 0,
-      "companies": []
+      "label": "7.1",
+      "total": 6,
+      "companies": [
+        {
+          "ticker": "SNX",
+          "name": "TD SYNNEX Corporation",
+          "when": "before",
+          "logo": "data/earnings/logos/SNX.png"
+        },
+        {
+          "ticker": "AYI",
+          "name": "Acuity Inc.",
+          "when": "before",
+          "logo": "data/earnings/logos/AYI.png"
+        },
+        {
+          "ticker": "LW",
+          "name": "Lamb Weston Holdings, Inc.",
+          "when": "before",
+          "logo": "data/earnings/logos/LW.png"
+        },
+        {
+          "ticker": "CMC",
+          "name": "Commercial Metals Company",
+          "when": "before",
+          "logo": "data/earnings/logos/CMC.png"
+        },
+        {
+          "ticker": "APLD",
+          "name": "Applied Digital Corporation",
+          "when": "after",
+          "logo": "data/earnings/logos/APLD.png"
+        },
+        {
+          "ticker": "SMPL",
+          "name": "Simply Good Foods Co",
+          "when": "before",
+          "logo": "data/earnings/logos/SMPL.png"
+        }
+      ]
     },
     {
-      "date": "2027-01-01",
+      "date": "2027-01-08",
       "dow": "שישי",
-      "label": "1.1",
+      "label": "8.1",
       "total": 0,
       "companies": []
     }
@@ -65,7 +224,7 @@
     "SMPL": "2027-01-07"
   },
   "_meta": {
-    "updatedAt": "01/01/2027 23:46",
+    "updatedAt": "02/01/2027 00:01",
     "source": "tradingview"
   }
 }
