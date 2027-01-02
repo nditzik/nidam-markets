@@ -1,0 +1,44 @@
+Rotation data pull - 2027-01-02 (Saturday)
+Last trading day expected: 2026-12-31 (Thursday; Friday 2027-01-01 was New Year's Day, US market closed)
+Source: Barchart.com
+Drive folder: Rotation/2027-01-02
+
+=== Files (name | data rows | last-row date) ===
+hist_CLG27.csv | 519 | 2026-12-31 | earliest 2024-12-06 | OK
+hist_DXY.csv | 519 | 2026-12-31 | earliest 2025-01-02 | OK
+hist_GCG27.csv | 463 | 2026-12-31 | earliest 2025-02-28 | OK (contract history starts 2025-02-28, shorter than 2 years)
+hist_SPX.csv | 519 | 2026-12-31 | earliest 2024-12-06 | OK
+hist_SRCD.csv | 519 | 2026-12-31 | earliest 2024-12-05 | OK
+hist_SRCS.csv | 519 | 2026-12-31 | earliest 2024-12-05 | OK
+hist_SREN.csv | 519 | 2026-12-31 | earliest 2024-12-05 | OK
+hist_SRFI.csv | 519 | 2026-12-31 | earliest 2024-12-05 | OK
+hist_SRHC.csv | 519 | 2026-12-31 | earliest 2024-12-05 | OK
+hist_SRIN.csv | 519 | 2026-12-31 | earliest 2024-12-05 | OK
+hist_SRIT.csv | 519 | 2026-12-31 | earliest 2024-12-05 | OK
+hist_SRMA.csv | 519 | 2026-12-31 | earliest 2024-12-05 | OK
+hist_SRRE.csv | 519 | 2026-12-31 | earliest 2024-12-05 | OK
+hist_SRTS.csv | 519 | 2026-12-31 | earliest 2024-12-05 | OK
+hist_SRUT.csv | 519 | 2026-12-31 | earliest 2024-12-05 | OK
+hist_TNX.csv | 519 | 2026-12-31 | earliest 2024-12-11 | OK
+breadth.csv | 12 | no separate data date (page dated Fri, Jan 1st, 2027) | OK (12 rows required)
+industry-group-rankings.csv | 166 | Downloaded from Barchart.com as of 01-01-2027 10:05pm CST | OK (~170 expected)
+heatmap.csv | 166 | no separate data date (heat map page dated Fri, Jan 1st, 2027; 1-Month range, 10+ stocks filter on) | OK (~170 expected)
+manifest.txt | this file | uploaded last
+
+=== Checks ===
+16 of 16 hist files: newest data row = 2026-12-31 (last trading day of the week; Thursday, because Friday 2027-01-01 was New Year's Day).
+breadth.csv: 12 rows. heatmap.csv: 166 rows. industry-group-rankings.csv: 166 rows.
+heatmap.csv and industry-group-rankings.csv list the same 166 names.
+
+=== Contracts ===
+WTI oil: CLG27 (Feb '27; expires 01/20/27). Still the front contract. Same file name as last week: hist_CLG27.csv.
+Gold: GCG27 (Feb '27; expires 02/24/27). Still the front contract among the standard gold months (Feb, Apr, Jun, Aug, Oct, Dec). Same file name as last week: hist_GCG27.csv.
+
+=== Notes ===
+- hist files: Daily, 2 Years, Barchart Download button; newest row first, Barchart footer line kept as-is.
+- industry-group-rankings.csv: downloaded via Barchart's download link on the Industry Rankings page (https://www.barchart.com/stocks/sectors/industry-rankings). The /stocks/sectors/rankings URL shows Major Market Sectors and has no download link.
+- breadth.csv: page text of 'Percentage Of Large Cap Stocks Above Their Moving Averages' on stocks/market-performance.
+- heatmap.csv: page text from stocks/sectors/industry-heat-map, 1-Month range, 'Only show Industries with 10 or more Stocks' checked; all rows kept, no filtering.
+
+=== Missing / exceptions ===
+None. All 19 data files collected.
