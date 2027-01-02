@@ -213,58 +213,63 @@
    "note": "לניתוח: רמזור ה-VIX צהוב — S&P 500 7.1% מתחת לשיא 52 השבועות, אבל VIX (17.7) מתחת לממוצע שלו ל-50 יום (21.2). ציין זאת במשפט אחד: המדד עדיין רחוק מהשיא, והפחד בשוק נרגע; זה מצב, לא תחזית להמשך. אל תצטט סטטיסטיקה היסטורית — לצירוף הזה אין בדיקה."
   },
   "lastWeek": {
-   "label": "21–24.12",
+   "label": "28–31.12",
    "summary": {
-    "combStart": 48,
-    "combEnd": 66,
-    "spxPct": 1.78,
-    "vixStart": 17.39,
-    "vixEnd": 14.82,
-    "sellDays": 0,
-    "combLow": 47,
-    "combHigh": 66
+    "combStart": 66,
+    "combEnd": 42,
+    "spxPct": -2.22,
+    "vixStart": 14.82,
+    "vixEnd": 17.69,
+    "sellDays": 2,
+    "combLow": 42,
+    "combHigh": 61
    },
    "sectors": {
-    "date": "2026-12-26",
-    "file": "data/sectors/sectors-2026-12-26.html",
-    "title": "לאן זרם הכסף השבוע? | שבוע 22 | 26.12.2026",
-    "lead": "מגבלות השבבים לסין העיבו על הטכנולוגיה, אבל העלייה התרחבה לכל 11 הסקטורים — האנרגיה, התקשורת והנדל\"ן הובילו.",
+    "date": "2027-01-02",
+    "file": "data/sectors/sectors-2027-01-02.html",
+    "title": "לאן זרם הכסף השבוע? | שבוע 23 | 2.1.2027",
+    "lead": "הפד סימן עוד העלאות ריבית והנפט קפץ — עשרה סקטורים ירדו, הרוחב שנבנה לפני שבוע נמחק, ורק האנרגיה עלתה.",
     "out": [
      {
-      "name": "טכנולוגיה",
-      "from": 55,
-      "to": 51
+      "name": "תשתיות",
+      "from": 60,
+      "to": 20
+     },
+     {
+      "name": "נדל\"ן",
+      "from": 77,
+      "to": 40
+     },
+     {
+      "name": "תעשייה",
+      "from": 66,
+      "to": 41
+     },
+     {
+      "name": "צריכה בסיסית",
+      "from": 39,
+      "to": 21
+     },
+     {
+      "name": "בריאות",
+      "from": 66,
+      "to": 49
      }
     ],
     "held": [
      {
-      "name": "תשתיות",
-      "from": 27,
-      "to": 60
-     },
-     {
-      "name": "נדל\"ן",
-      "from": 57,
-      "to": 77
-     },
-     {
-      "name": "תקשורת",
-      "from": 68,
-      "to": 86
-     },
-     {
-      "name": "תעשייה",
-      "from": 48,
-      "to": 66
+      "name": "אנרגיה",
+      "from": 19,
+      "to": 38
      }
     ],
     "heldIn": true,
     "best": {
      "name": "אנרגיה",
-     "pct": 3.95
+     "pct": 1.38
     },
-    "marketBreadth": 52,
-    "marketBreadthPrev": 42
+    "marketBreadth": 36,
+    "marketBreadthPrev": 52
    }
   }
  },
@@ -317,11 +322,81 @@
    }
   ],
   "special": [],
-  "earnings": [],
+  "earnings": [
+   {
+    "date": "2027-01-05",
+    "label": "5/1",
+    "dow": "ג׳",
+    "count": 3,
+    "tickers": [
+     "RPM",
+     "PENG",
+     "EPAC"
+    ]
+   },
+   {
+    "date": "2027-01-06",
+    "label": "6/1",
+    "dow": "ד׳",
+    "count": 10,
+    "tickers": [
+     "STZ",
+     "JEF",
+     "MSM",
+     "CAG",
+     "PSMT",
+     "AIR"
+    ]
+   },
+   {
+    "date": "2027-01-07",
+    "label": "7/1",
+    "dow": "ה׳",
+    "count": 6,
+    "tickers": [
+     "SNX",
+     "AYI",
+     "LW",
+     "CMC",
+     "APLD",
+     "SMPL"
+    ]
+   }
+  ],
   "note": "יומן המאקרו כאן חלקי (אירועים מרכזיים בלבד) — להשלים בחיפוש: נאומי פד, נתונים משניים, פגישות מדיניות"
  },
  "weekend": {
   "pulse": [
+   {
+    "t": "2027-01-02T11:43",
+    "src": "Walter Bloomberg",
+    "text": "🚨 $USO $XLE - WTI OIL PERPETUAL FUTURES SURGE OVER 15% FOLLOWING STRIKES ON IRAN WTI crude oil perpetual futures on Hyperliquid continue to rally: 🔸 WTI crude: +15.16%…"
+   },
+   {
+    "t": "2027-01-02T11:43",
+    "src": "Walter Bloomberg",
+    "text": "🚨 US DEPLOYS ITS MOST POWERFUL NON-NUCLEAR BOMB AGAINST IRAN US forces struck Farsi Island in the Persian Gulf with one of their most powerful conventional weapons,…"
+   },
+   {
+    "t": "2027-01-02T11:43",
+    "src": "Walter Bloomberg",
+    "text": "🚨 IRAN CONFIRMS DEATH OF ANOTHER SENIOR NUCLEAR NEGOTIATOR Iran confirmed that Ali Bagheri-Kani, deputy secretary for international affairs of the Supreme National…"
+   },
+   {
+    "t": "2027-01-02T11:00",
+    "src": "@Barchart",
+    "text": "Gold $GLD suffered its biggest annual decline since 2013 📉 📉 @​Barchart • Jan 2, 2027"
+   },
+   {
+    "t": "2027-01-02T03:35",
+    "src": "@Barchart",
+    "text": "Silver plunged more than 39% last year, its biggest annual decline in 45 years 📉 📉 @​Barchart • Jan 2, 2027"
+   },
+   {
+    "t": "2027-01-02T02:04",
+    "src": "@Barchart",
+    "text": "Will the S&P 500 finish this year green? @​Barchart • Jan 2, 2027"
+   },
    {
     "t": "2027-01-01T21:34",
     "src": "@StockMKTNewz",
@@ -338,48 +413,18 @@
     "text": "כך ביצעה כל מניה במדד דאו ג'ונס ב-2026"
    },
    {
-    "t": "2027-01-01T20:42",
-    "src": "Walter Bloomberg",
-    "text": "טראמפ אומר שאיראן צריכה להיענש לפי כתב אקסיון"
-   },
-   {
-    "t": "2027-01-01T20:40",
-    "src": "Walter Bloomberg",
-    "text": "אנת'רופיק מתנצלת על שיתוף נתוני משתמשים עם ספק צד שלישי"
-   },
-   {
     "t": "2027-01-01T20:06",
     "src": "@StockMKTNewz",
     "text": "כך ביצעה מניית אפל $AAPL בכל שנה מלאה מאז ההנפקה"
-   },
-   {
-    "t": "2027-01-01T19:27",
-    "src": "@KobeissiLetter",
-    "text": "פעילות הנפקות ביפן מאטה משמעותית: מספר ההנפקות ירד ל-56 ב-2026, הנמוך ביותר מאז 2013"
-   },
-   {
-    "t": "2027-01-01T18:21",
-    "src": "@eWhispers",
-    "text": "RT @eWhispers: $AMZN $DHI $PANW הסיפורים המובילים של דוחות כספיים לסיום 2026"
-   },
-   {
-    "t": "2027-01-01T18:08",
-    "src": "Walter Bloomberg",
-    "text": "משרד החוץ הבריטי: הצוות הבריטי באיראן נמשך זמנית בשל מצב הביטחון"
-   },
-   {
-    "t": "2027-01-01T18:01",
-    "src": "@KobeissiLetter",
-    "text": "דחוף: טראמפ שוקל חידוש פעולות לחימה משמעותיות נגד איראן לפי Axios; ישראל בכוננות ובריטניה משכה צוות מאיראן"
    }
   ],
   "news": [
-   "הרבה מוזרים: סיפור השנה שהיה מוגזם",
-   "נובו נורדיסק עשויה לעשות קאמבק משמעותי בשנת 2027. הנה מה שצריך ללכת נכון",
-   "מבצע לשנה החדשה: בחירות מניות הבינה המלאכותית של ינואר הן בשידור חי. פתח אותם עם 55% הנחה",
-   "ד.ע. קרנות הגידור הרב-אסטרטגיות של שו מזנקות עד 35.5% בשנת 2026",
-   "אתה עומד לשלוף את ה-W-2 שלך. 1,000 דולר בבלוק H&R לפני חמש שנים הוכפל יותר מכפילו",
-   "חוק הבטיחות של AI בניו יורק נכנס לתוקף, המחייב מפתחים לדווח על תקריות קריטיות בתוך 72 שעות"
+   "התקיפות של איראן מטילות את המזרח התיכון לתוך סערה חדשה",
+   "65% מתיק המניות של ברקשייר האת'ווי מרוכזים ב-5 חברות, ושתיים מהן עקפו את מדד S&P 500 בשנת 2026. איזו מהן כדאי לקנות עכשיו?",
+   "חוק הבטיחות של AI בניו יורק נכנס לתוקף, המחייב מפתחים לדווח על תקריות קריטיות בתוך 72 שעות",
+   "מודי קורא לנקוט באמצעי אבטחת אנרגיה כאשר מלחמת איראן מתלקחת",
+   "מניית SoFi נסחרת בכ-14 פעמים מתחזית הרווחים שלה לשנת 2027. האם כדאי לקנות?",
+   "BYD מציגה את הצמיחה החלשה ביותר במכירות זה שש שנים כשהתחרות מתעצמת"
   ],
   "briefings": {
    "morning": {
@@ -388,10 +433,10 @@
      "text": ""
     },
     "headlines": [
-     "הסיפור של הלילה: בנאום השנה החדשה קרא נשיא סין ליחסים שקטים יותר עם טאיוואן. לפי Reuters, הטון התרכך, אך לא הוכרז שינוי מדיניות.",
-     "אחרי הסגירה: ASP Isotopes ‏(ASPI) ו־ENDRA ‏(NDRA) דיווחו על הארכת המועד האחרון בעסקה. העסקה לא הושלמה; תגובת המניות במסחר המאוחר לא אומתה.",
-     "אסיה, אירופה וסחורות: לפי Reuters, ברנט עלה לאחר דיווח על דיון אמריקאי בצעדים נוספים מול איראן. טראמפ אמר שאין פעולה מיידית מתוכננת.",
-     "מה על הפרק היום: NYSE סגורה לחג השנה החדשה. לא אותר פרסום מאקרו אמריקאי מרכזי להיום, ולכן אין שעת פרסום, צפי או קריאה קודמת."
+     "הסיפור של הלילה: לפי Reuters, ארה״ב וישראל תקפו באיראן. זו הסלמה מעבר לדיונים על תקיפה, והיא מעלה את הסיכון לאספקת נפט לקראת חזרת המסחר.",
+     "אחרי הסגירה: לפי Reuters, טיסת JetBlue ‏(JBLU) נחתה בחירום בפלורידה בעקבות תקלה בכן הנסע. הבורסות היו סגורות לחג, ולכן אין תגובת מסחר רגיל.",
+     "אסיה, אירופה וסחורות: האיחוד האירופי עבר לחישוב שבועי של מחירי תעודות פחמן ליבוא. השינוי מגדיל את תדירות העדכון של עלויות הפחמן ליבואנים.",
+     "מה על הפרק היום: וול סטריט סגורה בשבת. הפתיחה הבאה ביום שני ב־16:30 בישראל; אין היום פרסום מאקרו אמריקאי מרכזי שאומת, ולכן אין צפי או קריאה קודמת."
     ]
    },
    "afternoon": {
@@ -410,55 +455,113 @@
   "web": {
    "trump": [
     {
-     "t": "01-01 21:42",
-     "title": "Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes - CBC"
+     "t": "01-02 11:26",
+     "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters"
     },
     {
-     "t": "01-01 19:52",
-     "title": "U.S. hikes Canadian auto tariffs to 35% as Carney disputes Trump’s math - Toronto Sun"
+     "t": "01-02 10:00",
+     "title": "Weekly roundup: Trump signs Chinese vehicle ban, Auto tariffs top $40.4 billion, FTC issues refund checks - CBT News"
     },
     {
-     "t": "01-01 19:45",
-     "title": "Opinion | Trump’s Cuba rationale exposes the contradictions of his tariffs - The Washington Post"
+     "t": "01-02 09:35",
+     "title": "U.S. judge denies PlayStation 5 customers refunds for illegal tariffs - Mashable"
     },
     {
-     "t": "01-01 19:19",
-     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada - The New York Times"
+     "t": "01-02 09:26",
+     "title": "A New Inflation Report Portends Disaster for President Donald Trump's Economy and the AI-Driven Bull Market in 2027 - Yahoo Finance"
     },
     {
-     "t": "01-01 19:08",
-     "title": "LeBlanc calls U.S. tariff hikes 'not helpful,' with talks expected to continue over weekend - CBC"
+     "t": "01-02 08:23",
+     "title": "US Democrats launch first 100-hour push to roll back Trump’s tariffs - OrissaPOST"
     },
     {
-     "t": "01-01 18:38",
-     "title": "Canada is the real trade bully — and K Street is helping it fight Trump - Fox News"
+     "t": "01-02 07:22",
+     "title": "Sony sues US government seeking full refund of Trump era tariffs - Indian Television Dot Com"
     },
     {
-     "t": "01-01 18:19",
-     "title": "Trump signs a bill to tackle the repair backlog at national parks and forests - Toronto Star"
+     "t": "01-02 05:03",
+     "title": "Trump admits the US naval blockade wasn't working fast enough and would take too long to win the war - Fortune"
     },
     {
-     "t": "01-01 18:17",
-     "title": "I'm Seriously Begging You NOT To Show This Report To Your MAGA-Supporting Family (Unless You Want To Start A Fight At The Holiday Dinner Table) - BuzzFeed"
+     "t": "01-02 04:05",
+     "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes - Toronto Star"
     },
     {
-     "t": "01-01 18:16",
-     "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran - Toronto Star"
+     "t": "01-02 03:53",
+     "title": "Congress vs Trump: the battle begins - Financial Times"
     },
     {
-     "t": "01-01 18:00",
-     "title": "Trump threat to boost auto tariffs on Canada has ‘no upside’ for United States: Volpe - Toronto Star"
+     "t": "01-02 02:59",
+     "title": "Trump signs 35% tariff order on Canadian vehicles, but the higher rate has not started yet - Latin Times"
     },
     {
-     "t": "01-01 17:14",
-     "title": "Trump Administration announces new batch of tariffs on Canadian made cars and car parts - KYMA"
+     "t": "01-02 01:47",
+     "title": "'Elbows up': How Carney's Canada is pushing back against Trump - BBC"
     },
     {
-     "t": "01-01 17:00",
-     "title": "Trump plans higher auto tariffs on Canada, escalating trade war - Axios"
+     "t": "01-02 01:42",
+     "title": "Trump Slaps Lower-Than-Expected 35% Tariffs on Canadian Vehicles and Auto Parts - Autonocion.com"
+    }
+   ],
+   "trumpAI": [
+    {
+     "t": "01-02 11:15",
+     "title": "US-Israel Attack Iran: What Options Does Tehran Have Now? - Outlook India"
+    },
+    {
+     "t": "01-02 10:04",
+     "title": "2026: The Humbling of Trump and the Rise of AI - The National Herald"
+    },
+    {
+     "t": "01-02 10:00",
+     "title": "Scotland's papers: AI cheating boom and Trump's new 'blitz' on Iran - BBC"
+    },
+    {
+     "t": "01-02 10:00",
+     "title": "The AI risks are real. America can act even if Trump won’t - Berkshire Eagle"
+    },
+    {
+     "t": "01-02 09:54",
+     "title": "'Let Data Reign': Trump goes all in on controversial data centers - ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+     "t": "01-02 09:33",
+     "title": "Melania Trump And Donald Trump Featured In Mar-A-Lago New Year's Eve Selfie Slapped With 'Made With AI' Warning After Ambassador Shares Photo - The Blast"
+    },
+    {
+     "t": "01-02 08:40",
+     "title": "Trump Allows US Chip Export Curbs on China to Become Law: 18 outlets compared - NewsCord"
+    },
+    {
+     "t": "01-02 07:35",
+     "title": "Trump allows law tightening China's access to US AI chip technology to take effect - Hiru News"
+    },
+    {
+     "t": "01-02 07:23",
+     "title": "Trump Approves Military Action Against Iran After Pentagon Briefing - TOKENPOST"
+    },
+    {
+     "t": "01-02 07:15",
+     "title": "AI Chip Bill Becomes Law Without Trump’s Signature - FourWeekMBA"
+    },
+    {
+     "t": "01-02 07:00",
+     "title": "Ronan Keating says live shows 'trump card' in AI world ahead of tour - BBC"
+    },
+    {
+     "t": "01-02 06:04",
+     "title": "Hafta 622: The year of protests, Trump’s unpredictability and the rise of AI - Newslaundry"
     }
    ],
    "fed": [
+    {
+     "t": "01-02 09:48",
+     "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+     "t": "01-02 09:42",
+     "title": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos"
+    },
     {
      "t": "01-01 15:15",
      "title": "If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market - The Motley Fool"
@@ -466,6 +569,10 @@
     {
      "t": "01-01 13:36",
      "title": "2026 was eventful year for Federal Reserve; 2027 could be much of the same - Baltimore Sun"
+    },
+    {
+     "t": "01-01 13:35",
+     "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’ - Stocktwits"
     },
     {
      "t": "01-01 10:35",
@@ -494,118 +601,256 @@
     {
      "t": "12-31 17:19",
      "title": "What to Look Out for in Economic Data This Week (January 4-8) - Kiplinger"
+    }
+   ],
+   "china": [
+    {
+     "t": "01-02 07:03",
+     "title": "US and China agree to extend trade truce for six months through July 2027 - The Insight International"
     },
     {
-     "t": "12-31 17:12",
-     "title": "Fed signals more rate hikes into 2027 — here's why - Investor Junkie"
+     "t": "01-02 04:31",
+     "title": "China hails US ties after G20 talks, despite tensions - AFP.com"
     },
     {
-     "t": "12-31 14:36",
-     "title": "The Fed Is Preparing To Shatter Trump’s Interest Rate Dream - Newsweek"
+     "t": "01-02 03:23",
+     "title": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations - 朝日新聞"
     },
     {
-     "t": "12-31 13:30",
-     "title": "Eric Trump lost nearly $1B as his Bitcoin investment collapsed — is your portfolio exposed to the same costly risk? - MoneyWise.com"
+     "t": "01-02 02:10",
+     "title": "US chip curbs on China set to become law, risking renewed trade tensions, World News - AsiaOne.com"
+    },
+    {
+     "t": "01-01 17:06",
+     "title": "How the new US chip law could hit China, Nvidia and global trade - The Financial Express"
+    },
+    {
+     "t": "01-01 15:59",
+     "title": "China vows retaliation over US car ban as Europe weighs security risks - RFI"
+    },
+    {
+     "t": "01-01 14:28",
+     "title": "China’s Xi Jinping says Donald Trump told him the US could export more computing chips to China - VernonReporter"
+    },
+    {
+     "t": "01-01 14:00",
+     "title": "Jacky Liang funeral, Labubu under fire: 7 US-China relations reads - South China Morning Post"
+    },
+    {
+     "t": "01-01 13:31",
+     "title": "China-US ties turn 48. What I see lasting from the Xi-Trump diplomacy - CGTN"
+    },
+    {
+     "t": "01-01 12:31",
+     "title": "America’s Fight With Canada Has a Surprise Winner: China - WSJ"
+    },
+    {
+     "t": "01-01 08:22",
+     "title": "Beef Industry Welcomes U.S./China Trade Truce - Southern Farm Network"
+    },
+    {
+     "t": "01-01 05:45",
+     "title": "Beijing vows 'countermeasures' after US bans Chinese car sales - Gulf News"
     }
    ],
    "oil": [
     {
-     "t": "01-01 20:25",
-     "title": "How Brent crude reacted to twelve turning points of the Iran war - globaloilshock.com"
+     "t": "01-02 11:00",
+     "title": "Oil prices expected to surge further after latest strikes on Iran - The National"
     },
     {
-     "t": "01-01 20:17",
-     "title": "Iran war latest: what is confirmed, what is not, and what it means for prices - globaloilshock.com"
+     "t": "01-02 10:42",
+     "title": "Oil price spike feared as US-Iran conflict resumes - Bangkok Post"
     },
     {
-     "t": "01-01 20:07",
-     "title": "Brent Crude Price: $90.33 Last Close; UK Pulls Iran Staff - globaloilshock.com"
+     "t": "01-02 10:39",
+     "title": "Oil could soar to $100 and higher after new strikes in the Middle East — forecast - Українські Національні Новини (УНН)"
     },
     {
-     "t": "01-01 18:15",
-     "title": "Brent crude rises 7.1% to close at $90.33 amid US-Iran tensions - International Business Times"
+     "t": "01-02 10:28",
+     "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran - CNBC"
     },
     {
-     "t": "01-01 17:58",
-     "title": "Oil Price Forecast — WTI +5.9% at $80.87 Eyes $86.11, Brent +7.1% at $90.33 Targets $94.80 - TradingNEWS"
+     "t": "01-02 10:21",
+     "title": "Oil prices could rise to $100 per barrel due to U.S. and Israeli strikes on Iran - UA.NEWS"
     },
     {
-     "t": "01-01 15:50",
-     "title": "Trump says Iran strike not imminent as oil holds near 2027 highs, markets shut for holiday - CEO Economy"
+     "t": "01-02 09:43",
+     "title": "Oil Prices Set to Rise After Renewed U.S.-Israeli Strikes on Iran - ClashReport"
     },
     {
-     "t": "01-01 15:11",
-     "title": "Oil Ends 2026 With “Little Stock Buffer” as Brent Jumps 7%. That’s Good News for Exxon - TIKR.com"
+     "t": "01-02 09:35",
+     "title": "International oil prices surge 7%... Brent crude exceeds $90 - 재경일보"
     },
     {
-     "t": "01-01 14:30",
-     "title": "Reuters Poll Sees Brent Averaging $82.33 in 2027, but Oil Closed 2026 at $90.33 - Energy News Beat"
+     "t": "01-02 09:30",
+     "title": "No basis for 30-dollar international oil price forecast... supply glut is a variable - 재경일보"
     },
     {
-     "t": "01-01 14:05",
-     "title": "U.S. Blockade Chokes Off Cash Flow: Iran's Oil Revenue Estimated to Hit Zero for First Time, 43 Million Barrels Stranded in Persian Gulf - BigGo Finance"
+     "t": "01-02 09:24",
+     "title": "US oil prices jump nearly 8% in weekend trading as Iran war escalates - IraqiNews"
     },
     {
-     "t": "01-01 13:20",
-     "title": "Crude oil prices retreat from highs, India's fuel price relief hinges on 2027 outlook - ET EnergyWorld"
+     "t": "01-02 08:56",
+     "title": "US-Iran War: How Renewed Strikes Could Affect Brent Crude, Petrol Prices, the Rupee and Inflation in India - Kotak Neo"
     },
     {
-     "t": "01-01 11:53",
-     "title": "Global oil price swings raise uncertainty ahead of January EPRA fuel review - People Daily"
+     "t": "01-02 08:54",
+     "title": "Oil prices set to soar as Iran war threatens Gulf energy supplies - India Today"
     },
     {
-     "t": "01-01 11:32",
-     "title": "Oil Enters 2027 After Massive Year-End Rally – WTI Gains 41% and Brent 48% in 2026 - EnergyNow.com"
+     "t": "01-02 08:52",
+     "title": "US-Iran conflict: Brent crude faces fresh pressure, could oil prices surge past $100 a barrel? - Business Today"
     }
    ],
    "bigtech": [
     {
-     "t": "01-01 21:35",
-     "title": "Tesla Q4 Deliveries: What to Watch for Saturday’s Report - Barron's"
+     "t": "01-02 11:50",
+     "title": "Apple Is The World’s Largest Company By a Long Shot. Will It Stay That Way in 2027? - The Motley Fool"
     },
     {
-     "t": "01-01 19:27",
-     "title": "Where did Jensen Huang's $126 million Nvidia stock donation go? His foundation and a donor-advised fund - Nacionale"
+     "t": "01-02 11:48",
+     "title": "Stock market this week: all 7 Magnificent Seven stocks fall - Opening Bell Daily"
     },
     {
-     "t": "01-01 19:15",
-     "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in 2027 - Yahoo Finance"
+     "t": "01-02 11:30",
+     "title": "65% of Berkshire Hathaway's Stock Portfolio Sits in 5 Companies, and 2 of Them Beat the S&P 500 in 2026. Which One Is the Best Buy Now? - Nasdaq"
     },
     {
-     "t": "01-01 18:54",
-     "title": "The Best Growth Stocks to Buy in 2027 With $1,000 - The Globe and Mail"
+     "t": "01-02 11:24",
+     "title": "SoFi Stock Trades at About 14 Times Its Own 2027 Earnings Forecast. Is It a Buy? - Yahoo Finance"
     },
     {
-     "t": "01-01 18:30",
-     "title": "The Best Growth Stocks to Buy in 2027 With $1,000 - The Motley Fool"
+     "t": "01-02 10:52",
+     "title": "Broadcom's AI Business Is Growing at a 245% Pace. Is the Stock Still a Buy for 2027? - The Globe and Mail"
     },
     {
-     "t": "01-01 17:43",
-     "title": "Trump’s Best Big Stock Buy of 2026 Nearly Tripled - 24/7 Wall St."
+     "t": "01-02 10:30",
+     "title": "How long does Apple stock take to recover from a 10% fall for NASDAQ:AAPL by chanceuponatrade - TradingView"
     },
     {
-     "t": "01-01 17:30",
-     "title": "Tesla Is About to Do Something It Hasn't Done in 3 Years. Is the Stock a Buy? - The Motley Fool"
+     "t": "01-02 10:25",
+     "title": "2 Reasons to Buy Nvidia Stock in the New Year and 1 Reason to Sell - Yahoo Finance"
     },
     {
-     "t": "01-01 17:29",
-     "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money - Barchart.com"
+     "t": "01-02 10:02",
+     "title": "How much of your 401(k) is riding on Nvidia? - USA Today"
     },
     {
-     "t": "01-01 17:23",
-     "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA - The Globe and Mail"
+     "t": "01-02 10:02",
+     "title": "How much of your 401(k) is riding on Nvidia? - Rock Hill Herald"
     },
     {
-     "t": "01-01 16:20",
-     "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - Nasdaq"
+     "t": "01-02 09:56",
+     "title": "Gary Black Compares Tesla Bulls To Titanic Captain, Says Robotaxi Success Isn't Enough To Save TSLA Stock — 'Never Saw The Giant Iceberg' - Yahoo Finance"
+    },
+    {
+     "t": "01-02 09:48",
+     "title": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar) - The Motley Fool"
+    },
+    {
+     "t": "01-02 09:10",
+     "title": "Nvidia Stock And 2 AI Infrastructure Picks With Global Dollar Exposure - Simply Wall St"
+    }
+   ],
+   "weekAhead": [
+    {
+     "t": "01-02 00:37",
+     "title": "Wall Street Week Ahead: Jobs data could provide early 2027 jolt for US stocks - Business Recorder"
+    },
+    {
+     "t": "01-01 20:07",
+     "title": "Grainger, Fastenal and Snap-on Keep Giving Dividend Investors a Raise - 24/7 Wall St."
+    },
+    {
+     "t": "01-01 17:57",
+     "title": "Buy Coinbase Near $95: Users Are Fleeing Binance, Giving Patient Investors One Reason to Size In Slowly - 24/7 Wall St."
+    },
+    {
+     "t": "01-01 17:41",
+     "title": "Wall Street Sees 84% Upside in ServiceNow, One of 2026’s Worst Stocks - The Globe and Mail"
+    },
+    {
+     "t": "01-01 17:25",
+     "title": "AmEx Stock Is 22% Off Its Record at 15 Times Forward Earnings. Buy the Dip? - The Globe and Mail"
     },
     {
      "t": "01-01 16:17",
-     "title": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year - The Globe and Mail"
+     "title": "Lucid Tumbled 73% in 2026 Ahead of Its Fourth-Quarter Delivery Report. What Will It Take to Get LCID Stock Back to $3.50? - The Globe and Mail"
     },
     {
-     "t": "01-01 16:05",
-     "title": "Tesla's European Comeback Could Get Another Boost - Yahoo Finance"
+     "t": "01-01 14:37",
+     "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - 24/7 Wall St."
+    },
+    {
+     "t": "01-01 13:04",
+     "title": "AMD’s 2027 Bull Case Starts at $466—With Wall Street’s Top Target Sitting Much Higher - The Globe and Mail"
+    },
+    {
+     "t": "01-01 12:27",
+     "title": "The Worst Consumer Mood on Record Came With a 61% Year for Target - The Globe and Mail"
+    },
+    {
+     "t": "01-01 08:11",
+     "title": "Global markets are closed, set to reopen next week for the new year - Yahoo! Finance Canada"
+    },
+    {
+     "t": "01-01 03:11",
+     "title": "Markets are closed in Asia, set to reopen next week for the new year - Yahoo! Finance Canada"
+    },
+    {
+     "t": "01-01 02:59",
+     "title": "Stock Market Correction Or Crash? 3 Charts For The Week Ahead After The AI Sell-Off - Stocktwits"
+    }
+   ],
+   "influencers": [
+    {
+     "t": "01-02 10:13",
+     "title": "Warren Buffett Said Buy This Vanguard Index Fund -- It Could Turn $500 Per Month Into $961,000 - Yahoo Finance"
+    },
+    {
+     "t": "01-01 21:35",
+     "title": "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027 - Yahoo Finance"
+    },
+    {
+     "t": "01-01 17:55",
+     "title": "Elon Musk's $953.2 Billion Year-End Tally Nearly Matches Walmart's Market Cap-Here's What Drove The 31% Surge - NDTV Profit"
+    },
+    {
+     "t": "01-01 17:52",
+     "title": "Whopping! Elon Musk’s ₹89 lakh crore net worth beats GDP of Belgium, Argentina, and Samsung’s market value - Livemint"
+    },
+    {
+     "t": "01-01 17:37",
+     "title": "Warren Buffett's Patient Approach to Building Lasting Wealth - Dosya Haber"
+    },
+    {
+     "t": "01-01 16:00",
+     "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income? - MarketWatch"
+    },
+    {
+     "t": "01-01 15:56",
+     "title": "TSLA Stock Rises Overnight: Tesla’s Long-Delayed Roadster Event Is Back On — Musk Teases ‘Timing Is Everything’ - Stocktwits"
+    },
+    {
+     "t": "01-01 14:59",
+     "title": "Elon Musk Ends 2026 as World’s Richest Person With $953.2 Bn Fortune - TechStory"
+    },
+    {
+     "t": "01-01 14:23",
+     "title": "Musk, Huang, Zuckerberg, Pichai, Nadella, Jassy: What MAG 7 Voices Said In A Week Of AI Cash Worries - Stocktwits"
+    },
+    {
+     "t": "01-01 14:04",
+     "title": "‘YOU KNOW BETTER!’: Warren Fires Back At Bessent Over Trump’s Stock Market Deals - Oneindia"
+    },
+    {
+     "t": "01-01 12:00",
+     "title": "Warren Buffett's 6 Rules for Retirees in a Shaky Market - And They're Not Negotiable - FinanceBuzz"
+    },
+    {
+     "t": "01-01 11:56",
+     "title": "Warren Buffett Wrote in 2013, \"The Risks of Being Out of the Game Are Huge.\" $10,000 Put Into Berkshire That Day Is Worth About $57,000. - Yahoo Finance"
     }
    ]
   },
@@ -613,35 +858,44 @@
  },
  "record": {
   "record": {
-   "scored": 14,
-   "hits": 7,
+   "scored": 15,
+   "hits": 8,
    "inRange": 5
   },
   "last": {
-   "weekOf": "2026-12-21",
-   "label": "ריבאונד טכנולוגי, רוחב חלש",
+   "weekOf": "2026-12-28",
+   "label": "שבוע דליל, נטייה שלילית",
    "prob": 55,
-   "close": 7430.93,
-   "actual": 1.78,
+   "close": 7265.61,
+   "actual": -2.22,
    "hit": true,
-   "inRange": true,
+   "inRange": false,
    "claims": {
     "sellDay": {
-     "hit": false,
-     "days": []
+     "hit": true,
+     "days": [
+      {
+       "date": "2026-12-30",
+       "chg": -0.84
+      },
+      {
+       "date": "2026-12-31",
+       "chg": -0.9
+      }
+     ]
     },
     "breadth": {
-     "hit": false,
-     "value": 51.4,
+     "hit": true,
+     "value": 35.1,
      "source": "pctMa50"
     },
     "vix": {
      "hit": true,
-     "value": -30.6,
+     "value": -16.7,
      "source": "vixLight"
     }
    },
-   "scoredAt": "26/12/2026 05:46"
+   "scoredAt": "02/01/2027 00:22"
   },
   "history": [
    {
@@ -1264,14 +1518,46 @@
      }
     ],
     "headline": "הפד מעלה ריבית, סנטה מעלה מניות. מי ינצח השבוע?",
-    "savedAt": "27/12/2026 18:46"
+    "savedAt": "27/12/2026 18:46",
+    "result": {
+     "close": 7265.61,
+     "actual": -2.22,
+     "hit": true,
+     "inRange": false,
+     "claims": {
+      "sellDay": {
+       "hit": true,
+       "days": [
+        {
+         "date": "2026-12-30",
+         "chg": -0.84
+        },
+        {
+         "date": "2026-12-31",
+         "chg": -0.9
+        }
+       ]
+      },
+      "breadth": {
+       "hit": true,
+       "value": 35.1,
+       "source": "pctMa50"
+      },
+      "vix": {
+       "hit": true,
+       "value": -16.7,
+       "source": "vixLight"
+      }
+     },
+     "scoredAt": "02/01/2027 00:22"
+    }
    }
   ]
  },
  "_meta": {
-  "updatedAt": "02/01/2027 00:01",
+  "updatedAt": "02/01/2027 14:01",
   "builtDay": "2027-01-02",
-  "builtHour": 0,
+  "builtHour": 14,
   "source": "build_week_ahead"
  }
 }
